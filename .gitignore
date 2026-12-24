@@ -1,0 +1,22 @@
+# Python environments
+.venv/
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Datasets
+data/raw/
+data/processed/
+
+# Trained model weights
+weights/
+*.pth
+*.pt
+
+# Mac system files
+.DS_Store
+
+# Secrets
+.env
