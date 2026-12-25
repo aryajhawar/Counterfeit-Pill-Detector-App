@@ -4,6 +4,7 @@ import torch
 from torch.utils.data import DataLoader
 from tqdm import tqdm
 
+
 from data.pill_dataset import (
     PairedPillDataset,
     image_transform
@@ -13,6 +14,7 @@ from models.pill_cnn import PillCNN
 
 from models.similarity import compare_pill_embeddings
 
+import pandas as pd
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 
@@ -55,7 +57,7 @@ validation_loader = DataLoader(
 model = PillCNN(pretrained=False)
 
 checkpoint_path = (
-    PROJECT_ROOT / "weights" / "pill_cnn_metric_v2.pth"
+    PROJECT_ROOT / "weights" / "pill_cnn_metric_v5.pth"
 )
 
 model.load_state_dict(
@@ -188,3 +190,92 @@ print(
     f"Top-5 accuracy: "
     f"{100 * top5_correct / total:.2f}%"
 )
+
+evaluation_records = []
+
+for i in range(len(validation_ids)):
+
+    actual_id = validation_ids[i]
+
+    predicted_index = top5_indices[i, 0].item()
+
+    predicted_id = reference_ids[predicted_index]
+
+    actual_index = reference_lookup[actual_id]
+
+    best_score = scores[i, predicted_index].item()
+
+    actual_score = scores[i, actual_index].item()
+
+    actual_rank = (
+        scores[i] > actual_score
+    ).sum().item() + 1
+
+    evaluation_records.append({
+        "actual_pill_id": actual_id,
+        "predicted_pill_id": predicted_id,
+        "correct": actual_id == predicted_id,
+        "predicted_similarity": best_score,
+        "actual_similarity": actual_score,
+        "similarity_gap": best_score - actual_score,
+        "actual_rank": actual_rank,
+        "query_front_path": (
+            validation_dataset.df.iloc[i]["front_path"]
+        ),
+        "query_back_path": (
+            validation_dataset.df.iloc[i]["back_path"]
+        ),
+        "predicted_front_path": (
+            reference_dataset.df.iloc[predicted_index]["front_path"]
+        ),
+        "predicted_back_path": (
+            reference_dataset.df.iloc[predicted_index]["back_path"]
+        ),
+        "actual_front_path": (
+            reference_dataset.df.iloc[actual_index]["front_path"]
+        ),
+        "actual_back_path": (
+            reference_dataset.df.iloc[actual_index]["back_path"]
+        )
+    })
+
+
+results_df = pd.DataFrame(evaluation_records)
+
+evaluation_dir = PROJECT_ROOT / "evaluation"
+
+evaluation_dir.mkdir(
+    parents=True,
+    exist_ok=True
+)
+
+output_path = (
+    evaluation_dir /
+    f"{checkpoint_path.stem}_results.csv"
+)
+
+results_df.to_csv(
+    output_path,
+    index=False
+)
+
+
+incorrect_df = results_df[
+    results_df["correct"] == False
+]
+
+print("\n=== ERROR ANALYSIS ===")
+
+print("Incorrect predictions:", len(incorrect_df))
+
+print(
+    "Average similarity gap:",
+    incorrect_df["similarity_gap"].mean()
+)
+
+print(
+    "Average correct-pill rank:",
+    incorrect_df["actual_rank"].mean()
+)
+
+print("\nSaved evaluation results:", output_path)

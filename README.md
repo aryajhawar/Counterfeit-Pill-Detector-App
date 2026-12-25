@@ -45,25 +45,25 @@ is safe to consume.
 - [x] Paired-image PyTorch Dataset
 - [x] DataLoader implementation and testing
 - [x] Image visualization and visual validation
+- [x] Shared ResNet-18 encoder and metric learning
+- [x] Paired gallery evaluation and V6 imprint reranking
+- [x] V7 trainable imprint comparison, multi-scale features and hard negatives
+- [x] V8 character detection and gallery-wide imprint search
 
 ### Upcoming
 
-- [ ] Shared ResNet-18 CNN implementation
-- [ ] Metric learning and feature extraction
-- [ ] CNN training and evaluation
-- [ ] Reference similarity comparison
 - [ ] Visual anomaly detection
 - [ ] Uncertainty estimation
 - [ ] Additional verified sample acquisition
 - [ ] Application interface development
 - [ ] Multimodal integration
 
-## Proposed Model Architecture
+## Model Architecture
 
-The application will use a shared CNN to process the front and back
-images of a pill. Both images will pass through the same feature
-extractor, and their visual representations will be combined for
-reference comparison and anomaly screening.
+The shared ResNet-18 produces a normalized 512-dimensional embedding
+for each side. V5 averages the two cosine similarities for each possible
+front/back assignment and keeps the better assignment. V6 adds a second
+matching stage. Anomaly screening remains planned work.
 
 ```mermaid
 flowchart TD
@@ -73,8 +73,9 @@ flowchart TD
     C --> E[Back Features]
     D --> F[Combined Pill Representation]
     E --> F
-    F --> G[Reference Similarity Comparison]
-    G --> H[Anomaly Detection]
+    F --> G[Full gallery search]
+    G --> K[Top 12 imprint, shape and color comparison]
+    K -.-> H[Planned anomaly detection]
     H --> I[Uncertainty-Aware Screening Result]
 ```
 
@@ -167,8 +168,178 @@ Counterfeit-Pill-Detector-App/
 └── README.md
 ```
 
-The models, training, evaluation, and weights directories are
-reserved for upcoming development.
+## Compare V5 and V6
+
+Run from the repository root with the prepared ePillID data and
+`weights/pill_cnn_metric_v5.pth`. The encoder checkpoint is local and
+excluded from Git. Both models use the same weights. This command reads
+the checkpoint without retraining or replacing it.
+
+```bash
+conda activate pill-detector
+python -m scripts.evaluate_pill_v6 \
+    --gallery-csv data/processed/reference_gallery.csv \
+    --val-pairs-csv data/processed/val_pairs.csv
+```
+
+The paths above are the defaults. Append
+`--test-pairs-csv data/processed/test_pairs.csv` to evaluate a fixed model
+on the test pairs in the same run. Each run writes predictions, exact
+target ranks, and the V6 shortlist's first five IDs to
+`evaluation/pill_v6_<pairs file stem>_results.csv`.
+
+V6 compares the top 12 IDs from the full gallery. For each candidate it
+matches both sides at two resolutions, checking translations, scales and
+quarter turns. It combines local gradient correlation with V5 similarity,
+downweighting common gallery features and differences in shape and color.
+Both assignments remain possible. Ranks below the shortlist stay unchanged.
+The matching rules use the centered, black-padded 224 × 224 ePillID crops.
+Extra CPU work is required per pair. Use `--workers` to set the thread count.
+
+Run the synthetic checks with `python -m unittest discover -s tests -p test_pill_matcher_v6.py`.
+
+### Measured exact-ID retrieval
+
+| Consumer split | Pairs | V5 Top-1 | V6 Top-1 | V5 Top-5 | V6 Top-5 |
+|---|---:|---:|---:|---:|---:|
+| Validation | 221 | 70.59% | 90.95% | 95.02% | 98.64% |
+| Test | 225 | 67.56% | 80.44% | 95.11% | 96.44% |
+
+Each pair counts once. The 221 validation pairs cover 141 IDs and the
+225 test pairs cover 145 IDs. Both runs searched the same 4,902 IDs.
+Consumer IDs are disjoint across splits. V5 training used reference
+photos from the full catalog, including IDs evaluated here.
+The V6 scoring rules were tuned on validation and then fixed for test.
+Use the test result to estimate performance on held-out consumer photos.
+These metrics measure identification only. They do not measure counterfeit detection.
+
+The measured V5 encoder checkpoint has SHA-256
+`7abec3af463d473fb7de0936530cf047ef3f6b114dfd25cdd24a6b188ca53e55`.
+Retraining V5 may produce different rankings.
+
+## V7 training and evaluation
+
+V7 freezes the V5 encoder. It pools the interiors of ResNet layers 2 and 3
+and keeps layer 4's global embedding. Each consumer pair retrieves 12 IDs
+from the full gallery with the layer 4 vectors. For every possible side match,
+V7 aligns imprint gradients and passes the aligned patches through a small
+convolutional network. It learns visual correspondence without reading text.
+A second trainable network uses the three scales of ResNet similarity,
+gallery statistics, shape, color and alignment scores. These two networks
+adjust the V6 scores before choosing the best one-to-one assignment.
+
+With the saved weights, run either command from the repository root.
+
+```bash
+conda activate pill-detector
+python -m scripts.evaluate_pill_v7
+python -m scripts.evaluate_pill_v7 --pairs-csv data/processed/test_pairs.csv
+```
+
+The evaluator requires both `weights/pill_cnn_metric_v5.pth` and
+`weights/pill_matcher_v7.pth`. It checks that the encoder matches the one
+used for training. Predictions are in `evaluation/pill_v7_<pairs file stem>_results.csv`.
+The first run caches features under `weights/v7_cache/`. The cache can be
+regenerated from the prepared data and encoder. Checkpoints and cache
+files are excluded from Git.
+
+To train a fresh model while keeping the measured checkpoint intact, run
+
+```bash
+python -m training.train_pill_v7 --output weights/v7_retrain.pth
+python -m scripts.evaluate_pill_v7 --checkpoint weights/v7_retrain.pth --output-dir evaluation/retrain
+python -m unittest discover -s tests -v
+```
+
+Training uses the correct reference and the four closest **different**
+IDs for each of 659 training pairs. The loss combines ranking over all five
+IDs with supervision on each known side. Only training inserts the target.
+During evaluation an ID outside the first 12 retains its original rank.
+The trainer uses validation Top-1, then Top-5, then shortlist loss to select
+the epoch and score weight. The score weight is shared across all queries.
+
+The selected checkpoint uses a score weight of 0.015. It was selected
+before evaluating V7 on the test split. All 4,902 gallery IDs were eligible.
+
+| Split | V7 Top-1 | V7 Top-5 |
+|---|---:|---:|
+| Validation | 92.76% (205/221) | 99.10% (219/221) |
+| Test | 84.89% (191/225) | 96.00% (216/225) |
+
+V7 corrected 14 V6 test misses and introduced 4 new Top-1 misses.
+V6 returned one more correct answer in its top five. Of the 34 V7
+Top-1 misses, 25 ranked second through fifth, 4 ranked sixth through
+twelfth, and 5 fell outside the initial shortlist. The 90% test Top-1
+goal requires at least 203 correct pairs.
+
+| Training run | Best epoch | Validation Top-1 | Validation Top-5 |
+|---|---:|---:|---:|
+| Paired, 15 epochs (selected) | 11 | 205/221 | 219/221 |
+| Paired, strong augmentation, 24 epochs | 2 | 204/221 | 218/221 |
+| Paired and 920 unpaired images, light augmentation, 18 epochs | 11 | 203/221 | 219/221 |
+
+The two experimental checkpoints have suffixes `_aug` and `_all`.
+Use `--augmentation strong --epochs 24` or
+`--augmentation light --epochs 18 --unpaired-csv data/processed/train_unpaired.csv`
+with a separate output path to repeat those runs.
+
+## V8 character recognition
+
+V8 adds a character detector for digits 0–9 and uppercase letters A–Z.
+It scores each character at each location in the image. The detector
+processes five image sizes and four query orientations. A coarse search
+of all 4,902 reference pairs adds three IDs to the 12 visual candidates.
+The detailed comparison searches for one translation and zoom per side
+that aligns the entire sequence of character maps. This preserves
+differences in character position and repeated digits. The best one-to-one
+assignment combines these scores with V7.
+
+Run from the repository root in the `pill-detector` environment.
+
+```bash
+python -m scripts.evaluate_pill_v8
+python -m scripts.evaluate_pill_v8 --pairs-csv data/processed/test_pairs.csv
+```
+
+The evaluator needs the V5 encoder, the selected V7 checkpoint and
+`weights/imprint_ocr_v8_final.pth`. The first run builds caches under
+`weights/v7_cache/`. The results in `evaluation/pill_v8_<pairs file stem>_results.csv`
+include the predicted IDs, target ranks, first five suggestions and
+tentative OCR readings in the winning orientation. A slash separates
+estimated text rows. Empty readings mean no character passed the display
+threshold. Matching uses the full character maps, including uncertainty.
+The score gap is a ranking margin, not a probability.
+
+### V8 exact-ID results
+
+| Split | V7 Top-1 | V8 Top-1 | V7 Top-5 | V8 Top-5 |
+|---|---:|---:|---:|---:|
+| Validation | 92.76% | 94.57% (209/221) | 99.10% | 99.10% (219/221) |
+| Test | 84.89% | 86.22% (194/225) | 96.00% | 98.67% (222/225) |
+
+V8 settings were chosen on validation before testing. On the same test
+pairs used for earlier versions, V8 corrected eight V7 misses and lost
+five previously correct matches. Three corrections came from outside
+the original 12 candidates. The correct ID ranked second on 21 of the
+31 remaining misses. Six misses involved two distinct IDs with the same
+prefix before the underscore. Scoring still requires the full ID.
+
+### OCR training
+
+The input CSVs have no transcribed imprints. Training used 182,400
+synthetic patches rendered with local fonts, including ink, simulated
+relief, blur, lighting changes and noise. The second stage added harder
+pill edges and blank surfaces. To retrain both stages, run
+
+```bash
+python -m training.train_imprint_v8
+python -m training.train_imprint_v8 --init weights/imprint_ocr_v8.pth --steps 1600 --output weights/imprint_ocr_v8_final.pth
+```
+
+These commands replace the local OCR checkpoints. Installed fonts can
+affect retraining. The retrieval results measure exact pill ID accuracy.
+The dataset cannot establish transcription accuracy on real pills or
+counterfeit detection accuracy.
 
 ## Installation
 
