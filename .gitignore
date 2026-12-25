@@ -20,3 +20,9 @@ weights/
 
 # Secrets
 .env
+
+# Packaging dataset - keep locally
+data/packaging/raw/
+
+# Generated packaging outputs
+data/packaging/processed/
