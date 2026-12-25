@@ -14,6 +14,29 @@ image_transform = transforms.Compose([
     )
 ])
 
+train_image_transform = transforms.Compose([
+
+    transforms.Resize((224, 224)),
+
+    transforms.RandomRotation(
+        degrees=20,
+        interpolation=transforms.InterpolationMode.BILINEAR
+    ),
+
+    transforms.ColorJitter(
+        brightness=0.15,
+        contrast=0.15,
+        saturation=0.1
+    ),
+
+    transforms.ToTensor(),
+
+    transforms.Normalize(
+        mean=[0.485, 0.456, 0.406],
+        std=[0.229, 0.224, 0.225]
+    )
+])
+
 class PillDataset(Dataset):
 
     def __init__(self, csv_path, transform=None):
@@ -99,4 +122,78 @@ class PairedPillDataset(Dataset):
             "front_image": front_image,
             "back_image": back_image,
             "pilltype_id": row["pilltype_id"]
+        }
+
+class ReferenceMatchDataset(Dataset):
+
+    def __init__(
+        self,
+        consumer_csv,
+        reference_csv,
+        transform=None,
+        reference_transform=None
+    ):
+
+        self.consumer_dataset = PillDataset(
+            consumer_csv,
+            transform
+        )
+
+        self.reference_dataset = PillDataset(
+            reference_csv,
+            reference_transform
+            if reference_transform is not None
+            else transform
+        )
+
+        self.reference_lookup = {}
+
+        for index, row in self.reference_dataset.df.iterrows():
+
+            key = (
+                row["pilltype_id"],
+                bool(row["is_front"])
+            )
+
+            if key in self.reference_lookup:
+                raise ValueError(
+                    f"Duplicate reference key: {key}"
+                )
+
+            self.reference_lookup[key] = index
+
+        # Confirm every consumer image has a matching reference
+        for _, row in self.consumer_dataset.df.iterrows():
+
+            key = (
+                row["pilltype_id"],
+                bool(row["is_front"])
+            )
+
+            if key not in self.reference_lookup:
+                raise ValueError(
+                    f"Missing reference: {key}"
+                )
+
+    def __len__(self):
+
+        return len(self.consumer_dataset)
+
+    def __getitem__(self, index):
+
+        consumer = self.consumer_dataset[index]
+
+        key = (
+            consumer["pilltype_id"],
+            consumer["is_front"]
+        )
+
+        reference_index = self.reference_lookup[key]
+
+        reference = self.reference_dataset[reference_index]
+
+        return {
+            "consumer_image": consumer["image"],
+            "reference_image": reference["image"],
+            "pilltype_id": consumer["pilltype_id"]
         }
