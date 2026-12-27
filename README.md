@@ -49,6 +49,7 @@ is safe to consume.
 - [x] Paired gallery evaluation and V6 imprint reranking
 - [x] V7 trainable imprint comparison, multi-scale features and hard negatives
 - [x] V8 character detection and gallery-wide imprint search
+- [x] V9 real-image imprint fine-tuning and comparison of the top two candidates
 
 ### Upcoming
 
@@ -340,6 +341,50 @@ These commands replace the local OCR checkpoints. Installed fonts can
 affect retraining. The retrieval results measure exact pill ID accuracy.
 The dataset cannot establish transcription accuracy on real pills or
 counterfeit detection accuracy.
+
+## V9 comparison of the top two candidates
+
+V9 keeps the V8 shortlist and uses a second character detector to compare
+the two leading IDs. It aligns both pill faces, highlights regions where
+the reference imprints differ and scores which reference better matches
+the query. Only the first two predictions can trade places.
+
+`data/annotations/train_imprints_v9.csv` contains 401 partial transcriptions
+from 326 real training photographs across 199 IDs. These are AI annotations
+from visual inspection, with approximate positions and no independent human
+review. The labels favor digits. Center coordinates refer to the original
+image. Spacing and character height are percentages of the square image
+size. Rotation is in counterclockwise quarter turns to make the line upright.
+Unlabeled areas are ignored. The OCR split reserves 62 regions by ID for
+checkpoint selection and uses 339 for fine-tuning alongside synthetic replay.
+None of the annotated IDs occur in the validation or test query pairs.
+
+With the V5, V7 and V8 weights above and the processed splits available,
+the first two commands train and replace the local V9 checkpoints. Skip
+them to evaluate existing weights. Run from the repository root.
+
+```bash
+python -m training.train_imprint_v9
+python -m training.train_pill_v9
+python -m scripts.evaluate_pill_v9
+python -m scripts.evaluate_pill_v9 --pairs-csv data/processed/test_pairs.csv
+```
+
+The comparator learned from 2,636 comparisons between each training pair's
+true ID and four visually similar incorrect IDs. Validation selected epoch
+7 and weight 0.03. A negative value of `margin_for_v8_winner` in the output
+CSV means the comparator reversed the top two. The margin is uncalibrated.
+The local files `weights/imprint_ocr_v9.pth` and `weights/pill_comparator_v9.pth`
+are excluded from version control.
+
+| Split | V8 Top-1 | V9 Top-1 | V9 Top-5 | Corrected | Lost |
+|---|---:|---:|---:|---:|---:|
+| Validation | 209/221 | 94.57% (209/221) | 99.10% (219/221) | 6 | 6 |
+| Test | 194/225 | 88.89% (200/225) | 98.67% (222/225) | 11 | 5 |
+
+These are exact catalog ID matches on the same splits used for previous
+versions. The correct test ID ranked second 15 times and outside the top
+two 10 times. Exceeding 90% requires at least 203 correct matches out of 225.
 
 ## Installation
 
