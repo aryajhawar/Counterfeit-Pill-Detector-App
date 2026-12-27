@@ -1,31 +1,23 @@
-import easyocr
+"""English packaging OCR. Only initialize EasyOCR on first use."""
+from functools import lru_cache
 
-# Initialize the OCR reader once when this module loads
-reader = easyocr.Reader(['en'], gpu=False)
+
+@lru_cache(maxsize=1)
+def get_reader():
+    try:
+        import easyocr
+    except ModuleNotFoundError as exc:
+        if exc.name != "easyocr":
+            raise
+        raise RuntimeError(
+            "EasyOCR is required for packaging OCR. Run python -m pip install -r requirements.txt"
+        ) from exc
+    return easyocr.Reader(["en"], gpu=False, verbose=False)
 
 
 def extract_text(image_path):
-    """
-    Extract text from an image using EasyOCR.
-
-    Args:
-        image_path: Path to the image.
-
-    Returns:
-        A list of recognized text regions and confidence scores.
-    """
-
-    results = reader.readtext(image_path)
-
-    extracted_data = []
-
-    for detection in results:
-        bounding_box, text, confidence = detection
-
-        extracted_data.append({
-            "text": text,
-            "confidence": float(confidence),
-            "bounding_box": bounding_box
-        })
-
-    return extracted_data
+    """Return text, confidence and bounding box for each detected region."""
+    return [
+        {"text": text, "confidence": float(confidence), "bounding_box": box}
+        for box, text, confidence in get_reader().readtext(str(image_path))
+    ]

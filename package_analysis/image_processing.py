@@ -1,3 +1,5 @@
+from pathlib import Path
+
 import cv2
 
 
@@ -46,3 +48,21 @@ def preprocess_image(image_path):
     enhanced = clahe.apply(grayscale)
 
     return enhanced
+
+
+def save_image(output, image):
+    """Report success only after OpenCV confirms that it wrote the image."""
+    output = Path(output)
+    output.parent.mkdir(parents=True, exist_ok=True)
+    try:
+        written = cv2.imwrite(str(output), image)
+    except cv2.error as exc:
+        raise OSError(f"Could not write image to {output}") from exc
+    if not written:
+        raise OSError(f"Could not write image to {output}")
+
+
+def preprocess_to_file(source, output):
+    if Path(source).resolve() == Path(output).resolve():
+        raise ValueError("Choose a different output path to preserve the source image")
+    save_image(output, preprocess_image(source))

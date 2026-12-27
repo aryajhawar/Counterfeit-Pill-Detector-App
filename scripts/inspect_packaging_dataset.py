@@ -1,40 +1,11 @@
-import random
-from pathlib import Path
-import cv2
+"""Run with python -m scripts.inspect_packaging_dataset."""
+if __package__ in (None, ""):
+    import sys
+    from pathlib import Path
 
-PROJECT_ROOT = Path(__file__).resolve().parent.parent
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-IMAGE_DIR = (
-    PROJECT_ROOT
-    / "data"
-    / "packaging"
-    / "raw"
-    / "images"
-    / "mobile_captured_drug_packs"
-)
+from package_analysis.cli import inspect_images as main
 
-SAMPLE_DIR = (
-    PROJECT_ROOT
-    / "data"
-    / "packaging"
-    / "processed"
-    / "sample_images"
-)
-
-SAMPLE_DIR.mkdir(parents=True, exist_ok=True)
-
-image_paths = sorted(IMAGE_DIR.glob("*.jpg"))
-
-random.seed(42)
-sample_paths = random.sample(image_paths, min(12, len(image_paths)))
-
-for index, image_path in enumerate(sample_paths, start=1):
-    image = cv2.imread(str(image_path))
-
-    output_path = SAMPLE_DIR / f"sample_{index}.jpg"
-
-    cv2.imwrite(str(output_path), image)
-
-    print(f"{index}. {image_path.name} -> {output_path.name}")
-
-print("\nSample images saved to:", SAMPLE_DIR)
+if __name__ == "__main__":
+    main()
