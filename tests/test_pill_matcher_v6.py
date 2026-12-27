@@ -8,8 +8,8 @@ import cv2
 import numpy as np
 import pandas as pd
 
-from models.pill_matcher_v6 import PillMatcherV6, describe, detail_score, pair_scores
-from scripts.evaluate_pill_v6 import gallery_index
+from pill_recognition.models.pill_matcher_v6 import PillMatcherV6, describe, detail_score, pair_scores
+from pill_recognition.scripts.evaluate_pill_v6 import gallery_index
 
 
 class GalleryTests(unittest.TestCase):

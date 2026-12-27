@@ -6,9 +6,9 @@ from unittest.mock import patch
 import numpy as np
 import torch
 
-from models.compare_v9 import HeadToHead
-from scripts.evaluate_pill_v9 import decide
-from training.train_imprint_v9 import load_annotations
+from pill_recognition.models.compare_v9 import HeadToHead
+from pill_recognition.scripts.evaluate_pill_v9 import decide
+from pill_recognition.training.train_imprint_v9 import load_annotations
 
 
 class TestComparator(unittest.TestCase):
@@ -41,7 +41,7 @@ class TestComparator(unittest.TestCase):
             (root / "train_reference.csv").write_text(header + "ref.jpg,A\n")
             labels = root / "labels.csv"
             labels.write_text("resolved_path,text\na.jpg,12\nb.jpg,X\nref.jpg,12\n")
-            with patch("training.train_imprint_v9.DATA", root):
+            with patch("pill_recognition.training.train_imprint_v9.DATA", root):
                 train, held = load_annotations(labels)
                 self.assertEqual([r["resolved_path"] for r in train], ["b.jpg"])
                 self.assertEqual({r["resolved_path"] for r in held}, {"a.jpg", "ref.jpg"})

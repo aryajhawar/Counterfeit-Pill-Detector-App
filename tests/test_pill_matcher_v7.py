@@ -4,11 +4,11 @@ import unittest
 import numpy as np
 import torch
 
-from models.imprint_v7 import CHANNELS, PATCH_SIZE, _align
-from models.pill_matcher_v6 import _correlation
-from models.pill_matcher_v6 import pair_scores
-from models.pill_matcher_v7 import PillMatcherV7, assignments, rank_loss, v6_prior
-from training.v7_features import Comparisons, shortlist, side_negatives
+from pill_recognition.models.imprint_v7 import CHANNELS, PATCH_SIZE, _align
+from pill_recognition.models.pill_matcher_v6 import _correlation
+from pill_recognition.models.pill_matcher_v6 import pair_scores
+from pill_recognition.models.pill_matcher_v7 import PillMatcherV7, assignments, rank_loss, v6_prior
+from pill_recognition.training.v7_features import Comparisons, shortlist, side_negatives
 
 
 class MiningTests(unittest.TestCase):

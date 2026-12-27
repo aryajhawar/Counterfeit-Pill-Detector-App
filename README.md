@@ -1,8 +1,8 @@
 # Counterfeit Pill Detector App
 
-An AI-powered medication screening application designed to identify
-potential visual inconsistencies in pharmaceutical pills using images
-of both their front and back sides.
+This project compares front and back pill photographs with a reference
+gallery and extracts printed text from medication packaging. The two
+workflows run independently.
 
 ## Overview
 
@@ -50,6 +50,7 @@ is safe to consume.
 - [x] V7 trainable imprint comparison, multi-scale features and hard negatives
 - [x] V8 character detection and gallery-wide imprint search
 - [x] V9 real-image imprint fine-tuning and comparison of the top two candidates
+- [x] Packaging manifest, image preprocessing and English OCR
 
 ### Upcoming
 
@@ -57,7 +58,7 @@ is safe to consume.
 - [ ] Uncertainty estimation
 - [ ] Additional verified sample acquisition
 - [ ] Application interface development
-- [ ] Multimodal integration
+- [ ] Packaging metadata extraction, reference matching and integration
 
 ## Model Architecture
 
@@ -136,38 +137,68 @@ needed to develop and evaluate counterfeit screening functionality.
 | Pandas | Dataset preparation and metadata management |
 | Pillow | Image loading |
 | OpenCV | Image preprocessing |
+| EasyOCR | English text detection and recognition on packaging |
 | Scikit-learn | Machine learning and model evaluation |
 | Matplotlib | Data visualization |
 | Conda | Environment management |
 | Git and GitHub | Version control and collaboration |
 | VS Code | Development environment |
 
-## Project Structure
+## Project structure
 
-```text
-Counterfeit-Pill-Detector-App/
-├── data/
-│   ├── raw/
-│   ├── processed/
-│   ├── __init__.py
-│   └── pill_dataset.py
-├── scripts/
-│   ├── test_environment.py
-│   ├── inspect_dataset.py
-│   ├── preprocess_dataset.py
-│   ├── create_splits.py
-│   ├── create_pairs.py
-│   ├── test_dataloader.py
-│   ├── test_paired_dataloader.py
-│   └── visualize_batch.py
-├── models/
-├── training/
-├── evaluation/
-├── weights/
-├── requirements.txt
-├── .gitignore
-└── README.md
+| Folder | Contents |
+|---|---|
+| [pill_recognition/](pill_recognition/) | ResNet, imprint networks and comparison models in `models/`, trainers in `training/`, preparation and evaluation in `scripts/` |
+| [package_analysis/](package_analysis/) | Packaging dataset tools, image preprocessing, EasyOCR and command handlers |
+| `data/` | Pill dataset loader, annotations, local pill data and `packaging/` inputs and outputs |
+| `weights/` | Local pill checkpoints and feature caches |
+| `evaluation/` | Exact-ID evaluation results |
+| `tests/` | Regression and integration tests for both workflows |
+
+Run commands from the repository root. The root `models/`, `training/`
+and `scripts/` packages preserve existing imports and module commands.
+For example, `python -m training.train_pill_v5 --help` and
+`python -m pill_recognition.training.train_pill_v5 --help` use the same file.
+The first evaluation after a source change may rebuild local feature caches.
+
+## Packaging analysis
+
+Install the project requirements in a fresh environment. EasyOCR uses
+`opencv-python-headless`, which provides `cv2`. Install only one OpenCV
+distribution per environment. The first OCR call downloads English model
+weights to `~/.EasyOCR/model/` by default. Subsequent inference runs locally
+on CPU. Preprocessing and dataset tools work without loading the OCR model.
+
+Place JPEGs directly under
+`data/packaging/raw/images/mobile_captured_drug_packs/` and a single demo
+photo at `data/packaging/raw/images/test_image.jpg`. Override these paths
+with `--image-dir` for dataset commands or `--image` for individual images.
+
+```bash
+python -m scripts.build_packaging_manifest
+python -m scripts.inspect_packaging_dataset
+python -m scripts.test_preprocessing
+python -m scripts.test_ocr
+python -m scripts.compare_ocr
 ```
+
+Outputs go to `data/packaging/processed/`. The manifest records unreadable
+files alongside readable ones. A missing, empty or entirely unreadable
+dataset leaves the previous manifest intact. Sampling skips unreadable
+JPEGs and reports their filenames. The comparison prints OCR confidence
+for both versions of an image. Assess accuracy against transcribed labels.
+Metadata extraction, reference matching and pipeline orchestration are
+placeholders. No custom packaging classifier has been trained.
+
+## Tests
+
+```bash
+python -m unittest discover -s tests -v
+RUN_EASYOCR=1 python -m unittest discover -s tests -v
+```
+
+The second command includes real OCR inference on a generated label. Neither
+command requires local pill photographs or a packaging dataset.
 
 ## Compare V5 and V6
 
@@ -449,7 +480,7 @@ missing values.
 ### 2. Preprocess the Dataset
 
 ```bash
-python -m scripts.preprocess_dataset
+python -m scripts.preprocess_data
 ```
 
 Validates image paths, creates an image manifest, organizes

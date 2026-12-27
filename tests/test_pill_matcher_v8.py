@@ -4,10 +4,10 @@ import unittest
 import numpy as np
 import torch
 
-from models.imprint_ocr_v8 import CharacterDetector, ALPHABET, normalize_imprint
-from models.read_imprints_v8 import decode, GRID
-from models.pill_matcher_v8 import compare_text, combine, retrieve_extra
-from scripts.evaluate_pill_v8 import rerank
+from pill_recognition.models.imprint_ocr_v8 import CharacterDetector, ALPHABET, normalize_imprint
+from pill_recognition.models.read_imprints_v8 import decode, GRID
+from pill_recognition.models.pill_matcher_v8 import compare_text, combine, retrieve_extra
+from pill_recognition.scripts.evaluate_pill_v8 import rerank
 
 
 def text_map(text):
