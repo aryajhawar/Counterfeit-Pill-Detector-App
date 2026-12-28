@@ -6,7 +6,7 @@ import matplotlib.pyplot as plt
 from PIL import Image
 
 
-PROJECT_ROOT = Path(__file__).resolve().parents[2]
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
 
 EVAL_DIR = PROJECT_ROOT / "evaluation"
 

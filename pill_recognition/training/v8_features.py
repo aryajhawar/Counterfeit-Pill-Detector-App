@@ -9,7 +9,7 @@ import torch
 from pill_recognition.models.read_imprints_v8 import read_maps
 from pill_recognition.models.pill_matcher_v7 import PillMatcherV7, v6_prior
 from pill_recognition.models.pill_matcher_v8 import retrieve_extra
-from pill_recognition.training.v7_features import (ROOT, WEIGHTS, ENCODER, Comparisons, Images, cached,
+from pill_recognition.training.v7_features import (cache_path, ROOT, WEIGHTS, ENCODER, Comparisons, Images, cached,
                                   local_features, candidate_features)
 from pill_recognition.training.train_pill_v7 import get_device, predict, CHECKPOINT
 
@@ -19,10 +19,10 @@ OCR = WEIGHTS / "imprint_ocr_v8_final.pth"
 def character_maps(paths, query, device):
     digest = hashlib.sha256(OCR.read_bytes())
     for file in ("imprint_ocr_v8.py", "read_imprints_v8.py"):
-        digest.update((ROOT / "pill_recognition/models" / file).read_bytes())
+        digest.update((ROOT / "models" / file).read_bytes())
     digest.update(str(query).encode())
     for path in paths:
-        digest.update(f"{path}:{path.stat().st_mtime_ns}\n".encode())
+        digest.update(f"{cache_path(path)}:{path.stat().st_mtime_ns}\n".encode())
     key = "ocr_" + digest.hexdigest()
     return cached(key, lambda: read_maps(paths, OCR, device, query, 16 if query else 48))
 

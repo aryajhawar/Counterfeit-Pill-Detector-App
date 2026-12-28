@@ -2,8 +2,8 @@ from pathlib import Path
 import pandas as pd
 
 # Define the dataset location
-PROJECT_ROOT = Path(__file__).resolve().parents[2]
-DATA_DIR = PROJECT_ROOT / "data" / "raw"
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+DATA_DIR = PROJECT_ROOT / "data" / "raw" / "ePillID_data"
 
 # Check that the dataset directory exists
 if not DATA_DIR.exists():

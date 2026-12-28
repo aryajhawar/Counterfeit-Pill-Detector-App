@@ -1,0 +1,36 @@
+{
+  "task": "product mismatch controls only",
+  "epoch": 6,
+  "weight": 0.01,
+  "queries": 221,
+  "gallery": 4902,
+  "unique_query_ids": 141,
+  "top1": 0.9457013574660633,
+  "top5": 0.9909502262443439,
+  "v9_top1": 0.9457013574660633,
+  "cnn_on_v8_finalists_top1": 0.9004524886877828,
+  "random": {
+    "accuracy": 0.9728506787330317,
+    "correct_claims_accepted": 209,
+    "incorrect_claims_rejected": 221,
+    "incorrect_claims_accepted": 0,
+    "sensitivity": 1.0,
+    "specificity": 0.9457013574660633
+  },
+  "lookalike": {
+    "accuracy": 0.9728506787330317,
+    "correct_claims_accepted": 209,
+    "incorrect_claims_rejected": 221,
+    "incorrect_claims_accepted": 0,
+    "sensitivity": 1.0,
+    "specificity": 0.9457013574660633
+  },
+  "catalog_lookalike": {
+    "accuracy": 0.9660633484162896,
+    "correct_claims_accepted": 209,
+    "incorrect_claims_rejected": 218,
+    "incorrect_claims_accepted": 3,
+    "sensitivity": 0.9864253393665159,
+    "specificity": 0.9457013574660633
+  }
+}

@@ -8,7 +8,7 @@ import torch.nn.functional as F
 from torch.utils.data import DataLoader, Subset
 from tqdm import tqdm
 
-from data.pill_dataset import (
+from pill_recognition.data.pill_dataset import (
     CatalogMatchDataset,
     PillDataset,
     PairedPillDataset,
@@ -19,7 +19,7 @@ from pill_recognition.models.multihead_model import MultiHeadPillCNN
 from pill_recognition.models.multihead_loss import multihead_loss
 
 
-PROJECT_ROOT = Path(__file__).resolve().parents[2]
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
 
 DATA_DIR = PROJECT_ROOT / "data" / "processed"
 

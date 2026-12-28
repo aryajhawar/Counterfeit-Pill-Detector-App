@@ -1,0 +1,81 @@
+{
+  "task": "published_example_agreement",
+  "verified_accuracy": null,
+  "limitation": "Presumed controls and agency examples without specimen IDs. No authentication use.",
+  "training_counts": {
+    "presumed_authentic": 8,
+    "counterfeit": 6
+  },
+  "fixed_logit_threshold": 0,
+  "held_out": {
+    "n": 6,
+    "correct": 4,
+    "agreement": 0.6666666666666666,
+    "tn": 2,
+    "fp": 1,
+    "fn": 1,
+    "tp": 2,
+    "examples": [
+      {
+        "example": "example_15",
+        "source": "dea",
+        "product": "alprazolam",
+        "published_label": "agency_authentic",
+        "model_class": "comparison",
+        "agrees": true
+      },
+      {
+        "example": "example_16",
+        "source": "dea",
+        "product": "alprazolam",
+        "published_label": "counterfeit",
+        "model_class": "counterfeit",
+        "agrees": true
+      },
+      {
+        "example": "example_17",
+        "source": "dea",
+        "product": "oxycodone",
+        "published_label": "agency_authentic",
+        "model_class": "comparison",
+        "agrees": true
+      },
+      {
+        "example": "example_18",
+        "source": "dea",
+        "product": "oxycodone",
+        "published_label": "counterfeit",
+        "model_class": "counterfeit",
+        "agrees": true
+      },
+      {
+        "example": "example_19",
+        "source": "fda",
+        "product": "amphetamine",
+        "published_label": "agency_authentic",
+        "model_class": "counterfeit",
+        "agrees": false
+      },
+      {
+        "example": "example_20",
+        "source": "fda",
+        "product": "amphetamine",
+        "published_label": "counterfeit",
+        "model_class": "comparison",
+        "agrees": false
+      }
+    ]
+  },
+  "depends": {
+    "pill_matcher_v7.pth": "5b8761db3ac9f9b3fe67c2e1b4c8e33bbc33695c15f0e07cb5029152b82720b4",
+    "imprint_ocr_v8_final.pth": "b0792fb3852eb81f9f38d57930ac77b3fe41d685bfa2e9390821e037d0c62d72",
+    "imprint_ocr_v9.pth": "4c89c65673c41d528729913debd69d387a1faadab956c8017b0100c692a571c6",
+    "pill_comparator_v9.pth": "d12a4d09c175d7378780fe773a73de513b5699e1d25a56a134a3467cba2d1a60",
+    "pill_cnn_metric_v5.pth": "7abec3af463d473fb7de0936530cf047ef3f6b114dfd25cdd24a6b188ca53e55",
+    "pill_claim_verifier.pth": "e0f85037f1c067e04370f12e6dde9bd9ab5c623934cc94983ea4c9c66e1962e3",
+    "pill_matcher_v10.pth": "0adc5ba37ba9ed3070f6bfd5cf96f350c8c8656f594982eac6726bf79cd46349",
+    "pill_matcher_v11.pth": "13a4bee00a2c82ff8f7dc1337738391dc71b7ea135827c82818cfe55ee52e675",
+    "pill_matcher_v12.pth": "86584e38377bfc5189eb0cd97905eb4fdbefe20918077dad8f6b1f4759ff9b08",
+    "reference_gallery.csv": "799de09484f7644721aee3502a2de5acd1e566a8a2adf634962111a9bfc2d7a8"
+  }
+}

@@ -7,25 +7,36 @@ import torch
 from torch.utils.data import DataLoader
 from tqdm import tqdm
 
-from data.pill_dataset import PairedPillDataset, PillDataset, image_transform
+from pill_recognition.data.pill_dataset import PairedPillDataset, PillDataset, image_transform
 from pill_recognition.models.multiscale_v7 import MultiScaleEncoder
 from pill_recognition.models.pill_matcher_v6 import pair_scores
 from pill_recognition.scripts.evaluate_pill_v6 import gallery_index
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data/processed"
 WEIGHTS = ROOT / "weights"
 CACHE = WEIGHTS / "v7_cache"
 ENCODER = WEIGHTS / "pill_cnn_metric_v5.pth"
 
 
+def cache_path(path):
+    """Keep the original cache keys for dataset files moved under pill_recognition."""
+    if path.is_relative_to(ROOT / "data"):
+        return ROOT.parent / path.relative_to(ROOT)
+    return path
+
+
+def cache_names(paths):
+    return np.asarray([str(cache_path(p)) for p in paths.flat]).tobytes()
+
+
 def fingerprint(paths, checkpoint):
     digest = hashlib.sha256(checkpoint.read_bytes())
-    digest.update((ROOT / "pill_recognition/models/multiscale_v7.py").read_bytes())
+    digest.update((ROOT / "models/multiscale_v7.py").read_bytes())
     digest.update((ROOT / "data/pill_dataset.py").read_bytes())
     for path in paths.flat:
         info = path.stat()
-        digest.update(f"{path}:{info.st_size}:{info.st_mtime_ns}\n".encode())
+        digest.update(f"{cache_path(path)}:{info.st_size}:{info.st_mtime_ns}\n".encode())
     return digest.hexdigest()
 
 
@@ -99,8 +110,8 @@ def local_features(query, gallery, candidates, workers):
 
     digest = hashlib.sha256((query.key + gallery.key).encode())
     for module in ("imprint_v7.py", "pill_matcher_v6.py"):
-        digest.update((ROOT / "pill_recognition/models" / module).read_bytes())
-    digest.update(gallery.paths[candidates].astype(str).tobytes())
+        digest.update((ROOT / "models" / module).read_bytes())
+    digest.update(cache_names(gallery.paths[candidates]))
     digest.update(candidates.tobytes())
 
     def build():
@@ -190,8 +201,8 @@ def unpaired_data(csv_path, gallery, val, workers, k=5):
     reference_paths = gallery.paths.ravel()[candidates]
     digest = hashlib.sha256((key + gallery.key).encode())
     for module in ("imprint_v7.py", "pill_matcher_v6.py"):
-        digest.update((ROOT / "pill_recognition/models" / module).read_bytes())
-    digest.update(reference_paths.astype(str).tobytes())
+        digest.update((ROOT / "models" / module).read_bytes())
+    digest.update(cache_names(reference_paths))
 
     def register(path, refs):
         face = describe(path, False)

@@ -1,0 +1,40 @@
+{
+  "task": "mismatch",
+  "source": "ePillID product mismatch controls",
+  "epoch": 1,
+  "threshold": 0.6697913408279419,
+  "train_count": 1318,
+  "val": {
+    "n": 442,
+    "accuracy": 0.9751131221719457,
+    "sensitivity": 0.9683257918552036,
+    "specificity": 0.9819004524886877,
+    "auc": 0.9969083352101717,
+    "tn": 217,
+    "fp": 4,
+    "fn": 7,
+    "tp": 214
+  },
+  "test": {
+    "n": 450,
+    "accuracy": 0.9733333333333334,
+    "sensitivity": 0.96,
+    "specificity": 0.9866666666666667,
+    "auc": 0.9952395061728394,
+    "tn": 222,
+    "fp": 3,
+    "fn": 9,
+    "tp": 216
+  },
+  "lookalike": {
+    "n": 450,
+    "accuracy": 0.6,
+    "sensitivity": 0.21333333333333335,
+    "specificity": 0.9866666666666667,
+    "auc": 0.7992987654320988,
+    "tn": 222,
+    "fp": 3,
+    "fn": 177,
+    "tp": 48
+  }
+}

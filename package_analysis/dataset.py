@@ -9,7 +9,7 @@ import cv2
 
 from .image_processing import save_image
 
-DATA = Path(__file__).resolve().parents[1] / "data/packaging"
+DATA = Path(__file__).resolve().parent / "data"
 RAW = DATA / "raw/images"
 IMAGES = RAW / "mobile_captured_drug_packs"
 PROCESSED = DATA / "processed"

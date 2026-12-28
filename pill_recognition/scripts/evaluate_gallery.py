@@ -5,7 +5,7 @@ from torch.utils.data import DataLoader
 from tqdm import tqdm
 
 
-from data.pill_dataset import (
+from pill_recognition.data.pill_dataset import (
     PairedPillDataset,
     image_transform
 )
@@ -16,7 +16,7 @@ from pill_recognition.models.similarity import compare_pill_embeddings
 
 import pandas as pd
 
-PROJECT_ROOT = Path(__file__).resolve().parents[2]
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
 
 DATA_DIR = PROJECT_ROOT / "data" / "processed"
 

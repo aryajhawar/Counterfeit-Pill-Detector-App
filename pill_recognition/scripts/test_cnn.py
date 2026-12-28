@@ -3,7 +3,7 @@ from pathlib import Path
 import torch
 from torch.utils.data import DataLoader
 
-from data.pill_dataset import (
+from pill_recognition.data.pill_dataset import (
     PairedPillDataset,
     image_transform
 )
@@ -11,7 +11,7 @@ from data.pill_dataset import (
 from pill_recognition.models.pill_cnn import PillCNN
 
 
-PROJECT_ROOT = Path(__file__).resolve().parents[2]
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
 
 
 def main():

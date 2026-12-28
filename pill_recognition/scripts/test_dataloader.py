@@ -3,9 +3,9 @@ from pathlib import Path
 import torch
 from torch.utils.data import DataLoader
 
-from data.pill_dataset import PillDataset, image_transform
+from pill_recognition.data.pill_dataset import PillDataset, image_transform
 
-PROJECT_ROOT = Path(__file__).resolve().parents[2]
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
 
 
 def main():

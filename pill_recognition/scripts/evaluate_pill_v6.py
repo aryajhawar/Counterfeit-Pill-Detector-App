@@ -11,11 +11,11 @@ import torch
 from torch.utils.data import DataLoader
 from tqdm import tqdm
 
-from data.pill_dataset import PairedPillDataset, PillDataset, image_transform
+from pill_recognition.data.pill_dataset import PairedPillDataset, PillDataset, image_transform
 from pill_recognition.models.pill_cnn import PillCNN
 from pill_recognition.models.pill_matcher_v6 import PillMatcherV6
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data" / "processed"
 
 

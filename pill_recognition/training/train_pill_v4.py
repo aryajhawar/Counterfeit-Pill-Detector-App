@@ -8,12 +8,12 @@ import torch.nn.functional as F
 from torch.utils.data import DataLoader, Subset
 from tqdm import tqdm
 
-from data.pill_dataset import CatalogMatchDataset
+from pill_recognition.data.pill_dataset import CatalogMatchDataset
 
 from pill_recognition.models.pill_cnn import PillCNN
 
 
-PROJECT_ROOT = Path(__file__).resolve().parents[2]
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
 
 DATA_DIR = PROJECT_ROOT / "data" / "processed"
 

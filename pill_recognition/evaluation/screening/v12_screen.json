@@ -1,0 +1,32 @@
+{
+  "task": "v12_reference_inconsistency",
+  "train_pairs": 659,
+  "wrong_references": 3954,
+  "thresholds": {
+    "max_discrepancy": 1.1734380722045898,
+    "min_gap": 0.05677825212478638
+  },
+  "verified_counterfeit_samples": 0,
+  "validation": {
+    "n": 221,
+    "review": 12,
+    "visual_match": 186,
+    "inconclusive": 23,
+    "wrong_id_among_visual_matches": 4,
+    "correct_id_overall": 213
+  },
+  "test": {
+    "n": 225,
+    "review": 8,
+    "visual_match": 193,
+    "inconclusive": 24,
+    "wrong_id_among_visual_matches": 4,
+    "correct_id_overall": 206
+  },
+  "mixed_product_controls": {
+    "n": 32,
+    "review": 18,
+    "visual_match": 5,
+    "inconclusive": 9
+  }
+}

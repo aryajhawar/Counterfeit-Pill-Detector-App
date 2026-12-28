@@ -1,28 +1,35 @@
-# Python environments
+# Environment and machine-local files
 .venv/
 venv/
-
-# Python cache files
 __pycache__/
-*.pyc
+*.py[cod]
+.pytest_cache/
+.DS_Store
+.env
 
-# Datasets
-data/raw/
-data/processed/
-
-# Trained model weights
-weights/
+# Local datasets, model checkpoints and feature caches for both CNNs
+**/data/raw/
+**/data/processed/
+**/weights/*
+!**/weights/README.md
 *.pth
 *.pt
 
-# Mac system files
-.DS_Store
+# Local shortcuts from the previous repository layout
+/data/raw
+/data/processed
+/data/annotations
+/data/packaging
+/docs
+/evaluation
+/weights
 
-# Secrets
-.env
-
-# Packaging dataset - keep locally
-data/packaging/raw/
-
-# Generated packaging outputs
-data/packaging/processed/
+# Keep incoming image archives and other loose uploads at the root out of Git
+/*.zip
+/*.jpg
+/*.jpeg
+/*.png
+/*.mp4
+/*.pdf
+/new_dataset_counterfeit_detection_model/
+/Counterfeit_med_detection.v1i.coco/

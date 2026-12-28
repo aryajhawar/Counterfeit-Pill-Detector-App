@@ -2,7 +2,7 @@ from pathlib import Path
 from itertools import combinations
 import pandas as pd
 
-PROJECT_ROOT = Path(__file__).resolve().parents[2]
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
 
 DATASET_ROOT = (
     PROJECT_ROOT / "data" / "raw" / "ePillID_data"

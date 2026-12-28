@@ -1,0 +1,9 @@
+resolved_path,text,center_x_pct,center_y_pct,spacing_pct,height_pct,ccw_turns,review_id,reviewer,verified
+data/raw/ePillID_data/classification_data/fcn_mix_weight/dr_224/41616-0636-83_PART_1_OF_1_CHAL10_SF_1A240D60.jpg,10,50,50,22,32,0,A,,pending
+data/raw/ePillID_data/classification_data/fcn_mix_weight/dr_224/00093-7465-98_PART_1_OF_1_CHAL10_SB_761DBB6D.jpg,7465,50,50,13,15,0,B,,pending
+data/raw/ePillID_data/classification_data/fcn_mix_weight/dr_224/00555-9028-58_PART_1_OF_2_CHAL10_SB_642FB23D.jpg,978,50,50,19,20,0,C,,pending
+data/raw/ePillID_data/classification_data/fcn_mix_weight/dr_224/53489-0531-01_PART_1_OF_1_CHAL10_SF_CD22E6D7.jpg,153,50,70,17,21,0,D,,pending
+data/raw/ePillID_data/classification_data/fcn_mix_weight/dr_224/00093-0199-01_PART_1_OF_1_CHAL10_SB_B6295B4A.jpg,199,50,50,22,24,0,E,,pending
+data/raw/ePillID_data/classification_data/fcn_mix_weight/dr_224/50111-0309-01_PART_1_OF_1_CHAL10_SF_8629434A.jpg,TV,50,50,21,32,0,F,,pending
+data/raw/ePillID_data/classification_data/fcn_mix_weight/dr_224/00093-7383-01_PART_1_OF_1_CHAL10_SB_56292B49.jpg,7383,50,50,16,18,0,G,,pending
+data/raw/ePillID_data/classification_data/fcn_mix_weight/dr_224/00093-7383-01_PART_1_OF_1_CHAL10_SF_56292B49.jpg,93,50,50,41,25,0,H,,pending

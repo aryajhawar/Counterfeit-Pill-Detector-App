@@ -11,16 +11,16 @@ from pill_recognition.models.pill_matcher_v8 import compare_text, combine
 from pill_recognition.models.pill_matcher_v7 import v6_prior
 from pill_recognition.training.train_imprint_v9 import REAL_OCR
 from pill_recognition.training.train_pill_v7 import get_device
-from pill_recognition.training.v7_features import ROOT, DATA, Images, Comparisons, cached
+from pill_recognition.training.v7_features import cache_path, ROOT, DATA, Images, Comparisons, cached
 from pill_recognition.training.v8_features import inputs
 
 
 def new_maps(paths, query):
     digest = hashlib.sha256(REAL_OCR.read_bytes())
-    digest.update((ROOT / "pill_recognition/models/read_imprints_v8.py").read_bytes())
+    digest.update((ROOT / "models/read_imprints_v8.py").read_bytes())
     digest.update(str(query).encode())
     for path in paths:
-        digest.update(f"{path}:{path.stat().st_mtime_ns}\n".encode())
+        digest.update(f"{cache_path(path)}:{path.stat().st_mtime_ns}\n".encode())
     return cached("v9_ocr_" + digest.hexdigest(),
                   lambda: read_maps(paths, REAL_OCR, get_device(), query, 16 if query else 48))
 
@@ -30,24 +30,24 @@ def setup():
     torch.set_num_threads(3)
 
 
-def train_examples():
+def train_examples(workers=4):
     setup()
     gallery = Images(DATA / "reference_gallery.csv", gallery=True)
     train = Images(DATA / "train_pairs.csv")
-    data = Comparisons(train, gallery, 5, 4, training=True)
+    data = Comparisons(train, gallery, 5, workers, training=True)
     # V7 was fitted on these pairs. Use the earlier visual prior for training
     # so the comparison head cannot simply learn V7's in-sample success.
     return data, data.candidates, v6_prior(data.features).numpy()
 
 
-def v8_shortlist(csv_path, workers=3):
+def v8_shortlist(csv_path, workers=3, width=2):
     """Keep the exact V8 order, including the gallery-wide OCR additions."""
     data, visual, refs, queries, lookup, candidates = inputs(csv_path, DATA / "reference_gallery.csv", workers)
     text, _ = compare_text(queries, refs, lookup, workers)
     scores, _ = combine(visual, text)
     ranking = np.argsort(-scores, axis=1, kind="stable")
     head = np.take_along_axis(candidates, ranking, axis=1)
-    indices = np.arange(len(head))[:, None], ranking[:, :2]
+    indices = np.arange(len(head))[:, None], ranking[:, :width]
     return data, head, visual[indices], text[indices], scores[indices]
 
 
@@ -69,8 +69,8 @@ def head_inputs(data, candidates, visual, workers, training=False):
     from pill_recognition.models.compare_v9 import register, comparison_inputs
     # Store the derived features only. Rebuild if a source, model or candidate changes.
     key = hashlib.sha256(REAL_OCR.read_bytes())
-    for name in ("pill_recognition/models/compare_v9.py", "pill_recognition/models/pill_matcher_v8.py", "pill_recognition/models/read_imprints_v8.py",
-                 "pill_recognition/training/v9_features.py"):
+    for name in ("models/compare_v9.py", "models/pill_matcher_v8.py", "models/read_imprints_v8.py",
+                 "training/v9_features.py"):
         key.update((ROOT / name).read_bytes())
     key.update((data.query.key + data.gallery.key).encode())
     key.update(candidates.tobytes())
