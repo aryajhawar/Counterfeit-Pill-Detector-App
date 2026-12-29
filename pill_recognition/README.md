@@ -14,6 +14,10 @@ Use this workflow for front and back photos of individual pills. Run commands fr
 
 [Dataset setup](#dataset-setup) · [V12](#v12-print-and-color-comparison) · [Published photo pilot](docs/published_pills.md) · [Packaging CNN](../package_analysis/)
 
+## Dual-view ResNet-18 pilot
+
+The [two-photo research classifier](docs/dual_view.md) reused the trained V5 encoder and fit a new head on 18 published pairs. It agreed with 2 of 6 agency labels. Verified phone-photo accuracy remains unknown.
+
 ## Two-sided pill screening experiment
 
 The [V12 two-photo guide](docs/pill_authenticity.md) covers screening with

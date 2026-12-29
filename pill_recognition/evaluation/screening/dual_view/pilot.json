@@ -1,0 +1,101 @@
+{
+  "task": "dual_view_publication_v1",
+  "encoder_sha256": "7abec3af463d473fb7de0936530cf047ef3f6b114dfd25cdd24a6b188ca53e55",
+  "dataset_sha256": "324f4c347cf0ac829ac6c14076caf4ecb83e608aa229d1845701de4de444a3dd",
+  "threshold": 0.0,
+  "seed": 42,
+  "epochs": 40,
+  "verified_accuracy": null,
+  "training_labels": {
+    "presumed_authentic": 8,
+    "counterfeit": 10
+  },
+  "limitation": "Published examples only. No verified genuine specimens or phone test set.",
+  "agency": {
+    "n": 6,
+    "flagged": 5,
+    "missed": 1,
+    "positive_recall": 0.6666666666666666,
+    "tn": 0,
+    "fp": 3,
+    "fn": 1,
+    "tp": 2,
+    "specificity": 0.0,
+    "macro_f1": 0.25,
+    "roc_auc": 0.22222222222222224,
+    "label_agreement": 0.3333333333333333,
+    "examples": [
+      {
+        "example": "example_15",
+        "source": "dea",
+        "product": "alprazolam",
+        "label": "agency_authentic",
+        "flagged": true
+      },
+      {
+        "example": "example_16",
+        "source": "dea",
+        "product": "alprazolam",
+        "label": "counterfeit",
+        "flagged": true
+      },
+      {
+        "example": "example_17",
+        "source": "dea",
+        "product": "oxycodone",
+        "label": "agency_authentic",
+        "flagged": true
+      },
+      {
+        "example": "example_18",
+        "source": "dea",
+        "product": "oxycodone",
+        "label": "counterfeit",
+        "flagged": true
+      },
+      {
+        "example": "example_19",
+        "source": "fda",
+        "product": "amphetamine",
+        "label": "agency_authentic",
+        "flagged": true
+      },
+      {
+        "example": "example_20",
+        "source": "fda",
+        "product": "amphetamine",
+        "label": "counterfeit",
+        "flagged": false
+      }
+    ]
+  },
+  "challenge": {
+    "n": 3,
+    "flagged": 3,
+    "missed": 0,
+    "positive_recall": 1.0,
+    "examples": [
+      {
+        "example": "vic_sep",
+        "source": "victoria",
+        "product": "oxycodone",
+        "label": "counterfeit",
+        "flagged": true
+      },
+      {
+        "example": "vic_feb",
+        "source": "victoria",
+        "product": "oxycodone",
+        "label": "counterfeit",
+        "flagged": true
+      },
+      {
+        "example": "qld_m30",
+        "source": "queensland",
+        "product": "oxycodone",
+        "label": "counterfeit",
+        "flagged": true
+      }
+    ]
+  }
+}
