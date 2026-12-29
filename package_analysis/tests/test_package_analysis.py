@@ -88,6 +88,16 @@ class PackagingTests(unittest.TestCase):
         self.assertEqual((bad["filename"], bad["readable"]), ("bad.jpeg", "False"))
         self.assertEqual((good["width"], good["height"], good["readable"]), ("300", "100", "True"))
 
+    def test_brand_manifest_preserves_camera_metadata(self):
+        self.image.rename(self.raw / "IMG_20210831_130059.jpg")
+        with redirect_stdout(io.StringIO()):
+            build_manifest(self.raw, self.manifest)
+        with self.manifest.open() as stream:
+            row = next(csv.DictReader(stream))
+        self.assertEqual(row["filename_type"], "img_timestamp")
+        self.assertEqual(row["capture_datetime"], "2021-08-31 13:00:59")
+        self.assertEqual(float(row["file_size_kb"]), round(int(row["file_size_bytes"]) / 1024, 2))
+
     def test_ocr_is_lazy_and_reader_reused(self):
         module = Mock()
         module.Reader.return_value.readtext.return_value = [([1, 2], "LOT", .97)]

@@ -12,6 +12,10 @@ Use this workflow for medication packaging, blister packs and printed labels. Ru
 | [evaluation](evaluation/) | Packaging reports and split summaries |
 | [tests](tests/) | Image processing, OCR and COCO tests |
 
+## Brand matching
+
+The [brand matching guide](docs/brand_matching.md) covers the ResNet-18 training and evaluation scripts for 632 labeled package photos. The reported 97.4% test score measures recognition of known products photographed in the same sessions. Counterfeit packaging was outside that evaluation.
+
 ## Dataset preparation and training
 
 The packaging classifier and COCO inventory use different inputs. Review the [data guide](data/) before training.
@@ -47,4 +51,4 @@ dataset leaves the previous manifest intact. Sampling skips unreadable
 JPEGs and reports their filenames. The comparison prints OCR confidence
 for both versions of an image. Assess accuracy against transcribed labels.
 Metadata extraction, reference matching and pipeline orchestration are
-placeholders. No custom packaging classifier has been trained.
+placeholders. The brand matching experiment runs separately.

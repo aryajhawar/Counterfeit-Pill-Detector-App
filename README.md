@@ -5,7 +5,7 @@ The project has two independent image workflows. Run all commands from the repos
 | Workflow | Input | Start here |
 |---|---|---|
 | **1 · [Pill recognition](pill_recognition/)** | Front and back photos of a pill | [Prepare ePillID](pill_recognition/README.md#dataset-setup) · [Screen two photos](pill_recognition/docs/pill_authenticity.md) · [V12 results](pill_recognition/evaluation/pill_v12_test_pairs_results.csv) |
-| **2 · [Packaging analysis](package_analysis/)** | Box, label and blister pack images | [Dataset inventory](package_analysis/docs/datasets.md) · [OCR and model training](package_analysis/README.md) |
+| **2 · [Packaging analysis](package_analysis/)** | Box, label and blister pack images | [Brand matching](package_analysis/docs/brand_matching.md) · [Dataset inventory](package_analysis/docs/datasets.md) · [OCR and model training](package_analysis/README.md) |
 
 V12 identifies pill products. The [counterfeit research pilot](pill_recognition/docs/published_pills.md) is separate. A visual match cannot establish authenticity, contents or safety.
 
