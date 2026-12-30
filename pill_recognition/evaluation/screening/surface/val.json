@@ -1,0 +1,80 @@
+{
+  "model_sha256": "749b8bcc6020e3339ce82a46205d9f75df411e19022c4081e10f61d460740614",
+  "verified_counterfeit_accuracy": null,
+  "verified_defect_accuracy": null,
+  "baseline": {
+    "n_per_group": 221,
+    "false_flags": 18,
+    "random_detected": 220,
+    "lookalike_detected": 177,
+    "specificity": 0.918552036199095,
+    "sensitivity": 0.8981900452488688,
+    "balanced_accuracy": 0.9083710407239819,
+    "accuracy": 0.9049773755656109,
+    "auc": 0.9654183984766896
+  },
+  "selected": {
+    "n_per_group": 221,
+    "false_flags": 16,
+    "random_detected": 220,
+    "lookalike_detected": 174,
+    "specificity": 0.9276018099547512,
+    "sensitivity": 0.8914027149321266,
+    "balanced_accuracy": 0.9095022624434389,
+    "accuracy": 0.9034690799396682,
+    "auc": 0.9629000225220614
+  },
+  "shortcut_audit": {
+    "auc": {
+      "log_file_size_difference": 0.5983497471386745,
+      "border_brightness_difference": 0.6326447042443849
+    },
+    "common_bins": {
+      "quartiles": [
+        [
+          0.061250454755956696,
+          5.314525462962964
+        ],
+        [
+          0.13584850164182427,
+          13.501157407407412
+        ],
+        [
+          0.2634191420429879,
+          41.05230034722223
+        ]
+      ],
+      "common_count_per_group": 139,
+      "false_flag_rate": 0.0862521594641781,
+      "random_detection_rate": 0.9928057553956835,
+      "lookalike_detection_rate": 0.7858754204869249,
+      "balanced_accuracy": 0.901544214238563
+    }
+  },
+  "matched": {
+    "new_flags": 4,
+    "removed_flags": 6,
+    "decisions": {
+      "counterfeit_suspected": 16,
+      "real_looking": 184,
+      "inconclusive": 21
+    }
+  },
+  "random": {
+    "new_flags": 0,
+    "removed_flags": 0,
+    "decisions": {
+      "counterfeit_suspected": 220,
+      "real_looking": 1
+    }
+  },
+  "lookalike": {
+    "new_flags": 7,
+    "removed_flags": 10,
+    "decisions": {
+      "counterfeit_suspected": 174,
+      "real_looking": 38,
+      "inconclusive": 9
+    }
+  }
+}

@@ -9,6 +9,10 @@ The project has two independent image workflows. Run all commands from the repos
 
 V12 identifies pill products. The [counterfeit research pilot](pill_recognition/docs/published_pills.md) is separate. A visual match cannot establish authenticity, contents or safety.
 
+## Experimental surface comparison
+
+The [surface and simulated mark study](pill_recognition/docs/surface.md) flagged 11 of 16 published counterfeit examples and 4 of 11 comparison controls. Lookalike detection fell to 157 of 225. The imprint screen remains the primary visual check.
+
 ## Imprint checks after identification
 
 The [imprint screen](pill_recognition/docs/imprint_anomaly.md) independently compares each face with other products. It flagged 162 of 225 lookalike swaps and 7 of 16 published counterfeit examples. Five published counterfeits looked consistent. Authenticity remains undetermined.

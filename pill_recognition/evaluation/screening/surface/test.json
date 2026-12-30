@@ -1,0 +1,99 @@
+{
+  "model_sha256": "749b8bcc6020e3339ce82a46205d9f75df411e19022c4081e10f61d460740614",
+  "verified_counterfeit_accuracy": null,
+  "verified_defect_accuracy": null,
+  "baseline": {
+    "n_per_group": 225,
+    "false_flags": 21,
+    "random_detected": 223,
+    "lookalike_detected": 162,
+    "specificity": 0.9066666666666666,
+    "sensitivity": 0.8555555555555556,
+    "balanced_accuracy": 0.8811111111111112,
+    "accuracy": 0.8725925925925926,
+    "auc": 0.9417283950617283
+  },
+  "selected": {
+    "n_per_group": 225,
+    "false_flags": 25,
+    "random_detected": 223,
+    "lookalike_detected": 157,
+    "specificity": 0.8888888888888888,
+    "sensitivity": 0.8444444444444446,
+    "balanced_accuracy": 0.8666666666666667,
+    "accuracy": 0.8592592592592593,
+    "auc": 0.9344000000000001
+  },
+  "shortcut_audit": {
+    "auc": {
+      "log_file_size_difference": 0.6163209876543211,
+      "border_brightness_difference": 0.6400641975308641
+    },
+    "common_bins": {
+      "quartiles": [
+        [
+          0.06307545061738296,
+          5.294994212962964
+        ],
+        [
+          0.14163226055914713,
+          14.237557870370367
+        ],
+        [
+          0.2683208269274715,
+          43.95732060185185
+        ]
+      ],
+      "common_count_per_group": 141,
+      "false_flag_rate": 0.13336157381646688,
+      "random_detection_rate": 0.9858156028368794,
+      "lookalike_detection_rate": 0.6977068352408219,
+      "balanced_accuracy": 0.8541998226111919
+    }
+  },
+  "matched": {
+    "new_flags": 11,
+    "removed_flags": 7,
+    "decisions": {
+      "real_looking": 184,
+      "counterfeit_suspected": 25,
+      "inconclusive": 16
+    }
+  },
+  "random": {
+    "new_flags": 0,
+    "removed_flags": 0,
+    "decisions": {
+      "counterfeit_suspected": 223,
+      "real_looking": 2
+    }
+  },
+  "lookalike": {
+    "new_flags": 8,
+    "removed_flags": 13,
+    "decisions": {
+      "counterfeit_suspected": 157,
+      "real_looking": 56,
+      "inconclusive": 12
+    }
+  },
+  "simulated_marks": {
+    "n": 225,
+    "original_flags": 13,
+    "spots": {
+      "flagged": 86,
+      "new_flags": 73,
+      "auc": 0.8517728395061728
+    },
+    "abrasion": {
+      "flagged": 38,
+      "new_flags": 26,
+      "auc": 0.7530962962962963
+    },
+    "line": {
+      "flagged": 41,
+      "new_flags": 31,
+      "auc": 0.7659851851851852
+    }
+  }
+}

@@ -14,6 +14,10 @@ Use this workflow for front and back photos of individual pills. Run commands fr
 
 [Dataset setup](#dataset-setup) · [V12](#v12-print-and-color-comparison) · [Published photo pilot](docs/published_pills.md) · [Packaging CNN](../package_analysis/)
 
+## Experimental surface comparison
+
+The [surface and simulated mark study](docs/surface.md) flagged 11 of 16 published counterfeit examples and 4 of 11 comparison controls. Lookalike detection fell to 157 of 225. The imprint screen remains the primary visual check.
+
 ## Imprint checks after identification
 
 The [imprint screen](docs/imprint_anomaly.md) independently compares each face with other products. It flagged 162 of 225 lookalike swaps and 7 of 16 published counterfeit examples. Five published counterfeits looked consistent. Authenticity remains undetermined.
