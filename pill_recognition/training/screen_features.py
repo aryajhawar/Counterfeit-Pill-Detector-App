@@ -57,7 +57,7 @@ def training(workers):
     return x, data.query.ids
 
 
-def ranked(path, workers):
+def ranked(path, workers, with_embeddings=False):
     data, ids, _, scores, local, printed, color, points = evidence(path, workers=workers)
     x = compare(data, ids, local, printed, color, points)
     order = np.argsort(-scores, axis=1, kind="stable")
@@ -66,10 +66,13 @@ def ranked(path, workers):
     gaps = scores[:, 0] - scores[:, 1]
     if not np.isfinite(scores).all():
         raise ValueError("Nonfinite V12 result")
-    return data.gallery.ids[ids], gaps, x
+    batch = data.gallery.ids[ids], gaps, x
+    if with_embeddings:
+        return batch, data.query.embeddings, data.gallery.embeddings
+    return batch
 
 
-def unlabeled(pairs, workers):
+def unlabeled(pairs, workers, with_embeddings=False):
     # The legacy dataset loader needs a valid ID to compute evaluation targets.
     # No real label or claim enters retrieval and no training targets are inserted.
     with (DATA/"reference_gallery.csv").open() as f:
@@ -81,4 +84,4 @@ def unlabeled(pairs, workers):
             writer.writerow(["front_path", "back_path", "pilltype_id"])
             for a, b in pairs:
                 writer.writerow([Path(a).resolve(), Path(b).resolve(), placeholder])
-        return ranked(path, workers)
+        return ranked(path, workers, with_embeddings)

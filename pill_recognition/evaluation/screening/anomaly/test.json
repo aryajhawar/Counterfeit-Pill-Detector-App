@@ -1,0 +1,561 @@
+{
+  "legacy": {
+    "n_per_group": 225,
+    "false_flags": 32,
+    "random_detected": 186,
+    "lookalike_detected": 87,
+    "specificity": 0.8577777777777778,
+    "sensitivity": 0.6066666666666667,
+    "balanced_accuracy": 0.7322222222222222,
+    "accuracy": 0.6903703703703704
+  },
+  "selected": {
+    "n_per_group": 225,
+    "false_flags": 22,
+    "random_detected": 223,
+    "lookalike_detected": 137,
+    "specificity": 0.9022222222222223,
+    "sensitivity": 0.8,
+    "balanced_accuracy": 0.8511111111111112,
+    "accuracy": 0.8340740740740741,
+    "auc": 0.9225185185185185
+  },
+  "shortcut_audit": {
+    "auc": {
+      "log_file_size_difference": 0.6163209876543211,
+      "border_brightness_difference": 0.6400641975308641
+    },
+    "common_bins": {
+      "quartiles": [
+        [
+          0.06307545061738296,
+          5.294994212962964
+        ],
+        [
+          0.14163226055914713,
+          14.237557870370367
+        ],
+        [
+          0.2683208269274715,
+          43.95732060185185
+        ]
+      ],
+      "common_count_per_group": 141,
+      "false_flag_rate": 0.1038410693980437,
+      "random_detection_rate": 0.9858156028368794,
+      "lookalike_detection_rate": 0.6114225293932688,
+      "balanced_accuracy": 0.8473889983585152
+    }
+  },
+  "matched_product_ids": 145,
+  "repeated_controls": 0,
+  "correctly_identified": 206,
+  "decisions": {
+    "matched": {
+      "real_looking": 186,
+      "counterfeit_suspected": 22,
+      "inconclusive": 17
+    },
+    "random": {
+      "counterfeit_suspected": 223,
+      "real_looking": 2
+    },
+    "lookalike": {
+      "counterfeit_suspected": 137,
+      "real_looking": 70,
+      "inconclusive": 18
+    }
+  },
+  "correct_id_real_looking": 180,
+  "wrong_id_real_looking": 6,
+  "model_sha256": "49aac01d27ad8981ea17012f5ca2de218976a75c25a1b24f0c0690b18895d7b3",
+  "verified_counterfeit_accuracy": null,
+  "published_examples": [
+    {
+      "example": "example_01",
+      "source": "study",
+      "product": "alprazolam",
+      "label": "presumed_authentic",
+      "score": 0.40690179345688754,
+      "flagged": false,
+      "research_label": "real_looking",
+      "identified": "618cad0a4b06cd02ad253e64499c65f20a562ef1d0bd55a9673c590f",
+      "ambiguous_id": false,
+      "ranking_gap": 0.11859950423240662,
+      "evidence": {
+        "reference_discrepancy": 1.0179860591888428,
+        "aspect_difference": 0.004807692307692346,
+        "color_difference": 0.0643698901907048,
+        "shared_reference_penalty": 0.05152350664138794
+      }
+    },
+    {
+      "example": "example_02",
+      "source": "study",
+      "product": "amphetamine",
+      "label": "presumed_authentic",
+      "score": 0.40064637665765057,
+      "flagged": false,
+      "research_label": "inconclusive",
+      "identified": "0514b725e6e73ed31c7f328d22e76e7d690f955318e5470d32080a02",
+      "ambiguous_id": true,
+      "ranking_gap": 0.012059688568115234,
+      "evidence": {
+        "reference_discrepancy": 1.4340728521347046,
+        "aspect_difference": 0.0,
+        "color_difference": 0.014405672285071364,
+        "shared_reference_penalty": 0.04234731197357178
+      }
+    },
+    {
+      "example": "example_03",
+      "source": "study",
+      "product": "amphetamine",
+      "label": "presumed_authentic",
+      "score": 0.48330257039921554,
+      "flagged": true,
+      "research_label": "counterfeit_suspected",
+      "identified": "b32495bdabc87177bf4e3bbc9712773cfa1cd8f2ac20c901ce860b34",
+      "ambiguous_id": false,
+      "ranking_gap": 0.06330887973308563,
+      "evidence": {
+        "reference_discrepancy": 2.821195363998413,
+        "aspect_difference": 0.019230769230769273,
+        "color_difference": 0.04960672559824874,
+        "shared_reference_penalty": 0.05913829803466797
+      }
+    },
+    {
+      "example": "example_04",
+      "source": "study",
+      "product": "amphetamine",
+      "label": "presumed_authentic",
+      "score": 0.3854944058871807,
+      "flagged": false,
+      "research_label": "inconclusive",
+      "identified": "e9899087514286859d9fa558829725feef7c6b2c0c1671896e6d18da",
+      "ambiguous_id": true,
+      "ranking_gap": 0.04917648434638977,
+      "evidence": {
+        "reference_discrepancy": 1.726272702217102,
+        "aspect_difference": 0.07692307692307687,
+        "color_difference": 0.0017025641376773005,
+        "shared_reference_penalty": 0.051658034324645996
+      }
+    },
+    {
+      "example": "example_05",
+      "source": "study",
+      "product": "amphetamine",
+      "label": "counterfeit",
+      "score": 0.28762098383558565,
+      "flagged": false,
+      "research_label": "real_looking",
+      "identified": "fa6d630ec90b75484aba2df0e70d1d6ff8e352d580f75446d4f3f91d",
+      "ambiguous_id": false,
+      "ranking_gap": 0.32915034890174866,
+      "evidence": {
+        "reference_discrepancy": 0.8127401471138,
+        "aspect_difference": 0.019230769230769273,
+        "color_difference": 0.1560801814615199,
+        "shared_reference_penalty": 0.014476656913757324
+      }
+    },
+    {
+      "example": "example_06",
+      "source": "study",
+      "product": "amphetamine",
+      "label": "counterfeit",
+      "score": 0.44292010364533413,
+      "flagged": true,
+      "research_label": "counterfeit_suspected",
+      "identified": "bb00b8574756b510badf1bfed806829b126d5b01dcbdb802cf96d7d0",
+      "ambiguous_id": true,
+      "ranking_gap": 0.031720250844955444,
+      "evidence": {
+        "reference_discrepancy": 0.9112095832824707,
+        "aspect_difference": 0.009615384615384581,
+        "color_difference": 0.3866755366968109,
+        "shared_reference_penalty": 0.03441065549850464
+      }
+    },
+    {
+      "example": "example_07",
+      "source": "study",
+      "product": "amphetamine",
+      "label": "counterfeit",
+      "score": 0.39431656412786575,
+      "flagged": false,
+      "research_label": "real_looking",
+      "identified": "fa6d630ec90b75484aba2df0e70d1d6ff8e352d580f75446d4f3f91d",
+      "ambiguous_id": false,
+      "ranking_gap": 0.09304031729698181,
+      "evidence": {
+        "reference_discrepancy": 0.7647237777709961,
+        "aspect_difference": 0.014423076923076983,
+        "color_difference": 0.07587474749001814,
+        "shared_reference_penalty": 0.03612351417541504
+      }
+    },
+    {
+      "example": "example_08",
+      "source": "study",
+      "product": "oxycodone",
+      "label": "presumed_authentic",
+      "score": 0.3992578039947459,
+      "flagged": false,
+      "research_label": "inconclusive",
+      "identified": "8ca9c8899bda3855f3a7464e2ff2a8554df06ee986e481879b626739",
+      "ambiguous_id": true,
+      "ranking_gap": 0.022763103246688843,
+      "evidence": {
+        "reference_discrepancy": 0.8566411733627319,
+        "aspect_difference": 0.019230769230769162,
+        "color_difference": 0.019167663893250687,
+        "shared_reference_penalty": 0.04318970441818237
+      }
+    },
+    {
+      "example": "example_09",
+      "source": "study",
+      "product": "oxycodone",
+      "label": "presumed_authentic",
+      "score": 0.2917664246816065,
+      "flagged": false,
+      "research_label": "real_looking",
+      "identified": "0e6c73d245b26439ff42596148cf211015b8a74c5b822936911d8d32",
+      "ambiguous_id": false,
+      "ranking_gap": 0.09296219050884247,
+      "evidence": {
+        "reference_discrepancy": 0.749054491519928,
+        "aspect_difference": 0.019230769230769273,
+        "color_difference": 0.0026764912220891422,
+        "shared_reference_penalty": 0.021863222122192383
+      }
+    },
+    {
+      "example": "example_10",
+      "source": "study",
+      "product": "oxycodone",
+      "label": "presumed_authentic",
+      "score": 0.3061000847865617,
+      "flagged": false,
+      "research_label": "inconclusive",
+      "identified": "9f82fa1f683c0eef12299e6179415fcc74acf6bade7a126df68e513b",
+      "ambiguous_id": true,
+      "ranking_gap": 0.041399478912353516,
+      "evidence": {
+        "reference_discrepancy": 1.076607584953308,
+        "aspect_difference": 0.014423076923076872,
+        "color_difference": 0.08009641545678144,
+        "shared_reference_penalty": 0.015538930892944336
+      }
+    },
+    {
+      "example": "example_11",
+      "source": "study",
+      "product": "oxycodone",
+      "label": "presumed_authentic",
+      "score": 0.3619499299995778,
+      "flagged": false,
+      "research_label": "real_looking",
+      "identified": "9021f370a682c59abf7e10b66d8ae4561f85829bceab8d39a11e06b9",
+      "ambiguous_id": false,
+      "ranking_gap": 0.11406663060188293,
+      "evidence": {
+        "reference_discrepancy": 1.125511884689331,
+        "aspect_difference": 0.019230769230769273,
+        "color_difference": 0.05687943708309101,
+        "shared_reference_penalty": 0.027619898319244385
+      }
+    },
+    {
+      "example": "example_12",
+      "source": "study",
+      "product": "oxycodone",
+      "label": "counterfeit",
+      "score": 0.34288585153961104,
+      "flagged": false,
+      "research_label": "real_looking",
+      "identified": "9f82fa1f683c0eef12299e6179415fcc74acf6bade7a126df68e513b",
+      "ambiguous_id": false,
+      "ranking_gap": 0.09548541903495789,
+      "evidence": {
+        "reference_discrepancy": 1.2560296058654785,
+        "aspect_difference": 0.05288461538461542,
+        "color_difference": 0.14638369012524424,
+        "shared_reference_penalty": 0.020829439163208008
+      }
+    },
+    {
+      "example": "example_13",
+      "source": "study",
+      "product": "oxycodone",
+      "label": "counterfeit",
+      "score": 0.46843284740152685,
+      "flagged": true,
+      "research_label": "counterfeit_suspected",
+      "identified": "7b106a6ce016fb12b1a10bfe67e2b9241b29518347fe75bf205bc0e8",
+      "ambiguous_id": false,
+      "ranking_gap": 0.12171994149684906,
+      "evidence": {
+        "reference_discrepancy": 1.9049153327941895,
+        "aspect_difference": 0.0,
+        "color_difference": 0.05214204351712673,
+        "shared_reference_penalty": 0.07501214742660522
+      }
+    },
+    {
+      "example": "example_14",
+      "source": "study",
+      "product": "oxycodone",
+      "label": "counterfeit",
+      "score": 0.38657416384265353,
+      "flagged": false,
+      "research_label": "inconclusive",
+      "identified": "378105ddc754f356b5c0e7abc030fd2a2fe072d65991ea84780facf3",
+      "ambiguous_id": true,
+      "ranking_gap": 0.01692938804626465,
+      "evidence": {
+        "reference_discrepancy": 2.327848434448242,
+        "aspect_difference": 0.07211538461538458,
+        "color_difference": 0.02243506415306344,
+        "shared_reference_penalty": 0.049531638622283936
+      }
+    },
+    {
+      "example": "example_15",
+      "source": "dea",
+      "product": "alprazolam",
+      "label": "agency_authentic",
+      "score": 0.30925676797458296,
+      "flagged": false,
+      "research_label": "real_looking",
+      "identified": "d97950aa331158473e0f6d36a2c323f857a2c9e070438be22e579151",
+      "ambiguous_id": false,
+      "ranking_gap": 0.06019318103790283,
+      "evidence": {
+        "reference_discrepancy": 1.538672924041748,
+        "aspect_difference": 0.004807692307692291,
+        "color_difference": 0.003818832802407902,
+        "shared_reference_penalty": 0.010102331638336182
+      }
+    },
+    {
+      "example": "example_16",
+      "source": "dea",
+      "product": "alprazolam",
+      "label": "counterfeit",
+      "score": 0.45961713467381415,
+      "flagged": true,
+      "research_label": "counterfeit_suspected",
+      "identified": "00004-0800-85_491E24C1",
+      "ambiguous_id": true,
+      "ranking_gap": 0.025004655122756958,
+      "evidence": {
+        "reference_discrepancy": 3.2551867961883545,
+        "aspect_difference": 0.0,
+        "color_difference": 0.00788733995244777,
+        "shared_reference_penalty": 0.04752075672149658
+      }
+    },
+    {
+      "example": "example_17",
+      "source": "dea",
+      "product": "oxycodone",
+      "label": "agency_authentic",
+      "score": 0.34911916566445467,
+      "flagged": false,
+      "research_label": "inconclusive",
+      "identified": "00555-9016-58_492FA48D",
+      "ambiguous_id": true,
+      "ranking_gap": 4.3720006942749023e-05,
+      "evidence": {
+        "reference_discrepancy": 2.4642162322998047,
+        "aspect_difference": 0.024038461538461564,
+        "color_difference": 0.018938583772111484,
+        "shared_reference_penalty": 0.020413994789123535
+      }
+    },
+    {
+      "example": "example_18",
+      "source": "dea",
+      "product": "oxycodone",
+      "label": "counterfeit",
+      "score": 0.3377847501908875,
+      "flagged": false,
+      "research_label": "inconclusive",
+      "identified": "00093-0576-06_6026B005",
+      "ambiguous_id": true,
+      "ranking_gap": 0.05450010299682617,
+      "evidence": {
+        "reference_discrepancy": 2.647336006164551,
+        "aspect_difference": 0.028846153846153855,
+        "color_difference": 0.026291867653176388,
+        "shared_reference_penalty": 0.02426004409790039
+      }
+    },
+    {
+      "example": "example_19",
+      "source": "fda",
+      "product": "amphetamine",
+      "label": "agency_authentic",
+      "score": 0.3176661052531574,
+      "flagged": false,
+      "research_label": "real_looking",
+      "identified": "fa6d630ec90b75484aba2df0e70d1d6ff8e352d580f75446d4f3f91d",
+      "ambiguous_id": false,
+      "ranking_gap": 0.4598013758659363,
+      "evidence": {
+        "reference_discrepancy": 1.1056365966796875,
+        "aspect_difference": 0.0,
+        "color_difference": 0.06890835107283963,
+        "shared_reference_penalty": 0.0335468053817749
+      }
+    },
+    {
+      "example": "example_20",
+      "source": "fda",
+      "product": "amphetamine",
+      "label": "counterfeit",
+      "score": 0.35697378402194363,
+      "flagged": false,
+      "research_label": "inconclusive",
+      "identified": "6fcb325dc1ca81325b99a479cd4fccc1f7bf4d1a71f149bc27d7b2e9",
+      "ambiguous_id": true,
+      "ranking_gap": 0.05559834837913513,
+      "evidence": {
+        "reference_discrepancy": 1.6036875247955322,
+        "aspect_difference": 0.0,
+        "color_difference": 0.01175087225687244,
+        "shared_reference_penalty": 0.03805243968963623
+      }
+    },
+    {
+      "example": "ct_202502",
+      "source": "cantest",
+      "product": "alprazolam",
+      "label": "counterfeit",
+      "score": 0.38277074017146245,
+      "flagged": false,
+      "research_label": "inconclusive",
+      "identified": "68ef17f31c4f2c0e483a7fe059b726c5ba45a7123861cef177bd01bd",
+      "ambiguous_id": true,
+      "ranking_gap": 5.960464477539063e-08,
+      "evidence": {
+        "reference_discrepancy": 2.268585443496704,
+        "aspect_difference": 0.0,
+        "color_difference": 0.013538699655851512,
+        "shared_reference_penalty": 0.032601118087768555
+      }
+    },
+    {
+      "example": "ct_202504",
+      "source": "cantest",
+      "product": "oxycodone",
+      "label": "counterfeit",
+      "score": 0.43541129547433366,
+      "flagged": false,
+      "research_label": "inconclusive",
+      "identified": "00378-2077-01_4426A255",
+      "ambiguous_id": true,
+      "ranking_gap": 0.03967784345149994,
+      "evidence": {
+        "reference_discrepancy": 4.589669227600098,
+        "aspect_difference": 0.0,
+        "color_difference": 0.03277840897894,
+        "shared_reference_penalty": 0.06494385004043579
+      }
+    },
+    {
+      "example": "ct_202603_y",
+      "source": "cantest",
+      "product": "alprazolam",
+      "label": "counterfeit",
+      "score": 0.40368350774148454,
+      "flagged": false,
+      "research_label": "real_looking",
+      "identified": "00555-0634-02_5D302EB1",
+      "ambiguous_id": false,
+      "ranking_gap": 0.11388900876045227,
+      "evidence": {
+        "reference_discrepancy": 2.222019672393799,
+        "aspect_difference": 0.019230769230769218,
+        "color_difference": 0.3641330103617036,
+        "shared_reference_penalty": 0.028574824333190918
+      }
+    },
+    {
+      "example": "ct_202603_w",
+      "source": "cantest",
+      "product": "alprazolam",
+      "label": "counterfeit",
+      "score": 0.33801991840698115,
+      "flagged": false,
+      "research_label": "real_looking",
+      "identified": "dfa381cc62fc3a0e00d266f0e698bb2edc83a7aaa69475d37d3379df",
+      "ambiguous_id": false,
+      "ranking_gap": 0.37295109033584595,
+      "evidence": {
+        "reference_discrepancy": 2.6922693252563477,
+        "aspect_difference": 0.0,
+        "color_difference": 0.011155458618102765,
+        "shared_reference_penalty": 0.03473168611526489
+      }
+    },
+    {
+      "example": "vic_sep",
+      "source": "victoria",
+      "product": "oxycodone",
+      "label": "counterfeit",
+      "score": 0.44949352261560416,
+      "flagged": true,
+      "research_label": "counterfeit_suspected",
+      "identified": "9f82fa1f683c0eef12299e6179415fcc74acf6bade7a126df68e513b",
+      "ambiguous_id": false,
+      "ranking_gap": 0.10584861040115356,
+      "evidence": {
+        "reference_discrepancy": 3.398578643798828,
+        "aspect_difference": 0.0,
+        "color_difference": 0.09733479417628813,
+        "shared_reference_penalty": 0.03990650177001953
+      }
+    },
+    {
+      "example": "vic_feb",
+      "source": "victoria",
+      "product": "oxycodone",
+      "label": "counterfeit",
+      "score": 0.45075696026377493,
+      "flagged": true,
+      "research_label": "counterfeit_suspected",
+      "identified": "00378-2072-01_8621435A",
+      "ambiguous_id": true,
+      "ranking_gap": 0.023417964577674866,
+      "evidence": {
+        "reference_discrepancy": 3.682307243347168,
+        "aspect_difference": 0.0,
+        "color_difference": 0.06533837857269253,
+        "shared_reference_penalty": 0.03433835506439209
+      }
+    },
+    {
+      "example": "qld_m30",
+      "source": "queensland",
+      "product": "oxycodone",
+      "label": "counterfeit",
+      "score": 0.30271614751349885,
+      "flagged": false,
+      "research_label": "real_looking",
+      "identified": "8ca9c8899bda3855f3a7464e2ff2a8554df06ee986e481879b626739",
+      "ambiguous_id": false,
+      "ranking_gap": 0.07368934154510498,
+      "evidence": {
+        "reference_discrepancy": 2.4943361282348633,
+        "aspect_difference": 0.0,
+        "color_difference": 0.011238472560759155,
+        "shared_reference_penalty": 0.03970932960510254
+      }
+    }
+  ]
+}

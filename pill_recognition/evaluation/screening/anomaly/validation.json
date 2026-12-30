@@ -1,0 +1,80 @@
+{
+  "task": "v12_pair_anomaly_v1",
+  "verified_counterfeit_accuracy": null,
+  "selection_iteration": 11,
+  "iterations": 16,
+  "training_matches": 659,
+  "training_controls": 1318,
+  "validation": {
+    "legacy": {
+      "n_per_group": 221,
+      "false_flags": 35,
+      "random_detected": 181,
+      "lookalike_detected": 88,
+      "specificity": 0.8416289592760181,
+      "sensitivity": 0.6085972850678733,
+      "balanced_accuracy": 0.7251131221719457,
+      "accuracy": 0.6862745098039216
+    },
+    "selected": {
+      "n_per_group": 221,
+      "false_flags": 20,
+      "random_detected": 214,
+      "lookalike_detected": 144,
+      "specificity": 0.9095022624434389,
+      "sensitivity": 0.8099547511312217,
+      "balanced_accuracy": 0.8597285067873304,
+      "accuracy": 0.8431372549019608,
+      "auc": 0.9386888065354927
+    },
+    "shortcut_audit": {
+      "auc": {
+        "log_file_size_difference": 0.5983497471386745,
+        "border_brightness_difference": 0.6326447042443849
+      },
+      "common_bins": {
+        "quartiles": [
+          [
+            0.061250454755956696,
+            5.314525462962964
+          ],
+          [
+            0.13584850164182427,
+            13.501157407407412
+          ],
+          [
+            0.2634191420429879,
+            41.05230034722223
+          ]
+        ],
+        "common_count_per_group": 139,
+        "false_flag_rate": 0.09754579834986099,
+        "random_detection_rate": 0.9547608971646213,
+        "lookalike_detection_rate": 0.6466522466057755,
+        "balanced_accuracy": 0.8515803867676688
+      }
+    },
+    "matched_product_ids": 141,
+    "repeated_controls": 2,
+    "correctly_identified": 213,
+    "decisions": {
+      "matched": {
+        "counterfeit_suspected": 20,
+        "real_looking": 182,
+        "inconclusive": 19
+      },
+      "random": {
+        "counterfeit_suspected": 214,
+        "inconclusive": 3,
+        "real_looking": 4
+      },
+      "lookalike": {
+        "counterfeit_suspected": 144,
+        "real_looking": 60,
+        "inconclusive": 17
+      }
+    },
+    "correct_id_real_looking": 178,
+    "wrong_id_real_looking": 4
+  }
+}
