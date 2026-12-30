@@ -14,6 +14,10 @@ Use this workflow for front and back photos of individual pills. Run commands fr
 
 [Dataset setup](#dataset-setup) · [V12](#v12-print-and-color-comparison) · [Published photo pilot](docs/published_pills.md) · [Packaging CNN](../package_analysis/)
 
+## Adaptive ensemble experiment
+
+The [adaptive ensemble](docs/adaptive.md) learns separate weights for pair, imprint and surface evidence on each photo pair. It caught 154 of 225 lookalike swaps and flagged 21 matched pairs. The imprint screen remains the primary research decision.
+
 ## Experimental surface comparison
 
 The [surface and simulated mark study](docs/surface.md) flagged 11 of 16 published counterfeit examples and 4 of 11 comparison controls. Lookalike detection fell to 157 of 225. The imprint screen remains the primary visual check.

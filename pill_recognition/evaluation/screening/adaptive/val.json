@@ -1,0 +1,78 @@
+{
+  "model_sha256": "092d80d46444938030f9987d69b284064121de7a1daa879412107bcf33501bd9",
+  "verified_counterfeit_accuracy": null,
+  "scoring": "cross_fitted",
+  "selected": {
+    "n_per_group": 221,
+    "false_flags": 15,
+    "random_detected": 219,
+    "lookalike_detected": 169,
+    "specificity": 0.9321266968325792,
+    "sensitivity": 0.8778280542986425,
+    "balanced_accuracy": 0.9049773755656109,
+    "accuracy": 0.8959276018099548,
+    "auc": 0.9612211052189759
+  },
+  "shortcut_audit": {
+    "auc": {
+      "log_file_size_difference": 0.5983497471386745,
+      "border_brightness_difference": 0.6326447042443849
+    },
+    "common_bins": {
+      "quartiles": [
+        [
+          0.061250454755956696,
+          5.314525462962964
+        ],
+        [
+          0.13584850164182427,
+          13.501157407407412
+        ],
+        [
+          0.2634191420429879,
+          41.05230034722223
+        ]
+      ],
+      "common_count_per_group": 139,
+      "false_flag_rate": 0.08700712932621524,
+      "random_detection_rate": 0.9856115107913669,
+      "lookalike_detection_rate": 0.7718956695876694,
+      "balanced_accuracy": 0.8958732304316515
+    }
+  },
+  "imprint": {
+    "n_per_group": 221,
+    "false_flags": 18,
+    "random_detected": 220,
+    "lookalike_detected": 177,
+    "specificity": 0.918552036199095,
+    "sensitivity": 0.8981900452488688,
+    "balanced_accuracy": 0.9083710407239819,
+    "accuracy": 0.9049773755656109
+  },
+  "surface": {
+    "n_per_group": 221,
+    "false_flags": 16,
+    "random_detected": 220,
+    "lookalike_detected": 174,
+    "specificity": 0.9276018099547512,
+    "sensitivity": 0.8914027149321266,
+    "balanced_accuracy": 0.9095022624434389,
+    "accuracy": 0.9034690799396682
+  },
+  "matched": {
+    "counterfeit_suspected": 15,
+    "real_looking": 185,
+    "inconclusive": 21
+  },
+  "random": {
+    "counterfeit_suspected": 219,
+    "inconclusive": 1,
+    "real_looking": 1
+  },
+  "lookalike": {
+    "counterfeit_suspected": 169,
+    "real_looking": 45,
+    "inconclusive": 7
+  }
+}

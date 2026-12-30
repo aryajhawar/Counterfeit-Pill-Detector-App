@@ -27,7 +27,7 @@ def load_model(path):
     return params
 
 
-def screen(front, back, checkpoint=MODEL, workers=4):
+def screen(front, back, checkpoint=MODEL, workers=4, *, with_evidence=False):
     if workers < 1:
         raise ValueError("Need at least one worker")
     setup()
@@ -53,6 +53,8 @@ def screen(front, back, checkpoint=MODEL, workers=4):
         row.update(threshold=model["threshold"], ranking_gap=first["ranking_gap"],
                    flagged=bool(row["flagged"]), ambiguous_id=first["ambiguous_id"],
                    authenticity="undetermined", warning=first["warning"])
+        if with_evidence:
+            return row, data, model["heads"]
         return row
 
 

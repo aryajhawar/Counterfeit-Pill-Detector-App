@@ -9,6 +9,10 @@ The project has two independent image workflows. Run all commands from the repos
 
 V12 identifies pill products. The [counterfeit research pilot](pill_recognition/docs/published_pills.md) is separate. A visual match cannot establish authenticity, contents or safety.
 
+## Adaptive ensemble experiment
+
+The [adaptive ensemble](pill_recognition/docs/adaptive.md) learns separate weights for pair, imprint and surface evidence on each photo pair. It caught 154 of 225 lookalike swaps and flagged 21 matched pairs. The imprint screen remains the primary research decision.
+
 ## Experimental surface comparison
 
 The [surface and simulated mark study](pill_recognition/docs/surface.md) flagged 11 of 16 published counterfeit examples and 4 of 11 comparison controls. Lookalike detection fell to 157 of 225. The imprint screen remains the primary visual check.

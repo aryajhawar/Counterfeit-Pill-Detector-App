@@ -1,0 +1,77 @@
+{
+  "model_sha256": "092d80d46444938030f9987d69b284064121de7a1daa879412107bcf33501bd9",
+  "verified_counterfeit_accuracy": null,
+  "scoring": "frozen",
+  "selected": {
+    "n_per_group": 225,
+    "false_flags": 21,
+    "random_detected": 223,
+    "lookalike_detected": 154,
+    "specificity": 0.9066666666666666,
+    "sensitivity": 0.8377777777777777,
+    "balanced_accuracy": 0.8722222222222222,
+    "accuracy": 0.8607407407407407,
+    "auc": 0.9453333333333334
+  },
+  "shortcut_audit": {
+    "auc": {
+      "log_file_size_difference": 0.6163209876543211,
+      "border_brightness_difference": 0.6400641975308641
+    },
+    "common_bins": {
+      "quartiles": [
+        [
+          0.06307545061738296,
+          5.294994212962964
+        ],
+        [
+          0.14163226055914713,
+          14.237557870370367
+        ],
+        [
+          0.2683208269274715,
+          43.95732060185185
+        ]
+      ],
+      "common_count_per_group": 141,
+      "false_flag_rate": 0.10501084755277255,
+      "random_detection_rate": 0.9858156028368794,
+      "lookalike_detection_rate": 0.6923729237354027,
+      "balanced_accuracy": 0.8670417078666843
+    }
+  },
+  "imprint": {
+    "n_per_group": 225,
+    "false_flags": 21,
+    "random_detected": 223,
+    "lookalike_detected": 162,
+    "specificity": 0.9066666666666666,
+    "sensitivity": 0.8555555555555556,
+    "balanced_accuracy": 0.8811111111111112,
+    "accuracy": 0.8725925925925926
+  },
+  "surface": {
+    "n_per_group": 225,
+    "false_flags": 25,
+    "random_detected": 223,
+    "lookalike_detected": 157,
+    "specificity": 0.8888888888888888,
+    "sensitivity": 0.8444444444444446,
+    "balanced_accuracy": 0.8666666666666667,
+    "accuracy": 0.8592592592592593
+  },
+  "matched": {
+    "real_looking": 189,
+    "inconclusive": 15,
+    "counterfeit_suspected": 21
+  },
+  "random": {
+    "counterfeit_suspected": 223,
+    "real_looking": 2
+  },
+  "lookalike": {
+    "counterfeit_suspected": 154,
+    "real_looking": 62,
+    "inconclusive": 9
+  }
+}

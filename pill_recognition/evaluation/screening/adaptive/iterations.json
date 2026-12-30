@@ -1,0 +1,325 @@
+[
+  {
+    "iteration": 1,
+    "config": {
+      "profile": "basic",
+      "context": "quality",
+      "penalty": 0.1,
+      "hard": 0.75
+    },
+    "threshold": 0.5844717976178588,
+    "n_per_group": 221,
+    "false_flags": 13,
+    "random_detected": 220,
+    "lookalike_detected": 164,
+    "specificity": 0.9411764705882353,
+    "sensitivity": 0.8687782805429864,
+    "balanced_accuracy": 0.9049773755656109,
+    "accuracy": 0.8929110105580694,
+    "auc": 0.96283859871829
+  },
+  {
+    "iteration": 2,
+    "config": {
+      "profile": "basic",
+      "context": "quality",
+      "penalty": 0.025,
+      "hard": 0.75
+    },
+    "threshold": 0.5918935628008957,
+    "n_per_group": 221,
+    "false_flags": 11,
+    "random_detected": 220,
+    "lookalike_detected": 161,
+    "specificity": 0.9502262443438914,
+    "sensitivity": 0.8619909502262444,
+    "balanced_accuracy": 0.9061085972850679,
+    "accuracy": 0.8914027149321267,
+    "auc": 0.9614463258328044
+  },
+  {
+    "iteration": 3,
+    "config": {
+      "profile": "support",
+      "context": "support",
+      "penalty": 0.1,
+      "hard": 0.75
+    },
+    "threshold": 0.5777407341798997,
+    "n_per_group": 221,
+    "false_flags": 15,
+    "random_detected": 220,
+    "lookalike_detected": 165,
+    "specificity": 0.9321266968325792,
+    "sensitivity": 0.8710407239819005,
+    "balanced_accuracy": 0.9015837104072398,
+    "accuracy": 0.8914027149321267,
+    "auc": 0.9614258512315472
+  },
+  {
+    "iteration": 4,
+    "config": {
+      "profile": "support",
+      "context": "support",
+      "penalty": 0.025,
+      "hard": 0.75
+    },
+    "threshold": 0.6048379112903989,
+    "n_per_group": 221,
+    "false_flags": 13,
+    "random_detected": 219,
+    "lookalike_detected": 161,
+    "specificity": 0.9411764705882353,
+    "sensitivity": 0.8597285067873304,
+    "balanced_accuracy": 0.9004524886877828,
+    "accuracy": 0.8868778280542986,
+    "auc": 0.9599721545422903
+  },
+  {
+    "iteration": 5,
+    "config": {
+      "profile": "overlap",
+      "context": "agreement",
+      "penalty": 0.1,
+      "hard": 0.75
+    },
+    "threshold": 0.5997603331934114,
+    "n_per_group": 221,
+    "false_flags": 12,
+    "random_detected": 219,
+    "lookalike_detected": 165,
+    "specificity": 0.9457013574660633,
+    "sensitivity": 0.8687782805429864,
+    "balanced_accuracy": 0.9072398190045249,
+    "accuracy": 0.8944193061840121,
+    "auc": 0.9609651727032616
+  },
+  {
+    "iteration": 6,
+    "config": {
+      "profile": "overlap",
+      "context": "agreement",
+      "penalty": 0.025,
+      "hard": 0.75
+    },
+    "threshold": 0.6278225292545649,
+    "n_per_group": 221,
+    "false_flags": 12,
+    "random_detected": 219,
+    "lookalike_detected": 160,
+    "specificity": 0.9457013574660633,
+    "sensitivity": 0.8574660633484164,
+    "balanced_accuracy": 0.9015837104072398,
+    "accuracy": 0.8868778280542986,
+    "auc": 0.9594602895108617
+  },
+  {
+    "iteration": 7,
+    "config": {
+      "profile": "rich",
+      "context": "joint",
+      "penalty": 0.1,
+      "hard": 0.75
+    },
+    "threshold": 0.5857210073902619,
+    "n_per_group": 221,
+    "false_flags": 15,
+    "random_detected": 219,
+    "lookalike_detected": 166,
+    "specificity": 0.9321266968325792,
+    "sensitivity": 0.8710407239819005,
+    "balanced_accuracy": 0.9015837104072398,
+    "accuracy": 0.8914027149321267,
+    "auc": 0.9604737822730902
+  },
+  {
+    "iteration": 8,
+    "config": {
+      "profile": "rich",
+      "context": "joint",
+      "penalty": 0.025,
+      "hard": 0.75
+    },
+    "threshold": 0.6304051553941106,
+    "n_per_group": 221,
+    "false_flags": 12,
+    "random_detected": 219,
+    "lookalike_detected": 160,
+    "specificity": 0.9457013574660633,
+    "sensitivity": 0.8574660633484164,
+    "balanced_accuracy": 0.9015837104072398,
+    "accuracy": 0.8868778280542986,
+    "auc": 0.9592350688970331
+  },
+  {
+    "iteration": 9,
+    "config": {
+      "profile": "overlap",
+      "context": "joint",
+      "penalty": 0.1,
+      "hard": 0.75
+    },
+    "threshold": 0.5988471501504332,
+    "n_per_group": 221,
+    "false_flags": 12,
+    "random_detected": 219,
+    "lookalike_detected": 165,
+    "specificity": 0.9457013574660633,
+    "sensitivity": 0.8687782805429864,
+    "balanced_accuracy": 0.9072398190045249,
+    "accuracy": 0.8944193061840121,
+    "auc": 0.9606990028869188
+  },
+  {
+    "iteration": 10,
+    "config": {
+      "profile": "overlap",
+      "context": "joint",
+      "penalty": 0.025,
+      "hard": 0.75
+    },
+    "threshold": 0.6195817835218967,
+    "n_per_group": 221,
+    "false_flags": 13,
+    "random_detected": 219,
+    "lookalike_detected": 161,
+    "specificity": 0.9411764705882353,
+    "sensitivity": 0.8597285067873304,
+    "balanced_accuracy": 0.9004524886877828,
+    "accuracy": 0.8868778280542986,
+    "auc": 0.9590815093876046
+  },
+  {
+    "iteration": 11,
+    "config": {
+      "profile": "basic",
+      "context": "support",
+      "penalty": 0.05,
+      "hard": 0.6
+    },
+    "threshold": 0.5613762005262384,
+    "n_per_group": 221,
+    "false_flags": 12,
+    "random_detected": 220,
+    "lookalike_detected": 162,
+    "specificity": 0.9457013574660633,
+    "sensitivity": 0.8642533936651584,
+    "balanced_accuracy": 0.9049773755656109,
+    "accuracy": 0.8914027149321267,
+    "auc": 0.9617534448516615
+  },
+  {
+    "iteration": 12,
+    "config": {
+      "profile": "overlap",
+      "context": "quality",
+      "penalty": 0.05,
+      "hard": 0.6
+    },
+    "threshold": 0.5309049259538303,
+    "n_per_group": 221,
+    "false_flags": 15,
+    "random_detected": 219,
+    "lookalike_detected": 169,
+    "specificity": 0.9321266968325792,
+    "sensitivity": 0.8778280542986425,
+    "balanced_accuracy": 0.9049773755656109,
+    "accuracy": 0.8959276018099548,
+    "auc": 0.9612211052189759
+  },
+  {
+    "iteration": 13,
+    "config": {
+      "profile": "rich",
+      "context": "agreement",
+      "penalty": 0.05,
+      "hard": 0.6
+    },
+    "threshold": 0.5798269639573237,
+    "n_per_group": 221,
+    "false_flags": 12,
+    "random_detected": 219,
+    "lookalike_detected": 162,
+    "specificity": 0.9457013574660633,
+    "sensitivity": 0.8619909502262444,
+    "balanced_accuracy": 0.9038461538461539,
+    "accuracy": 0.889894419306184,
+    "auc": 0.9607297147888044
+  },
+  {
+    "iteration": 14,
+    "config": {
+      "profile": "support",
+      "context": "joint",
+      "penalty": 0.05,
+      "hard": 0.6
+    },
+    "threshold": 0.604338768454622,
+    "n_per_group": 221,
+    "false_flags": 7,
+    "random_detected": 219,
+    "lookalike_detected": 157,
+    "specificity": 0.9683257918552036,
+    "sensitivity": 0.8506787330316743,
+    "balanced_accuracy": 0.909502262443439,
+    "accuracy": 0.889894419306184,
+    "auc": 0.9604533076718331
+  },
+  {
+    "iteration": 15,
+    "config": {
+      "profile": "overlap",
+      "context": "support",
+      "penalty": 0.05,
+      "hard": 0.6
+    },
+    "threshold": 0.568851508011964,
+    "n_per_group": 221,
+    "false_flags": 12,
+    "random_detected": 219,
+    "lookalike_detected": 164,
+    "specificity": 0.9457013574660633,
+    "sensitivity": 0.8665158371040724,
+    "balanced_accuracy": 0.9061085972850679,
+    "accuracy": 0.8929110105580694,
+    "auc": 0.9607297147888045
+  },
+  {
+    "iteration": 16,
+    "config": {
+      "profile": "basic",
+      "context": "support",
+      "penalty": 0.05,
+      "hard": 0.9
+    },
+    "threshold": 0.6443912562438523,
+    "n_per_group": 221,
+    "false_flags": 8,
+    "random_detected": 220,
+    "lookalike_detected": 156,
+    "specificity": 0.9638009049773756,
+    "sensitivity": 0.8506787330316743,
+    "balanced_accuracy": 0.907239819004525,
+    "accuracy": 0.8883861236802413,
+    "auc": 0.9617636821522901
+  },
+  {
+    "iteration": 17,
+    "config": {
+      "profile": "overlap",
+      "context": "quality",
+      "penalty": 0.05,
+      "hard": 0.9
+    },
+    "threshold": 0.6021431606828501,
+    "n_per_group": 221,
+    "false_flags": 15,
+    "random_detected": 219,
+    "lookalike_detected": 167,
+    "specificity": 0.9321266968325792,
+    "sensitivity": 0.8733031674208145,
+    "balanced_accuracy": 0.9027149321266968,
+    "accuracy": 0.8929110105580694,
+    "auc": 0.9607809012919474
+  }
+]
