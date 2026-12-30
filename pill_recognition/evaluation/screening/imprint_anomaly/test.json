@@ -1,0 +1,79 @@
+{
+  "verified_counterfeit_accuracy": null,
+  "model_sha256": "cba47d20c361840b09d859f160c4043aa73ddfae7ed3f45de1809f3d9e2bea11",
+  "baseline": {
+    "n_per_group": 225,
+    "false_flags": 22,
+    "random_detected": 223,
+    "lookalike_detected": 137,
+    "specificity": 0.9022222222222223,
+    "sensitivity": 0.8,
+    "balanced_accuracy": 0.8511111111111112,
+    "accuracy": 0.8340740740740741,
+    "auc": 0.9225185185185185
+  },
+  "selected": {
+    "n_per_group": 225,
+    "false_flags": 21,
+    "random_detected": 223,
+    "lookalike_detected": 162,
+    "specificity": 0.9066666666666666,
+    "sensitivity": 0.8555555555555556,
+    "balanced_accuracy": 0.8811111111111112,
+    "accuracy": 0.8725925925925926,
+    "auc": 0.9417283950617283
+  },
+  "shortcut_audit": {
+    "auc": {
+      "log_file_size_difference": 0.6163209876543211,
+      "border_brightness_difference": 0.6400641975308641
+    },
+    "common_bins": {
+      "quartiles": [
+        [
+          0.06307545061738296,
+          5.294994212962964
+        ],
+        [
+          0.14163226055914713,
+          14.237557870370367
+        ],
+        [
+          0.2683208269274715,
+          43.95732060185185
+        ]
+      ],
+      "common_count_per_group": 141,
+      "false_flag_rate": 0.09800004023538016,
+      "random_detection_rate": 0.9858156028368794,
+      "lookalike_detection_rate": 0.7178964811652223,
+      "balanced_accuracy": 0.8769280008828353
+    }
+  },
+  "matched": {
+    "new_flags": 11,
+    "removed_flags": 12,
+    "decisions": {
+      "real_looking": 184,
+      "counterfeit_suspected": 21,
+      "inconclusive": 20
+    }
+  },
+  "random": {
+    "new_flags": 1,
+    "removed_flags": 1,
+    "decisions": {
+      "counterfeit_suspected": 223,
+      "real_looking": 2
+    }
+  },
+  "lookalike": {
+    "new_flags": 33,
+    "removed_flags": 8,
+    "decisions": {
+      "counterfeit_suspected": 162,
+      "real_looking": 53,
+      "inconclusive": 10
+    }
+  }
+}

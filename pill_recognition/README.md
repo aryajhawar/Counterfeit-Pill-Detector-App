@@ -14,6 +14,10 @@ Use this workflow for front and back photos of individual pills. Run commands fr
 
 [Dataset setup](#dataset-setup) · [V12](#v12-print-and-color-comparison) · [Published photo pilot](docs/published_pills.md) · [Packaging CNN](../package_analysis/)
 
+## Imprint checks after identification
+
+The [imprint screen](docs/imprint_anomaly.md) independently compares each face with other products. It flagged 162 of 225 lookalike swaps and 7 of 16 published counterfeit examples. Five published counterfeits looked consistent. Authenticity remains undetermined.
+
 ## Anomaly detection after identification
 
 The [front and back anomaly screen](docs/pair_anomaly.md) compares the photos with each other and with V12's best reference. It reports visual inconsistencies, ambiguous IDs and close matches. The [evaluation](evaluation/screening/anomaly/test.json) shows 85.11% balanced accuracy on constructed mismatches and matched pairs. Only 5 of 16 published counterfeit examples were flagged. Authenticity remains undetermined.
