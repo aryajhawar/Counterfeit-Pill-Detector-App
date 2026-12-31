@@ -1,0 +1,2102 @@
+[
+  {
+    "iteration": 1,
+    "profile": "flow",
+    "depth": 2,
+    "original_weight": 1.0,
+    "thresholds": {
+      "dosage": 0.5,
+      "typography": 0.68,
+      "logo": 0.97,
+      "information": 0.81
+    },
+    "objective": 0.910400806806757,
+    "fields": {
+      "typography": {
+        "original": {
+          "n": 154,
+          "flagged": 13
+        },
+        "control": {
+          "n": 154,
+          "flagged": 11
+        },
+        "altered": {
+          "n": 154,
+          "flagged": 114
+        }
+      },
+      "information": {
+        "original": {
+          "n": 158,
+          "flagged": 9
+        },
+        "control": {
+          "n": 158,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 158,
+          "flagged": 158
+        },
+        "camera_control": {
+          "n": 158,
+          "flagged": 6
+        },
+        "camera_altered": {
+          "n": 158,
+          "flagged": 151
+        }
+      },
+      "dosage": {
+        "original": {
+          "n": 136,
+          "flagged": 1
+        },
+        "control": {
+          "n": 136,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 136,
+          "flagged": 136
+        }
+      },
+      "logo": {
+        "original": {
+          "n": 73,
+          "flagged": 10
+        },
+        "control": {
+          "n": 73,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 73,
+          "flagged": 73
+        },
+        "camera_control": {
+          "n": 73,
+          "flagged": 5
+        },
+        "camera_altered": {
+          "n": 73,
+          "flagged": 71
+        }
+      }
+    },
+    "standard": {
+      "pairs": 521,
+      "detected": 481,
+      "false_alarms": 11,
+      "sensitivity": 0.9232245681381958,
+      "false_alarm_rate": 0.02111324376199616,
+      "balanced": 0.9510556621880998
+    },
+    "camera": {
+      "pairs": 231,
+      "detected": 222,
+      "false_alarms": 11,
+      "sensitivity": 0.961038961038961,
+      "false_alarm_rate": 0.047619047619047616,
+      "balanced": 0.9567099567099567
+    },
+    "original_scored": 168,
+    "original_flagged": 27
+  },
+  {
+    "iteration": 2,
+    "profile": "flow",
+    "depth": 2,
+    "original_weight": 3.0,
+    "thresholds": {
+      "dosage": 0.5,
+      "typography": 0.63,
+      "logo": 0.96,
+      "information": 0.73
+    },
+    "objective": 0.9124672624240763,
+    "fields": {
+      "typography": {
+        "original": {
+          "n": 154,
+          "flagged": 14
+        },
+        "control": {
+          "n": 154,
+          "flagged": 17
+        },
+        "altered": {
+          "n": 154,
+          "flagged": 121
+        }
+      },
+      "information": {
+        "original": {
+          "n": 158,
+          "flagged": 8
+        },
+        "control": {
+          "n": 158,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 158,
+          "flagged": 158
+        },
+        "camera_control": {
+          "n": 158,
+          "flagged": 7
+        },
+        "camera_altered": {
+          "n": 158,
+          "flagged": 154
+        }
+      },
+      "dosage": {
+        "original": {
+          "n": 136,
+          "flagged": 1
+        },
+        "control": {
+          "n": 136,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 136,
+          "flagged": 136
+        }
+      },
+      "logo": {
+        "original": {
+          "n": 73,
+          "flagged": 10
+        },
+        "control": {
+          "n": 73,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 73,
+          "flagged": 73
+        },
+        "camera_control": {
+          "n": 73,
+          "flagged": 4
+        },
+        "camera_altered": {
+          "n": 73,
+          "flagged": 71
+        }
+      }
+    },
+    "standard": {
+      "pairs": 521,
+      "detected": 488,
+      "false_alarms": 17,
+      "sensitivity": 0.9366602687140115,
+      "false_alarm_rate": 0.03262955854126679,
+      "balanced": 0.9520153550863724
+    },
+    "camera": {
+      "pairs": 231,
+      "detected": 225,
+      "false_alarms": 11,
+      "sensitivity": 0.974025974025974,
+      "false_alarm_rate": 0.047619047619047616,
+      "balanced": 0.9632034632034632
+    },
+    "original_scored": 168,
+    "original_flagged": 27
+  },
+  {
+    "iteration": 3,
+    "profile": "flow",
+    "depth": 4,
+    "original_weight": 1.0,
+    "thresholds": {
+      "dosage": 0.52,
+      "typography": 0.51,
+      "logo": 0.99,
+      "information": 0.43
+    },
+    "objective": 0.9028224734318784,
+    "fields": {
+      "typography": {
+        "original": {
+          "n": 154,
+          "flagged": 22
+        },
+        "control": {
+          "n": 154,
+          "flagged": 21
+        },
+        "altered": {
+          "n": 154,
+          "flagged": 129
+        }
+      },
+      "information": {
+        "original": {
+          "n": 158,
+          "flagged": 8
+        },
+        "control": {
+          "n": 158,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 158,
+          "flagged": 157
+        },
+        "camera_control": {
+          "n": 158,
+          "flagged": 6
+        },
+        "camera_altered": {
+          "n": 158,
+          "flagged": 155
+        }
+      },
+      "dosage": {
+        "original": {
+          "n": 136,
+          "flagged": 1
+        },
+        "control": {
+          "n": 136,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 136,
+          "flagged": 136
+        }
+      },
+      "logo": {
+        "original": {
+          "n": 73,
+          "flagged": 10
+        },
+        "control": {
+          "n": 73,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 73,
+          "flagged": 73
+        },
+        "camera_control": {
+          "n": 73,
+          "flagged": 5
+        },
+        "camera_altered": {
+          "n": 73,
+          "flagged": 71
+        }
+      }
+    },
+    "standard": {
+      "pairs": 521,
+      "detected": 495,
+      "false_alarms": 21,
+      "sensitivity": 0.9500959692898272,
+      "false_alarm_rate": 0.04030710172744722,
+      "balanced": 0.95489443378119
+    },
+    "camera": {
+      "pairs": 231,
+      "detected": 226,
+      "false_alarms": 11,
+      "sensitivity": 0.9783549783549783,
+      "false_alarm_rate": 0.047619047619047616,
+      "balanced": 0.9653679653679653
+    },
+    "original_scored": 168,
+    "original_flagged": 35
+  },
+  {
+    "iteration": 4,
+    "profile": "flow",
+    "depth": 4,
+    "original_weight": 3.0,
+    "thresholds": {
+      "dosage": 0.5,
+      "typography": 0.51,
+      "logo": 0.99,
+      "information": 0.5
+    },
+    "objective": 0.9039250816362141,
+    "fields": {
+      "typography": {
+        "original": {
+          "n": 154,
+          "flagged": 21
+        },
+        "control": {
+          "n": 154,
+          "flagged": 18
+        },
+        "altered": {
+          "n": 154,
+          "flagged": 127
+        }
+      },
+      "information": {
+        "original": {
+          "n": 158,
+          "flagged": 9
+        },
+        "control": {
+          "n": 158,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 158,
+          "flagged": 158
+        },
+        "camera_control": {
+          "n": 158,
+          "flagged": 6
+        },
+        "camera_altered": {
+          "n": 158,
+          "flagged": 156
+        }
+      },
+      "dosage": {
+        "original": {
+          "n": 136,
+          "flagged": 1
+        },
+        "control": {
+          "n": 136,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 136,
+          "flagged": 136
+        }
+      },
+      "logo": {
+        "original": {
+          "n": 73,
+          "flagged": 12
+        },
+        "control": {
+          "n": 73,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 73,
+          "flagged": 73
+        },
+        "camera_control": {
+          "n": 73,
+          "flagged": 6
+        },
+        "camera_altered": {
+          "n": 73,
+          "flagged": 70
+        }
+      }
+    },
+    "standard": {
+      "pairs": 521,
+      "detected": 494,
+      "false_alarms": 18,
+      "sensitivity": 0.9481765834932822,
+      "false_alarm_rate": 0.0345489443378119,
+      "balanced": 0.9568138195777351
+    },
+    "camera": {
+      "pairs": 231,
+      "detected": 226,
+      "false_alarms": 12,
+      "sensitivity": 0.9783549783549783,
+      "false_alarm_rate": 0.05194805194805195,
+      "balanced": 0.9632034632034632
+    },
+    "original_scored": 168,
+    "original_flagged": 35
+  },
+  {
+    "iteration": 5,
+    "profile": "flow_delta",
+    "depth": 2,
+    "original_weight": 1.0,
+    "thresholds": {
+      "dosage": 0.66,
+      "typography": 0.6,
+      "logo": 0.97,
+      "information": 0.83
+    },
+    "objective": 0.9373933120622181,
+    "fields": {
+      "typography": {
+        "original": {
+          "n": 154,
+          "flagged": 5
+        },
+        "control": {
+          "n": 154,
+          "flagged": 11
+        },
+        "altered": {
+          "n": 154,
+          "flagged": 129
+        }
+      },
+      "information": {
+        "original": {
+          "n": 158,
+          "flagged": 9
+        },
+        "control": {
+          "n": 158,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 158,
+          "flagged": 158
+        },
+        "camera_control": {
+          "n": 158,
+          "flagged": 9
+        },
+        "camera_altered": {
+          "n": 158,
+          "flagged": 157
+        }
+      },
+      "dosage": {
+        "original": {
+          "n": 136,
+          "flagged": 1
+        },
+        "control": {
+          "n": 136,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 136,
+          "flagged": 136
+        }
+      },
+      "logo": {
+        "original": {
+          "n": 73,
+          "flagged": 9
+        },
+        "control": {
+          "n": 73,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 73,
+          "flagged": 73
+        },
+        "camera_control": {
+          "n": 73,
+          "flagged": 6
+        },
+        "camera_altered": {
+          "n": 73,
+          "flagged": 69
+        }
+      }
+    },
+    "standard": {
+      "pairs": 521,
+      "detected": 496,
+      "false_alarms": 11,
+      "sensitivity": 0.9520153550863724,
+      "false_alarm_rate": 0.02111324376199616,
+      "balanced": 0.9654510556621881
+    },
+    "camera": {
+      "pairs": 231,
+      "detected": 226,
+      "false_alarms": 15,
+      "sensitivity": 0.9783549783549783,
+      "false_alarm_rate": 0.06493506493506493,
+      "balanced": 0.9567099567099567
+    },
+    "original_scored": 168,
+    "original_flagged": 17
+  },
+  {
+    "iteration": 6,
+    "profile": "flow_delta",
+    "depth": 2,
+    "original_weight": 3.0,
+    "thresholds": {
+      "dosage": 0.5,
+      "typography": 0.68,
+      "logo": 0.96,
+      "information": 0.77
+    },
+    "objective": 0.9408972297695908,
+    "fields": {
+      "typography": {
+        "original": {
+          "n": 154,
+          "flagged": 6
+        },
+        "control": {
+          "n": 154,
+          "flagged": 6
+        },
+        "altered": {
+          "n": 154,
+          "flagged": 128
+        }
+      },
+      "information": {
+        "original": {
+          "n": 158,
+          "flagged": 10
+        },
+        "control": {
+          "n": 158,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 158,
+          "flagged": 158
+        },
+        "camera_control": {
+          "n": 158,
+          "flagged": 10
+        },
+        "camera_altered": {
+          "n": 158,
+          "flagged": 158
+        }
+      },
+      "dosage": {
+        "original": {
+          "n": 136,
+          "flagged": 1
+        },
+        "control": {
+          "n": 136,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 136,
+          "flagged": 136
+        }
+      },
+      "logo": {
+        "original": {
+          "n": 73,
+          "flagged": 8
+        },
+        "control": {
+          "n": 73,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 73,
+          "flagged": 73
+        },
+        "camera_control": {
+          "n": 73,
+          "flagged": 6
+        },
+        "camera_altered": {
+          "n": 73,
+          "flagged": 70
+        }
+      }
+    },
+    "standard": {
+      "pairs": 521,
+      "detected": 495,
+      "false_alarms": 6,
+      "sensitivity": 0.9500959692898272,
+      "false_alarm_rate": 0.011516314779270634,
+      "balanced": 0.9692898272552783
+    },
+    "camera": {
+      "pairs": 231,
+      "detected": 228,
+      "false_alarms": 16,
+      "sensitivity": 0.987012987012987,
+      "false_alarm_rate": 0.06926406926406926,
+      "balanced": 0.9588744588744589
+    },
+    "original_scored": 168,
+    "original_flagged": 17
+  },
+  {
+    "iteration": 7,
+    "profile": "flow_delta",
+    "depth": 4,
+    "original_weight": 1.0,
+    "thresholds": {
+      "dosage": 0.59,
+      "typography": 0.51,
+      "logo": 0.99,
+      "information": 0.54
+    },
+    "objective": 0.9331591345314956,
+    "fields": {
+      "typography": {
+        "original": {
+          "n": 154,
+          "flagged": 11
+        },
+        "control": {
+          "n": 154,
+          "flagged": 13
+        },
+        "altered": {
+          "n": 154,
+          "flagged": 135
+        }
+      },
+      "information": {
+        "original": {
+          "n": 158,
+          "flagged": 10
+        },
+        "control": {
+          "n": 158,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 158,
+          "flagged": 158
+        },
+        "camera_control": {
+          "n": 158,
+          "flagged": 11
+        },
+        "camera_altered": {
+          "n": 158,
+          "flagged": 158
+        }
+      },
+      "dosage": {
+        "original": {
+          "n": 136,
+          "flagged": 1
+        },
+        "control": {
+          "n": 136,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 136,
+          "flagged": 136
+        }
+      },
+      "logo": {
+        "original": {
+          "n": 73,
+          "flagged": 9
+        },
+        "control": {
+          "n": 73,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 73,
+          "flagged": 73
+        },
+        "camera_control": {
+          "n": 73,
+          "flagged": 5
+        },
+        "camera_altered": {
+          "n": 73,
+          "flagged": 70
+        }
+      }
+    },
+    "standard": {
+      "pairs": 521,
+      "detected": 502,
+      "false_alarms": 13,
+      "sensitivity": 0.963531669865643,
+      "false_alarm_rate": 0.02495201535508637,
+      "balanced": 0.9692898272552783
+    },
+    "camera": {
+      "pairs": 231,
+      "detected": 228,
+      "false_alarms": 16,
+      "sensitivity": 0.987012987012987,
+      "false_alarm_rate": 0.06926406926406926,
+      "balanced": 0.9588744588744589
+    },
+    "original_scored": 168,
+    "original_flagged": 22
+  },
+  {
+    "iteration": 8,
+    "profile": "flow_delta",
+    "depth": 4,
+    "original_weight": 3.0,
+    "thresholds": {
+      "dosage": 0.5,
+      "typography": 0.72,
+      "logo": 0.99,
+      "information": 0.58
+    },
+    "objective": 0.9359316291513988,
+    "fields": {
+      "typography": {
+        "original": {
+          "n": 154,
+          "flagged": 6
+        },
+        "control": {
+          "n": 154,
+          "flagged": 8
+        },
+        "altered": {
+          "n": 154,
+          "flagged": 127
+        }
+      },
+      "information": {
+        "original": {
+          "n": 158,
+          "flagged": 10
+        },
+        "control": {
+          "n": 158,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 158,
+          "flagged": 158
+        },
+        "camera_control": {
+          "n": 158,
+          "flagged": 11
+        },
+        "camera_altered": {
+          "n": 158,
+          "flagged": 158
+        }
+      },
+      "dosage": {
+        "original": {
+          "n": 136,
+          "flagged": 1
+        },
+        "control": {
+          "n": 136,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 136,
+          "flagged": 136
+        }
+      },
+      "logo": {
+        "original": {
+          "n": 73,
+          "flagged": 8
+        },
+        "control": {
+          "n": 73,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 73,
+          "flagged": 73
+        },
+        "camera_control": {
+          "n": 73,
+          "flagged": 4
+        },
+        "camera_altered": {
+          "n": 73,
+          "flagged": 70
+        }
+      }
+    },
+    "standard": {
+      "pairs": 521,
+      "detected": 494,
+      "false_alarms": 8,
+      "sensitivity": 0.9481765834932822,
+      "false_alarm_rate": 0.015355086372360844,
+      "balanced": 0.9664107485604606
+    },
+    "camera": {
+      "pairs": 231,
+      "detected": 228,
+      "false_alarms": 15,
+      "sensitivity": 0.987012987012987,
+      "false_alarm_rate": 0.06493506493506493,
+      "balanced": 0.961038961038961
+    },
+    "original_scored": 168,
+    "original_flagged": 19
+  },
+  {
+    "iteration": 9,
+    "profile": "flow_ink",
+    "depth": 2,
+    "original_weight": 1.0,
+    "thresholds": {
+      "dosage": 0.63,
+      "typography": 0.68,
+      "logo": 0.95,
+      "information": 0.67
+    },
+    "objective": 0.9301244484881721,
+    "fields": {
+      "typography": {
+        "original": {
+          "n": 154,
+          "flagged": 4
+        },
+        "control": {
+          "n": 154,
+          "flagged": 11
+        },
+        "altered": {
+          "n": 154,
+          "flagged": 123
+        }
+      },
+      "information": {
+        "original": {
+          "n": 158,
+          "flagged": 10
+        },
+        "control": {
+          "n": 158,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 158,
+          "flagged": 158
+        },
+        "camera_control": {
+          "n": 158,
+          "flagged": 11
+        },
+        "camera_altered": {
+          "n": 158,
+          "flagged": 158
+        }
+      },
+      "dosage": {
+        "original": {
+          "n": 136,
+          "flagged": 1
+        },
+        "control": {
+          "n": 136,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 136,
+          "flagged": 136
+        }
+      },
+      "logo": {
+        "original": {
+          "n": 73,
+          "flagged": 13
+        },
+        "control": {
+          "n": 73,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 73,
+          "flagged": 73
+        },
+        "camera_control": {
+          "n": 73,
+          "flagged": 6
+        },
+        "camera_altered": {
+          "n": 73,
+          "flagged": 71
+        }
+      }
+    },
+    "standard": {
+      "pairs": 521,
+      "detected": 490,
+      "false_alarms": 11,
+      "sensitivity": 0.9404990403071017,
+      "false_alarm_rate": 0.02111324376199616,
+      "balanced": 0.9596928982725528
+    },
+    "camera": {
+      "pairs": 231,
+      "detected": 229,
+      "false_alarms": 17,
+      "sensitivity": 0.9913419913419913,
+      "false_alarm_rate": 0.0735930735930736,
+      "balanced": 0.9588744588744589
+    },
+    "original_scored": 168,
+    "original_flagged": 19
+  },
+  {
+    "iteration": 10,
+    "profile": "flow_ink",
+    "depth": 2,
+    "original_weight": 3.0,
+    "thresholds": {
+      "dosage": 0.5,
+      "typography": 0.7,
+      "logo": 0.95,
+      "information": 0.72
+    },
+    "objective": 0.9338893943548455,
+    "fields": {
+      "typography": {
+        "original": {
+          "n": 154,
+          "flagged": 3
+        },
+        "control": {
+          "n": 154,
+          "flagged": 12
+        },
+        "altered": {
+          "n": 154,
+          "flagged": 126
+        }
+      },
+      "information": {
+        "original": {
+          "n": 158,
+          "flagged": 10
+        },
+        "control": {
+          "n": 158,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 158,
+          "flagged": 158
+        },
+        "camera_control": {
+          "n": 158,
+          "flagged": 11
+        },
+        "camera_altered": {
+          "n": 158,
+          "flagged": 158
+        }
+      },
+      "dosage": {
+        "original": {
+          "n": 136,
+          "flagged": 1
+        },
+        "control": {
+          "n": 136,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 136,
+          "flagged": 136
+        }
+      },
+      "logo": {
+        "original": {
+          "n": 73,
+          "flagged": 11
+        },
+        "control": {
+          "n": 73,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 73,
+          "flagged": 73
+        },
+        "camera_control": {
+          "n": 73,
+          "flagged": 6
+        },
+        "camera_altered": {
+          "n": 73,
+          "flagged": 69
+        }
+      }
+    },
+    "standard": {
+      "pairs": 521,
+      "detected": 493,
+      "false_alarms": 12,
+      "sensitivity": 0.946257197696737,
+      "false_alarm_rate": 0.023032629558541268,
+      "balanced": 0.9616122840690979
+    },
+    "camera": {
+      "pairs": 231,
+      "detected": 227,
+      "false_alarms": 17,
+      "sensitivity": 0.9826839826839827,
+      "false_alarm_rate": 0.0735930735930736,
+      "balanced": 0.9545454545454546
+    },
+    "original_scored": 168,
+    "original_flagged": 17
+  },
+  {
+    "iteration": 11,
+    "profile": "flow_ink",
+    "depth": 4,
+    "original_weight": 1.0,
+    "thresholds": {
+      "dosage": 0.59,
+      "typography": 0.7,
+      "logo": 0.95,
+      "information": 0.75
+    },
+    "objective": 0.933293512309827,
+    "fields": {
+      "typography": {
+        "original": {
+          "n": 154,
+          "flagged": 4
+        },
+        "control": {
+          "n": 154,
+          "flagged": 10
+        },
+        "altered": {
+          "n": 154,
+          "flagged": 125
+        }
+      },
+      "information": {
+        "original": {
+          "n": 158,
+          "flagged": 9
+        },
+        "control": {
+          "n": 158,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 158,
+          "flagged": 158
+        },
+        "camera_control": {
+          "n": 158,
+          "flagged": 8
+        },
+        "camera_altered": {
+          "n": 158,
+          "flagged": 158
+        }
+      },
+      "dosage": {
+        "original": {
+          "n": 136,
+          "flagged": 1
+        },
+        "control": {
+          "n": 136,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 136,
+          "flagged": 136
+        }
+      },
+      "logo": {
+        "original": {
+          "n": 73,
+          "flagged": 13
+        },
+        "control": {
+          "n": 73,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 73,
+          "flagged": 73
+        },
+        "camera_control": {
+          "n": 73,
+          "flagged": 7
+        },
+        "camera_altered": {
+          "n": 73,
+          "flagged": 71
+        }
+      }
+    },
+    "standard": {
+      "pairs": 521,
+      "detected": 492,
+      "false_alarms": 10,
+      "sensitivity": 0.944337811900192,
+      "false_alarm_rate": 0.019193857965451054,
+      "balanced": 0.9625719769673704
+    },
+    "camera": {
+      "pairs": 231,
+      "detected": 229,
+      "false_alarms": 15,
+      "sensitivity": 0.9913419913419913,
+      "false_alarm_rate": 0.06493506493506493,
+      "balanced": 0.9632034632034632
+    },
+    "original_scored": 168,
+    "original_flagged": 19
+  },
+  {
+    "iteration": 12,
+    "profile": "flow_ink",
+    "depth": 4,
+    "original_weight": 3.0,
+    "thresholds": {
+      "dosage": 0.5,
+      "typography": 0.8,
+      "logo": 0.95,
+      "information": 0.68
+    },
+    "objective": 0.9368095404275827,
+    "fields": {
+      "typography": {
+        "original": {
+          "n": 154,
+          "flagged": 0
+        },
+        "control": {
+          "n": 154,
+          "flagged": 5
+        },
+        "altered": {
+          "n": 154,
+          "flagged": 122
+        }
+      },
+      "information": {
+        "original": {
+          "n": 158,
+          "flagged": 9
+        },
+        "control": {
+          "n": 158,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 158,
+          "flagged": 158
+        },
+        "camera_control": {
+          "n": 158,
+          "flagged": 8
+        },
+        "camera_altered": {
+          "n": 158,
+          "flagged": 158
+        }
+      },
+      "dosage": {
+        "original": {
+          "n": 136,
+          "flagged": 1
+        },
+        "control": {
+          "n": 136,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 136,
+          "flagged": 136
+        }
+      },
+      "logo": {
+        "original": {
+          "n": 73,
+          "flagged": 12
+        },
+        "control": {
+          "n": 73,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 73,
+          "flagged": 73
+        },
+        "camera_control": {
+          "n": 73,
+          "flagged": 6
+        },
+        "camera_altered": {
+          "n": 73,
+          "flagged": 71
+        }
+      }
+    },
+    "standard": {
+      "pairs": 521,
+      "detected": 489,
+      "false_alarms": 5,
+      "sensitivity": 0.9385796545105566,
+      "false_alarm_rate": 0.009596928982725527,
+      "balanced": 0.9644913627639156
+    },
+    "camera": {
+      "pairs": 231,
+      "detected": 229,
+      "false_alarms": 14,
+      "sensitivity": 0.9913419913419913,
+      "false_alarm_rate": 0.06060606060606061,
+      "balanced": 0.9653679653679653
+    },
+    "original_scored": 168,
+    "original_flagged": 18
+  },
+  {
+    "iteration": 13,
+    "profile": "local",
+    "depth": 2,
+    "original_weight": 1.0,
+    "thresholds": {
+      "dosage": 0.5,
+      "typography": 0.71,
+      "logo": 0.94,
+      "information": 0.75
+    },
+    "objective": 0.9356495999202334,
+    "fields": {
+      "typography": {
+        "original": {
+          "n": 154,
+          "flagged": 4
+        },
+        "control": {
+          "n": 154,
+          "flagged": 5
+        },
+        "altered": {
+          "n": 154,
+          "flagged": 125
+        }
+      },
+      "information": {
+        "original": {
+          "n": 158,
+          "flagged": 9
+        },
+        "control": {
+          "n": 158,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 158,
+          "flagged": 158
+        },
+        "camera_control": {
+          "n": 158,
+          "flagged": 9
+        },
+        "camera_altered": {
+          "n": 158,
+          "flagged": 158
+        }
+      },
+      "dosage": {
+        "original": {
+          "n": 136,
+          "flagged": 1
+        },
+        "control": {
+          "n": 136,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 136,
+          "flagged": 136
+        }
+      },
+      "logo": {
+        "original": {
+          "n": 73,
+          "flagged": 12
+        },
+        "control": {
+          "n": 73,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 73,
+          "flagged": 73
+        },
+        "camera_control": {
+          "n": 73,
+          "flagged": 12
+        },
+        "camera_altered": {
+          "n": 73,
+          "flagged": 70
+        }
+      }
+    },
+    "standard": {
+      "pairs": 521,
+      "detected": 492,
+      "false_alarms": 5,
+      "sensitivity": 0.944337811900192,
+      "false_alarm_rate": 0.009596928982725527,
+      "balanced": 0.9673704414587332
+    },
+    "camera": {
+      "pairs": 231,
+      "detected": 228,
+      "false_alarms": 21,
+      "sensitivity": 0.987012987012987,
+      "false_alarm_rate": 0.09090909090909091,
+      "balanced": 0.948051948051948
+    },
+    "original_scored": 168,
+    "original_flagged": 18
+  },
+  {
+    "iteration": 14,
+    "profile": "local",
+    "depth": 2,
+    "original_weight": 3.0,
+    "thresholds": {
+      "dosage": 0.5,
+      "typography": 0.62,
+      "logo": 0.78,
+      "information": 0.56
+    },
+    "objective": 0.9319991940241461,
+    "fields": {
+      "typography": {
+        "original": {
+          "n": 154,
+          "flagged": 4
+        },
+        "control": {
+          "n": 154,
+          "flagged": 9
+        },
+        "altered": {
+          "n": 154,
+          "flagged": 134
+        }
+      },
+      "information": {
+        "original": {
+          "n": 158,
+          "flagged": 10
+        },
+        "control": {
+          "n": 158,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 158,
+          "flagged": 158
+        },
+        "camera_control": {
+          "n": 158,
+          "flagged": 11
+        },
+        "camera_altered": {
+          "n": 158,
+          "flagged": 158
+        }
+      },
+      "dosage": {
+        "original": {
+          "n": 136,
+          "flagged": 1
+        },
+        "control": {
+          "n": 136,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 136,
+          "flagged": 136
+        }
+      },
+      "logo": {
+        "original": {
+          "n": 73,
+          "flagged": 16
+        },
+        "control": {
+          "n": 73,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 73,
+          "flagged": 73
+        },
+        "camera_control": {
+          "n": 73,
+          "flagged": 16
+        },
+        "camera_altered": {
+          "n": 73,
+          "flagged": 73
+        }
+      }
+    },
+    "standard": {
+      "pairs": 521,
+      "detected": 501,
+      "false_alarms": 9,
+      "sensitivity": 0.9616122840690979,
+      "false_alarm_rate": 0.01727447216890595,
+      "balanced": 0.972168905950096
+    },
+    "camera": {
+      "pairs": 231,
+      "detected": 231,
+      "false_alarms": 27,
+      "sensitivity": 1.0,
+      "false_alarm_rate": 0.11688311688311688,
+      "balanced": 0.9415584415584416
+    },
+    "original_scored": 168,
+    "original_flagged": 22
+  },
+  {
+    "iteration": 15,
+    "profile": "local",
+    "depth": 4,
+    "original_weight": 1.0,
+    "thresholds": {
+      "dosage": 0.5,
+      "typography": 0.59,
+      "logo": 0.92,
+      "information": 0.54
+    },
+    "objective": 0.933432273101179,
+    "fields": {
+      "typography": {
+        "original": {
+          "n": 154,
+          "flagged": 3
+        },
+        "control": {
+          "n": 154,
+          "flagged": 7
+        },
+        "altered": {
+          "n": 154,
+          "flagged": 125
+        }
+      },
+      "information": {
+        "original": {
+          "n": 158,
+          "flagged": 9
+        },
+        "control": {
+          "n": 158,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 158,
+          "flagged": 158
+        },
+        "camera_control": {
+          "n": 158,
+          "flagged": 9
+        },
+        "camera_altered": {
+          "n": 158,
+          "flagged": 158
+        }
+      },
+      "dosage": {
+        "original": {
+          "n": 136,
+          "flagged": 1
+        },
+        "control": {
+          "n": 136,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 136,
+          "flagged": 136
+        }
+      },
+      "logo": {
+        "original": {
+          "n": 73,
+          "flagged": 13
+        },
+        "control": {
+          "n": 73,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 73,
+          "flagged": 73
+        },
+        "camera_control": {
+          "n": 73,
+          "flagged": 13
+        },
+        "camera_altered": {
+          "n": 73,
+          "flagged": 73
+        }
+      }
+    },
+    "standard": {
+      "pairs": 521,
+      "detected": 492,
+      "false_alarms": 7,
+      "sensitivity": 0.944337811900192,
+      "false_alarm_rate": 0.013435700575815739,
+      "balanced": 0.9654510556621881
+    },
+    "camera": {
+      "pairs": 231,
+      "detected": 231,
+      "false_alarms": 22,
+      "sensitivity": 1.0,
+      "false_alarm_rate": 0.09523809523809523,
+      "balanced": 0.9523809523809523
+    },
+    "original_scored": 168,
+    "original_flagged": 19
+  },
+  {
+    "iteration": 16,
+    "profile": "local",
+    "depth": 4,
+    "original_weight": 3.0,
+    "thresholds": {
+      "dosage": 0.5,
+      "typography": 0.76,
+      "logo": 0.5,
+      "information": 0.7
+    },
+    "objective": 0.9298060880258577,
+    "fields": {
+      "typography": {
+        "original": {
+          "n": 154,
+          "flagged": 0
+        },
+        "control": {
+          "n": 154,
+          "flagged": 4
+        },
+        "altered": {
+          "n": 154,
+          "flagged": 123
+        }
+      },
+      "information": {
+        "original": {
+          "n": 158,
+          "flagged": 9
+        },
+        "control": {
+          "n": 158,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 158,
+          "flagged": 158
+        },
+        "camera_control": {
+          "n": 158,
+          "flagged": 9
+        },
+        "camera_altered": {
+          "n": 158,
+          "flagged": 158
+        }
+      },
+      "dosage": {
+        "original": {
+          "n": 136,
+          "flagged": 1
+        },
+        "control": {
+          "n": 136,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 136,
+          "flagged": 136
+        }
+      },
+      "logo": {
+        "original": {
+          "n": 73,
+          "flagged": 16
+        },
+        "control": {
+          "n": 73,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 73,
+          "flagged": 73
+        },
+        "camera_control": {
+          "n": 73,
+          "flagged": 16
+        },
+        "camera_altered": {
+          "n": 73,
+          "flagged": 73
+        }
+      }
+    },
+    "standard": {
+      "pairs": 521,
+      "detected": 490,
+      "false_alarms": 4,
+      "sensitivity": 0.9404990403071017,
+      "false_alarm_rate": 0.007677543186180422,
+      "balanced": 0.9664107485604606
+    },
+    "camera": {
+      "pairs": 231,
+      "detected": 231,
+      "false_alarms": 25,
+      "sensitivity": 1.0,
+      "false_alarm_rate": 0.10822510822510822,
+      "balanced": 0.9458874458874459
+    },
+    "original_scored": 168,
+    "original_flagged": 21
+  },
+  {
+    "iteration": 17,
+    "profile": "all",
+    "depth": 2,
+    "original_weight": 1.0,
+    "thresholds": {
+      "dosage": 0.5,
+      "typography": 0.69,
+      "logo": 0.95,
+      "information": 0.81
+    },
+    "objective": 0.9324398218544092,
+    "fields": {
+      "typography": {
+        "original": {
+          "n": 154,
+          "flagged": 1
+        },
+        "control": {
+          "n": 154,
+          "flagged": 8
+        },
+        "altered": {
+          "n": 154,
+          "flagged": 121
+        }
+      },
+      "information": {
+        "original": {
+          "n": 158,
+          "flagged": 9
+        },
+        "control": {
+          "n": 158,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 158,
+          "flagged": 158
+        },
+        "camera_control": {
+          "n": 158,
+          "flagged": 10
+        },
+        "camera_altered": {
+          "n": 158,
+          "flagged": 158
+        }
+      },
+      "dosage": {
+        "original": {
+          "n": 136,
+          "flagged": 1
+        },
+        "control": {
+          "n": 136,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 136,
+          "flagged": 136
+        }
+      },
+      "logo": {
+        "original": {
+          "n": 73,
+          "flagged": 12
+        },
+        "control": {
+          "n": 73,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 73,
+          "flagged": 73
+        },
+        "camera_control": {
+          "n": 73,
+          "flagged": 6
+        },
+        "camera_altered": {
+          "n": 73,
+          "flagged": 70
+        }
+      }
+    },
+    "standard": {
+      "pairs": 521,
+      "detected": 488,
+      "false_alarms": 8,
+      "sensitivity": 0.9366602687140115,
+      "false_alarm_rate": 0.015355086372360844,
+      "balanced": 0.9606525911708254
+    },
+    "camera": {
+      "pairs": 231,
+      "detected": 228,
+      "false_alarms": 16,
+      "sensitivity": 0.987012987012987,
+      "false_alarm_rate": 0.06926406926406926,
+      "balanced": 0.9588744588744589
+    },
+    "original_scored": 168,
+    "original_flagged": 18
+  },
+  {
+    "iteration": 18,
+    "profile": "all",
+    "depth": 2,
+    "original_weight": 3.0,
+    "thresholds": {
+      "dosage": 0.5,
+      "typography": 0.71,
+      "logo": 0.92,
+      "information": 0.84
+    },
+    "objective": 0.9316599571254083,
+    "fields": {
+      "typography": {
+        "original": {
+          "n": 154,
+          "flagged": 1
+        },
+        "control": {
+          "n": 154,
+          "flagged": 12
+        },
+        "altered": {
+          "n": 154,
+          "flagged": 126
+        }
+      },
+      "information": {
+        "original": {
+          "n": 158,
+          "flagged": 9
+        },
+        "control": {
+          "n": 158,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 158,
+          "flagged": 158
+        },
+        "camera_control": {
+          "n": 158,
+          "flagged": 8
+        },
+        "camera_altered": {
+          "n": 158,
+          "flagged": 158
+        }
+      },
+      "dosage": {
+        "original": {
+          "n": 136,
+          "flagged": 1
+        },
+        "control": {
+          "n": 136,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 136,
+          "flagged": 136
+        }
+      },
+      "logo": {
+        "original": {
+          "n": 73,
+          "flagged": 14
+        },
+        "control": {
+          "n": 73,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 73,
+          "flagged": 73
+        },
+        "camera_control": {
+          "n": 73,
+          "flagged": 10
+        },
+        "camera_altered": {
+          "n": 73,
+          "flagged": 72
+        }
+      }
+    },
+    "standard": {
+      "pairs": 521,
+      "detected": 493,
+      "false_alarms": 12,
+      "sensitivity": 0.946257197696737,
+      "false_alarm_rate": 0.023032629558541268,
+      "balanced": 0.9616122840690979
+    },
+    "camera": {
+      "pairs": 231,
+      "detected": 230,
+      "false_alarms": 18,
+      "sensitivity": 0.9956709956709957,
+      "false_alarm_rate": 0.07792207792207792,
+      "balanced": 0.9588744588744589
+    },
+    "original_scored": 168,
+    "original_flagged": 19
+  },
+  {
+    "iteration": 19,
+    "profile": "all",
+    "depth": 4,
+    "original_weight": 1.0,
+    "thresholds": {
+      "dosage": 0.5,
+      "typography": 0.83,
+      "logo": 0.96,
+      "information": 0.74
+    },
+    "objective": 0.9356088856760643,
+    "fields": {
+      "typography": {
+        "original": {
+          "n": 154,
+          "flagged": 0
+        },
+        "control": {
+          "n": 154,
+          "flagged": 1
+        },
+        "altered": {
+          "n": 154,
+          "flagged": 117
+        }
+      },
+      "information": {
+        "original": {
+          "n": 158,
+          "flagged": 9
+        },
+        "control": {
+          "n": 158,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 158,
+          "flagged": 158
+        },
+        "camera_control": {
+          "n": 158,
+          "flagged": 9
+        },
+        "camera_altered": {
+          "n": 158,
+          "flagged": 158
+        }
+      },
+      "dosage": {
+        "original": {
+          "n": 136,
+          "flagged": 1
+        },
+        "control": {
+          "n": 136,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 136,
+          "flagged": 136
+        }
+      },
+      "logo": {
+        "original": {
+          "n": 73,
+          "flagged": 12
+        },
+        "control": {
+          "n": 73,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 73,
+          "flagged": 73
+        },
+        "camera_control": {
+          "n": 73,
+          "flagged": 6
+        },
+        "camera_altered": {
+          "n": 73,
+          "flagged": 71
+        }
+      }
+    },
+    "standard": {
+      "pairs": 521,
+      "detected": 484,
+      "false_alarms": 1,
+      "sensitivity": 0.9289827255278311,
+      "false_alarm_rate": 0.0019193857965451055,
+      "balanced": 0.963531669865643
+    },
+    "camera": {
+      "pairs": 231,
+      "detected": 229,
+      "false_alarms": 15,
+      "sensitivity": 0.9913419913419913,
+      "false_alarm_rate": 0.06493506493506493,
+      "balanced": 0.9632034632034632
+    },
+    "original_scored": 168,
+    "original_flagged": 18
+  },
+  {
+    "iteration": 20,
+    "profile": "all",
+    "depth": 4,
+    "original_weight": 3.0,
+    "thresholds": {
+      "dosage": 0.5,
+      "typography": 0.57,
+      "logo": 0.96,
+      "information": 0.59
+    },
+    "objective": 0.9398926681124378,
+    "fields": {
+      "typography": {
+        "original": {
+          "n": 154,
+          "flagged": 3
+        },
+        "control": {
+          "n": 154,
+          "flagged": 11
+        },
+        "altered": {
+          "n": 154,
+          "flagged": 130
+        }
+      },
+      "information": {
+        "original": {
+          "n": 158,
+          "flagged": 9
+        },
+        "control": {
+          "n": 158,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 158,
+          "flagged": 158
+        },
+        "camera_control": {
+          "n": 158,
+          "flagged": 9
+        },
+        "camera_altered": {
+          "n": 158,
+          "flagged": 158
+        }
+      },
+      "dosage": {
+        "original": {
+          "n": 136,
+          "flagged": 1
+        },
+        "control": {
+          "n": 136,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 136,
+          "flagged": 136
+        }
+      },
+      "logo": {
+        "original": {
+          "n": 73,
+          "flagged": 11
+        },
+        "control": {
+          "n": 73,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 73,
+          "flagged": 73
+        },
+        "camera_control": {
+          "n": 73,
+          "flagged": 6
+        },
+        "camera_altered": {
+          "n": 73,
+          "flagged": 72
+        }
+      }
+    },
+    "standard": {
+      "pairs": 521,
+      "detected": 497,
+      "false_alarms": 11,
+      "sensitivity": 0.9539347408829175,
+      "false_alarm_rate": 0.02111324376199616,
+      "balanced": 0.9664107485604606
+    },
+    "camera": {
+      "pairs": 231,
+      "detected": 230,
+      "false_alarms": 15,
+      "sensitivity": 0.9956709956709957,
+      "false_alarm_rate": 0.06493506493506493,
+      "balanced": 0.9653679653679653
+    },
+    "original_scored": 168,
+    "original_flagged": 17
+  }
+]

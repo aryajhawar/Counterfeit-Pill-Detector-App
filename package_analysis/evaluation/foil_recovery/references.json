@@ -1,0 +1,389 @@
+{
+  "Dolo-650": {
+    "1": {
+      "uid": "dc2d8e499ad734593dd42cb0831868eba16faf43d2ccf5e151f05cf9f15e7f15",
+      "rotate": 1,
+      "regions": {
+        "typography": [
+          15,
+          184,
+          44,
+          228
+        ],
+        "information": [
+          142,
+          199,
+          302,
+          213
+        ],
+        "dosage": [
+          16,
+          184,
+          43,
+          205
+        ]
+      },
+      "number": "650",
+      "unit": "mg",
+      "turn_number": 3
+    },
+    "2": {
+      "uid": "7878f1e385612367f19d92982a693b72b0058c8ed03239dba571fcf558ec3809",
+      "rotate": 1,
+      "regions": {
+        "typography": [
+          23,
+          14,
+          52,
+          59
+        ],
+        "information": [
+          161,
+          193,
+          310,
+          207
+        ],
+        "dosage": [
+          23,
+          14,
+          51,
+          36
+        ]
+      },
+      "number": "650",
+      "unit": "mg",
+      "turn_number": 3
+    },
+    "3": {
+      "uid": "b48e8d82880b021c6666ccb374dad1968f5cd34e1fb94b98818b08d9bb70304c",
+      "rotate": 1,
+      "regions": {
+        "typography": [
+          0,
+          177,
+          19,
+          219
+        ],
+        "information": [
+          138,
+          193,
+          290,
+          206
+        ],
+        "dosage": [
+          0,
+          177,
+          19,
+          197
+        ]
+      },
+      "number": "650",
+      "unit": "mg",
+      "turn_number": 3
+    }
+  },
+  "Redotil": {
+    "2": {
+      "uid": "6e6ebe90957fc6fc1dc07d1cfd19df9e89df6924f08a264c5b7ecea08cd0aef9",
+      "rotate": 3,
+      "regions": {
+        "typography": [
+          74,
+          123,
+          122,
+          132
+        ],
+        "information": [
+          68,
+          110,
+          205,
+          119
+        ],
+        "dosage": [
+          83,
+          117,
+          108,
+          124
+        ],
+        "logo": [
+          194,
+          105,
+          271,
+          116
+        ]
+      },
+      "number": "100",
+      "unit": "mg",
+      "turn_number": 0
+    },
+    "3": {
+      "uid": "e1537fbd4a745e4b5fb208711813d28f8198c139b79a14e8f885f82966e07ecf",
+      "rotate": 3,
+      "regions": {
+        "typography": [
+          29,
+          148,
+          96,
+          158
+        ],
+        "information": [
+          32,
+          132,
+          188,
+          141
+        ],
+        "dosage": [
+          45,
+          139,
+          75,
+          149
+        ],
+        "logo": [
+          174,
+          120,
+          271,
+          133
+        ]
+      },
+      "number": "100",
+      "unit": "mg",
+      "turn_number": 0
+    }
+  },
+  "M-Strong": {
+    "3": {
+      "uid": "a85828e0a7b659ded9216ba2d5b2b372060ba41f839397d0961087322b1cb5cc",
+      "rotate": 2,
+      "regions": {
+        "typography": [
+          50,
+          165,
+          118,
+          179
+        ],
+        "information": [
+          47,
+          140,
+          237,
+          166
+        ],
+        "logo": [
+          202,
+          78,
+          243,
+          115
+        ]
+      },
+      "number": null,
+      "unit": null,
+      "turn_number": 0
+    }
+  },
+  "Udapa-Trio": {
+    "2": {
+      "uid": "2d74dc31cb6ca6b54cf75a8291bbd860b24d7bacde268d734a24dd7b02ce5f63",
+      "rotate": 2,
+      "regions": {
+        "typography": [
+          15,
+          96,
+          84,
+          118
+        ],
+        "information": [
+          104,
+          50,
+          260,
+          76
+        ],
+        "dosage": [
+          228,
+          70,
+          251,
+          87
+        ],
+        "logo": [
+          302,
+          19,
+          338,
+          43
+        ]
+      },
+      "number": "500",
+      "unit": "mg",
+      "turn_number": 0
+    },
+    "3": {
+      "uid": "b2b3a8d2854ed89bcfc2a9a73b894f34a8ea29e247d9c50bebb4a5676fb314d9",
+      "rotate": 0,
+      "regions": {
+        "typography": [
+          29,
+          210,
+          101,
+          232
+        ],
+        "information": [
+          108,
+          170,
+          238,
+          192
+        ],
+        "dosage": [
+          186,
+          190,
+          214,
+          211
+        ],
+        "logo": [
+          265,
+          151,
+          313,
+          177
+        ]
+      },
+      "number": "500",
+      "unit": "mg",
+      "turn_number": 0
+    }
+  },
+  "Tayo60k": {
+    "4": {
+      "uid": "91e7697f9e1181240362291d5161622e254ed3d6bdb4cc36779c95ef55ca87f7",
+      "rotate": 0,
+      "regions": {
+        "typography": [
+          23,
+          113,
+          95,
+          129
+        ],
+        "information": [
+          22,
+          97,
+          111,
+          116
+        ]
+      },
+      "number": null,
+      "unit": null,
+      "turn_number": 0
+    }
+  },
+  "Gluxit10": {
+    "2": {
+      "uid": "f0d6f55a0253be8bf1f470d217addd9b07385ed56d3013c551a59216825bceee",
+      "rotate": 2,
+      "regions": {
+        "typography": [
+          9,
+          0,
+          92,
+          22
+        ],
+        "information": [
+          18,
+          122,
+          279,
+          163
+        ],
+        "dosage": [
+          282,
+          116,
+          320,
+          150
+        ]
+      },
+      "number": "10",
+      "unit": "mg",
+      "turn_number": 0
+    }
+  },
+  "Bifilac": {
+    "4": {
+      "uid": "7c1c8fdd1659782761465692d874da59338541082569e03e43d596bb5e4e93c7",
+      "rotate": 0,
+      "regions": {
+        "typography": [
+          163,
+          103,
+          290,
+          128
+        ],
+        "information": [
+          83,
+          130,
+          263,
+          149
+        ]
+      },
+      "number": null,
+      "unit": null,
+      "turn_number": 0
+    }
+  },
+  "Montair": {
+    "3": {
+      "uid": "3ceb59d03c467a3e8d4b1bc5750f226088f2fbb23223f793f3ba531266875c4e",
+      "rotate": 0,
+      "regions": {
+        "typography": [
+          29,
+          194,
+          118,
+          220
+        ],
+        "information": [
+          35,
+          167,
+          295,
+          202
+        ],
+        "dosage": [
+          330,
+          174,
+          348,
+          204
+        ],
+        "logo": [
+          36,
+          119,
+          90,
+          143
+        ]
+      },
+      "number": "5",
+      "unit": "mg",
+      "turn_number": 0
+    }
+  },
+  "Allegra": {
+    "1": {
+      "uid": "42e9546532f5032377b905c49f0e59428e99e01b43284d3b66767c7081af0a04",
+      "rotate": 2,
+      "regions": {
+        "typography": [
+          168,
+          113,
+          212,
+          125
+        ],
+        "information": [
+          169,
+          127,
+          265,
+          136
+        ],
+        "dosage": [
+          316,
+          105,
+          333,
+          116
+        ]
+      },
+      "number": "120",
+      "unit": "mg",
+      "turn_number": 0
+    }
+  }
+}

@@ -1,0 +1,2042 @@
+{
+  "608d4fe2499cd5e4008d0ddb153a31612cf0c0232616aa993ba4b8b1373cbf2c": {
+    "result": "Inconclusive",
+    "fields": {
+      "typography": {
+        "score": 0.09004680363333817,
+        "threshold": 0.68,
+        "review": false
+      },
+      "information": {
+        "score": 0.018957321184234818,
+        "threshold": 0.77,
+        "review": false
+      },
+      "dosage": {
+        "score": 0.0008712085167301993,
+        "threshold": 0.5,
+        "review": false,
+        "expected": "650",
+        "reference_unit": "mg",
+        "read": "35",
+        "confirmed": false,
+        "original_read": "24",
+        "original_support": 0.14305521441828684,
+        "recovered_read": "35",
+        "support": 0.07156750606920939,
+        "margin": 0.04058059697986084,
+        "votes": 2
+      }
+    },
+    "missing": [],
+    "flagged": [],
+    "authenticity": "undetermined",
+    "reference": "dc2d8e499ad734593dd42cb0831868eba16faf43d2ccf5e151f05cf9f15e7f15",
+    "inliers": 213,
+    "route": "alternate"
+  },
+  "19de7a1cbdc8c033228caa9be5cf7a225e9017acd57bbd9a0b1066933eec949f": {
+    "result": "Inconclusive",
+    "fields": {
+      "typography": {
+        "score": 0.21292173092487157,
+        "threshold": 0.68,
+        "review": false
+      },
+      "information": {
+        "score": 0.0252919404283913,
+        "threshold": 0.77,
+        "review": false
+      },
+      "dosage": {
+        "score": 0.0008717452389477911,
+        "threshold": 0.5,
+        "review": false,
+        "expected": "650",
+        "reference_unit": "mg",
+        "read": "1",
+        "confirmed": false,
+        "original_read": "2",
+        "original_support": 0.22097710063759823,
+        "recovered_read": "1",
+        "support": 0.035760377416232815,
+        "margin": 0.007413318380024236,
+        "votes": 1
+      }
+    },
+    "missing": [],
+    "flagged": [],
+    "authenticity": "undetermined",
+    "reference": "dc2d8e499ad734593dd42cb0831868eba16faf43d2ccf5e151f05cf9f15e7f15",
+    "inliers": 146,
+    "route": "alternate"
+  },
+  "959622b175cde1fcbee50a4b66b8db24fe87ebc3223873d72a239a74a6c0173f": {
+    "result": "Inconclusive",
+    "fields": {
+      "typography": {
+        "score": 0.1691555824922716,
+        "threshold": 0.68,
+        "review": false
+      },
+      "information": {
+        "score": 0.007180802752887742,
+        "threshold": 0.77,
+        "review": false
+      },
+      "dosage": {
+        "score": 0.0008712085167301993,
+        "threshold": 0.5,
+        "review": false,
+        "expected": "650",
+        "reference_unit": "mg",
+        "read": "5501",
+        "confirmed": false,
+        "original_read": "56500",
+        "original_support": 0.10727723081684071,
+        "recovered_read": "5501",
+        "support": 0.09202553033828735,
+        "margin": 0.012230087712847448,
+        "votes": 2
+      }
+    },
+    "missing": [],
+    "flagged": [],
+    "authenticity": "undetermined",
+    "reference": "7878f1e385612367f19d92982a693b72b0058c8ed03239dba571fcf558ec3809",
+    "inliers": 180,
+    "route": "alternate"
+  },
+  "a48d527acf8d6488b4390db8ed0e7a26849ed45c7d5489af2290df910c649bde": {
+    "result": "No visual discrepancy detected",
+    "fields": {
+      "typography": {
+        "score": 0.015356627173005604,
+        "threshold": 0.68,
+        "review": false
+      },
+      "information": {
+        "score": 0.0065547101290020565,
+        "threshold": 0.77,
+        "review": false
+      },
+      "dosage": {
+        "score": 0.0008717521075023838,
+        "threshold": 0.5,
+        "review": false,
+        "expected": "100",
+        "reference_unit": "mg",
+        "read": "100",
+        "confirmed": true,
+        "original_read": "100",
+        "original_support": 0.7499721429750873,
+        "recovered_read": "100",
+        "support": 0.48743659810854245,
+        "margin": 0.32867135660482694,
+        "votes": 5
+      },
+      "logo": {
+        "score": 0.02647706708826378,
+        "threshold": 0.96,
+        "review": false
+      }
+    },
+    "missing": [],
+    "flagged": [],
+    "authenticity": "undetermined",
+    "reference": "6e6ebe90957fc6fc1dc07d1cfd19df9e89df6924f08a264c5b7ecea08cd0aef9",
+    "inliers": 49,
+    "route": "alternate"
+  },
+  "159045ec6975ff5c48cc3819ac640984a9f09c3ee50814a67b8b4a7672ade9bc": {
+    "result": "Review",
+    "fields": {
+      "typography": {
+        "score": 0.7288471034992753,
+        "threshold": 0.68,
+        "review": true
+      },
+      "information": {
+        "score": 0.00753154635752362,
+        "threshold": 0.77,
+        "review": false
+      },
+      "dosage": {
+        "score": 0.0008717452389477911,
+        "threshold": 0.5,
+        "review": false,
+        "expected": "100",
+        "reference_unit": "mg",
+        "read": "100",
+        "confirmed": false,
+        "original_read": "10",
+        "original_support": 0.25194106741210026,
+        "recovered_read": "100",
+        "support": 0.17217533520266576,
+        "margin": 0.05572756438708719,
+        "votes": 2
+      },
+      "logo": {
+        "score": 0.017298598179716115,
+        "threshold": 0.96,
+        "review": false
+      }
+    },
+    "missing": [],
+    "flagged": [
+      "typography"
+    ],
+    "authenticity": "undetermined",
+    "reference": "6e6ebe90957fc6fc1dc07d1cfd19df9e89df6924f08a264c5b7ecea08cd0aef9",
+    "inliers": 29,
+    "route": "alternate"
+  },
+  "e6cab0679e7f241e0d244aaf7c7eab7fe8e69b6c43a554a2271297598d228a89": {
+    "result": "Inconclusive",
+    "fields": {
+      "typography": {
+        "score": 0.49879806140168437,
+        "threshold": 0.68,
+        "review": false
+      },
+      "information": {
+        "score": 0.02631591709109481,
+        "threshold": 0.77,
+        "review": false
+      },
+      "dosage": {
+        "score": 0.0013223769930507808,
+        "threshold": 0.5,
+        "review": false,
+        "expected": "650",
+        "reference_unit": "mg",
+        "read": "650",
+        "confirmed": false,
+        "original_read": "5650",
+        "original_support": 0.17859973013401031,
+        "recovered_read": "650",
+        "support": 0.0998213090704866,
+        "margin": 0.06637219281764387,
+        "votes": 1
+      }
+    },
+    "missing": [],
+    "flagged": [],
+    "authenticity": "undetermined",
+    "reference": "7878f1e385612367f19d92982a693b72b0058c8ed03239dba571fcf558ec3809",
+    "inliers": 52,
+    "route": "alternate"
+  },
+  "98dd6d4ebf09eec5220fefeb12a29d516e5baa4b1a0c710cf49411ed9a75aec8": {
+    "result": "Inconclusive",
+    "fields": {
+      "typography": {
+        "score": 0.32056456037239267,
+        "threshold": 0.68,
+        "review": false
+      },
+      "information": {
+        "score": 0.005987494387645595,
+        "threshold": 0.77,
+        "review": false
+      },
+      "dosage": {
+        "score": 0.0012558895473922642,
+        "threshold": 0.5,
+        "review": false,
+        "expected": "650",
+        "reference_unit": "mg",
+        "read": "5",
+        "confirmed": false,
+        "original_read": "3",
+        "original_support": 0.10870051334586606,
+        "recovered_read": "5",
+        "support": 0.370544570210506,
+        "margin": 0.3465152703663912,
+        "votes": 5
+      }
+    },
+    "missing": [],
+    "flagged": [],
+    "authenticity": "undetermined",
+    "reference": "dc2d8e499ad734593dd42cb0831868eba16faf43d2ccf5e151f05cf9f15e7f15",
+    "inliers": 421,
+    "route": "alternate"
+  },
+  "4694fe7318bea30931b7ed849630958039a0198df1ea1d725cbc991799439568": {
+    "result": "Inconclusive",
+    "fields": {
+      "typography": {
+        "score": 0.043186930125494544,
+        "threshold": 0.68,
+        "review": false
+      },
+      "information": {
+        "score": 0.017527512526720395,
+        "threshold": 0.77,
+        "review": false
+      },
+      "dosage": {
+        "score": 0.0008712085167301993,
+        "threshold": 0.5,
+        "review": false,
+        "expected": "650",
+        "reference_unit": "mg",
+        "read": "0",
+        "confirmed": false,
+        "original_read": "88",
+        "original_support": 0.0674718680863113,
+        "recovered_read": "0",
+        "support": 0.05138240785914263,
+        "margin": 0.012345049521894325,
+        "votes": 1
+      }
+    },
+    "missing": [],
+    "flagged": [],
+    "authenticity": "undetermined",
+    "reference": "dc2d8e499ad734593dd42cb0831868eba16faf43d2ccf5e151f05cf9f15e7f15",
+    "inliers": 122,
+    "route": "alternate"
+  },
+  "79b65a550a9f04628d7ea01898a0210d090f514292a203cf3cb3ed9abb80ae37": {
+    "result": "Review",
+    "fields": {
+      "typography": {
+        "score": 0.861706570576809,
+        "threshold": 0.68,
+        "review": true
+      },
+      "information": {
+        "score": 0.0061022603289169475,
+        "threshold": 0.77,
+        "review": false
+      },
+      "dosage": {
+        "score": 0.0082993500538727,
+        "threshold": 0.5,
+        "review": false,
+        "expected": "650",
+        "reference_unit": "mg",
+        "read": "0",
+        "confirmed": false,
+        "original_read": "2",
+        "original_support": 0.14816332281732225,
+        "recovered_read": "0",
+        "support": 0.3522545549982407,
+        "margin": 0.260168091025904,
+        "votes": 5
+      }
+    },
+    "missing": [],
+    "flagged": [
+      "typography"
+    ],
+    "authenticity": "undetermined",
+    "reference": "dc2d8e499ad734593dd42cb0831868eba16faf43d2ccf5e151f05cf9f15e7f15",
+    "inliers": 36,
+    "route": "alternate"
+  },
+  "dcf8ca35d4ae7a9a3a79d5bd594cef0cf179692b91f02d15fb035d7768ac6fe1": {
+    "result": "Review",
+    "fields": {
+      "typography": {
+        "score": 0.7985283773852548,
+        "threshold": 0.68,
+        "review": true
+      },
+      "information": {
+        "score": 0.007756896694751427,
+        "threshold": 0.77,
+        "review": false
+      },
+      "dosage": {
+        "score": 0.0009959500335206487,
+        "threshold": 0.5,
+        "review": false,
+        "expected": "650",
+        "reference_unit": "mg",
+        "read": "650",
+        "confirmed": false,
+        "original_read": "650",
+        "original_support": 0.4318981319665909,
+        "recovered_read": "650",
+        "support": 0.09525649919085352,
+        "margin": 0.014120509465263765,
+        "votes": 1
+      }
+    },
+    "missing": [],
+    "flagged": [
+      "typography"
+    ],
+    "authenticity": "undetermined",
+    "reference": "7878f1e385612367f19d92982a693b72b0058c8ed03239dba571fcf558ec3809",
+    "inliers": 95,
+    "route": "alternate"
+  },
+  "1d5fe4f1b3bf88f2ba8cc73eef7bbf88453fef27774ac829e32d9c715e4088ab": {
+    "result": "Review",
+    "fields": {
+      "typography": {
+        "score": 0.7058910986215005,
+        "threshold": 0.68,
+        "review": true
+      },
+      "information": {
+        "score": 0.007777401646652006,
+        "threshold": 0.77,
+        "review": false
+      },
+      "dosage": {
+        "score": 0.0008712085167301993,
+        "threshold": 0.5,
+        "review": false,
+        "expected": "650",
+        "reference_unit": "mg",
+        "read": null,
+        "confirmed": false,
+        "original_read": "",
+        "original_support": 0.0,
+        "recovered_read": "",
+        "support": 0.0,
+        "margin": 0.0,
+        "votes": 0
+      }
+    },
+    "missing": [],
+    "flagged": [
+      "typography"
+    ],
+    "authenticity": "undetermined",
+    "reference": "dc2d8e499ad734593dd42cb0831868eba16faf43d2ccf5e151f05cf9f15e7f15",
+    "inliers": 68,
+    "route": "alternate"
+  },
+  "3df475c4b3bcfaf2bd3f9097d7f4d820d2d3ce884cfb9f2f498b0384441b2f0c": {
+    "result": "Inconclusive",
+    "fields": {
+      "typography": {
+        "score": 0.2985770978576009,
+        "threshold": 0.68,
+        "review": false
+      },
+      "information": {
+        "score": 0.0065547101290020565,
+        "threshold": 0.77,
+        "review": false
+      },
+      "dosage": {
+        "score": 0.001918034052887503,
+        "threshold": 0.5,
+        "review": false,
+        "expected": "650",
+        "reference_unit": "mg",
+        "read": "4",
+        "confirmed": false,
+        "original_read": "030",
+        "original_support": 0.143541596059053,
+        "recovered_read": "4",
+        "support": 0.08249121190057238,
+        "margin": 0.05223908965226931,
+        "votes": 2
+      }
+    },
+    "missing": [],
+    "flagged": [],
+    "authenticity": "undetermined",
+    "reference": "b48e8d82880b021c6666ccb374dad1968f5cd34e1fb94b98818b08d9bb70304c",
+    "inliers": 450,
+    "route": "alternate"
+  },
+  "4d69e0f9ee485ae47c04c66b44b8b15fb1f649188fe31259c17e8dc6eea0c859": {
+    "result": "Inconclusive",
+    "fields": {
+      "typography": {
+        "score": 0.535457162971859,
+        "threshold": 0.68,
+        "review": false
+      },
+      "information": {
+        "score": 0.007171833352152963,
+        "threshold": 0.77,
+        "review": false
+      },
+      "dosage": {
+        "score": 0.0008712085167301993,
+        "threshold": 0.5,
+        "review": false,
+        "expected": "650",
+        "reference_unit": "mg",
+        "read": "5",
+        "confirmed": false,
+        "original_read": "28",
+        "original_support": 0.12425152029718675,
+        "recovered_read": "5",
+        "support": 0.17516995234342686,
+        "margin": 0.10247358670870162,
+        "votes": 3
+      }
+    },
+    "missing": [],
+    "flagged": [],
+    "authenticity": "undetermined",
+    "reference": "dc2d8e499ad734593dd42cb0831868eba16faf43d2ccf5e151f05cf9f15e7f15",
+    "inliers": 263,
+    "route": "alternate"
+  },
+  "ff83700820d0e6af289087d42a1dad24d89dcc39b14dba9b58e948f01a49abcb": {
+    "result": "Inconclusive",
+    "fields": {
+      "typography": {
+        "score": 0.30152454170852433,
+        "threshold": 0.68,
+        "review": false
+      },
+      "information": {
+        "score": 0.008490302214867653,
+        "threshold": 0.77,
+        "review": false
+      },
+      "dosage": {
+        "score": 0.0009872052253336269,
+        "threshold": 0.5,
+        "review": false,
+        "expected": "650",
+        "reference_unit": "mg",
+        "read": "49",
+        "confirmed": false,
+        "original_read": "59",
+        "original_support": 0.2640117752192598,
+        "recovered_read": "49",
+        "support": 0.10027070179604065,
+        "margin": 0.06854275328862021,
+        "votes": 4
+      }
+    },
+    "missing": [],
+    "flagged": [],
+    "authenticity": "undetermined",
+    "reference": "7878f1e385612367f19d92982a693b72b0058c8ed03239dba571fcf558ec3809",
+    "inliers": 120,
+    "route": "alternate"
+  },
+  "8d20eb3342a824016d8c47345d161fd69694998f1a763bb770724562e4eadcff": {
+    "result": "Review",
+    "fields": {
+      "typography": {
+        "score": 0.9849290370209949,
+        "threshold": 0.68,
+        "review": true
+      },
+      "information": {
+        "score": 0.07343153610424814,
+        "threshold": 0.77,
+        "review": false
+      },
+      "dosage": {
+        "score": 0.019999008543966995,
+        "threshold": 0.5,
+        "review": false,
+        "expected": "650",
+        "reference_unit": "mg",
+        "read": "5",
+        "confirmed": false,
+        "original_read": "6050",
+        "original_support": 0.031785253435373306,
+        "recovered_read": "5",
+        "support": 0.41658758902584136,
+        "margin": 0.37847059961430773,
+        "votes": 8
+      }
+    },
+    "missing": [],
+    "flagged": [
+      "typography"
+    ],
+    "authenticity": "undetermined",
+    "reference": "7878f1e385612367f19d92982a693b72b0058c8ed03239dba571fcf558ec3809",
+    "inliers": 18,
+    "route": "alternate"
+  },
+  "901ebcc18bb2b2d9d1c2d7e4aa64b035d31beed0499b83d7ff567961fdb6c091": {
+    "result": "Review",
+    "fields": {
+      "typography": {
+        "score": 0.9635142597597145,
+        "threshold": 0.68,
+        "review": true
+      },
+      "information": {
+        "score": 0.15460153870701346,
+        "threshold": 0.77,
+        "review": false
+      },
+      "dosage": {
+        "score": 0.00114141240911751,
+        "threshold": 0.5,
+        "review": false,
+        "expected": "650",
+        "reference_unit": "mg",
+        "read": "5",
+        "confirmed": false,
+        "original_read": "00",
+        "original_support": 0.4696471293950739,
+        "recovered_read": "5",
+        "support": 0.15291393857274221,
+        "margin": 0.12790989939080719,
+        "votes": 4
+      }
+    },
+    "missing": [],
+    "flagged": [
+      "typography"
+    ],
+    "authenticity": "undetermined",
+    "reference": "7878f1e385612367f19d92982a693b72b0058c8ed03239dba571fcf558ec3809",
+    "inliers": 13,
+    "route": "alternate"
+  },
+  "c9c6347ffbb043111d55e554349bcff5a73ef1d3b4ae09ab1f8d2e4f915cbedd": {
+    "result": "Review",
+    "fields": {
+      "typography": {
+        "score": 0.9431135636241365,
+        "threshold": 0.68,
+        "review": true
+      },
+      "information": {
+        "score": 0.02593910109326515,
+        "threshold": 0.77,
+        "review": false
+      },
+      "dosage": {
+        "score": 0.0011520875136433561,
+        "threshold": 0.5,
+        "review": false,
+        "expected": "650",
+        "reference_unit": "mg",
+        "read": "1650",
+        "confirmed": false,
+        "original_read": "",
+        "original_support": 0.0,
+        "recovered_read": "1650",
+        "support": 0.21445360630750657,
+        "margin": 0.10621619893402415,
+        "votes": 5
+      }
+    },
+    "missing": [],
+    "flagged": [
+      "typography"
+    ],
+    "authenticity": "undetermined",
+    "reference": "dc2d8e499ad734593dd42cb0831868eba16faf43d2ccf5e151f05cf9f15e7f15",
+    "inliers": 58,
+    "route": "alternate"
+  },
+  "9c836d29103edfc8847ea9139fa706abce07cf6dd03071c6b2fe6f160664ae1e": {
+    "result": "Review",
+    "fields": {
+      "typography": {
+        "score": 0.954602348032726,
+        "threshold": 0.68,
+        "review": true
+      },
+      "information": {
+        "score": 0.041193402565983694,
+        "threshold": 0.77,
+        "review": false
+      },
+      "dosage": {
+        "score": 0.0011520875136433561,
+        "threshold": 0.5,
+        "review": false,
+        "expected": "650",
+        "reference_unit": "mg",
+        "read": null,
+        "confirmed": false,
+        "original_read": "",
+        "original_support": 0.0,
+        "recovered_read": "",
+        "support": 0.0,
+        "margin": 0.0,
+        "votes": 0
+      }
+    },
+    "missing": [],
+    "flagged": [
+      "typography"
+    ],
+    "authenticity": "undetermined",
+    "reference": "dc2d8e499ad734593dd42cb0831868eba16faf43d2ccf5e151f05cf9f15e7f15",
+    "inliers": 167,
+    "route": "alternate"
+  },
+  "e523b55f0c4f0d7cf14e43eca73b1cab9336a71c09088d76e0d7a7a41c915057": {
+    "result": "Review",
+    "fields": {
+      "typography": {
+        "score": 0.6874532872849045,
+        "threshold": 0.68,
+        "review": true
+      },
+      "information": {
+        "score": 0.007238658727437385,
+        "threshold": 0.77,
+        "review": false
+      },
+      "dosage": {
+        "score": 0.000991206191106104,
+        "threshold": 0.5,
+        "review": false,
+        "expected": "650",
+        "reference_unit": "mg",
+        "read": "59",
+        "confirmed": false,
+        "original_read": "5598",
+        "original_support": 0.13398126140236855,
+        "recovered_read": "59",
+        "support": 0.02534201541128389,
+        "margin": 0.00019469648725950472,
+        "votes": 1
+      }
+    },
+    "missing": [],
+    "flagged": [
+      "typography"
+    ],
+    "authenticity": "undetermined",
+    "reference": "7878f1e385612367f19d92982a693b72b0058c8ed03239dba571fcf558ec3809",
+    "inliers": 98,
+    "route": "alternate"
+  },
+  "8d4aa30870698b9e8dbcce58f75b3b8c6d91bb3721eba081a5d2050a563ea5f7": {
+    "result": "Review",
+    "fields": {
+      "typography": {
+        "score": 0.9111655118242596,
+        "threshold": 0.68,
+        "review": true
+      },
+      "information": {
+        "score": 0.01719276725071037,
+        "threshold": 0.77,
+        "review": false
+      },
+      "dosage": {
+        "score": 0.0013692885804213546,
+        "threshold": 0.5,
+        "review": false,
+        "expected": "650",
+        "reference_unit": "mg",
+        "read": "4",
+        "confirmed": false,
+        "original_read": "4",
+        "original_support": 0.05015227371764319,
+        "recovered_read": "4",
+        "support": 0.02650667357555687,
+        "margin": 0.0009564941415915295,
+        "votes": 2
+      }
+    },
+    "missing": [],
+    "flagged": [
+      "typography"
+    ],
+    "authenticity": "undetermined",
+    "reference": "7878f1e385612367f19d92982a693b72b0058c8ed03239dba571fcf558ec3809",
+    "inliers": 45,
+    "route": "alternate"
+  },
+  "1046b93e541edf251bdd9d9d69b96134a4a0c099574c5e00d721af859855aa2a": {
+    "result": "No visual discrepancy detected",
+    "fields": {
+      "typography": {
+        "score": 0.2959949970647331,
+        "threshold": 0.68,
+        "review": false
+      },
+      "information": {
+        "score": 0.007839449299805689,
+        "threshold": 0.77,
+        "review": false
+      },
+      "dosage": {
+        "score": 0.0009552404695328028,
+        "threshold": 0.5,
+        "review": false,
+        "expected": "650",
+        "reference_unit": "mg",
+        "read": "650",
+        "confirmed": true,
+        "original_read": "16504",
+        "original_support": 0.07634151696790739,
+        "recovered_read": "650",
+        "support": 0.3868251326909019,
+        "margin": 0.33660593310779224,
+        "votes": 4
+      }
+    },
+    "missing": [],
+    "flagged": [],
+    "authenticity": "undetermined",
+    "reference": "7878f1e385612367f19d92982a693b72b0058c8ed03239dba571fcf558ec3809",
+    "inliers": 174,
+    "route": "alternate"
+  },
+  "55ae9a89edf345bbc27e2a45c710aaad65f1ce026a37aa27c2fbf940265fc500": {
+    "result": "Inconclusive",
+    "fields": {
+      "typography": {
+        "score": 0.5131679170513459,
+        "threshold": 0.68,
+        "review": false
+      },
+      "information": {
+        "score": 0.20413542978223317,
+        "threshold": 0.77,
+        "review": false
+      },
+      "dosage": {
+        "score": 0.0012142384809186253,
+        "threshold": 0.5,
+        "review": false,
+        "expected": "650",
+        "reference_unit": "mg",
+        "read": "5",
+        "confirmed": false,
+        "original_read": "",
+        "original_support": 0.0,
+        "recovered_read": "5",
+        "support": 0.28878362853699685,
+        "margin": 0.20146380143206458,
+        "votes": 5
+      }
+    },
+    "missing": [],
+    "flagged": [],
+    "authenticity": "undetermined",
+    "reference": "7878f1e385612367f19d92982a693b72b0058c8ed03239dba571fcf558ec3809",
+    "inliers": 36,
+    "route": "alternate"
+  },
+  "97a0f037f9bc1f1c5fc5124e74027a9572377193a7306d30a5e07689b5f59abc": {
+    "result": "Inconclusive",
+    "fields": {
+      "typography": {
+        "score": 0.4962584241148463,
+        "threshold": 0.68,
+        "review": false
+      },
+      "information": {
+        "score": 0.0065547101290020565,
+        "threshold": 0.77,
+        "review": false
+      },
+      "dosage": {
+        "score": 0.0011520967214024534,
+        "threshold": 0.5,
+        "review": false,
+        "expected": "650",
+        "reference_unit": "mg",
+        "read": "5",
+        "confirmed": false,
+        "original_read": "17",
+        "original_support": 0.07880294675710203,
+        "recovered_read": "5",
+        "support": 0.1360358907659034,
+        "margin": 0.06263325553618025,
+        "votes": 4
+      }
+    },
+    "missing": [],
+    "flagged": [],
+    "authenticity": "undetermined",
+    "reference": "dc2d8e499ad734593dd42cb0831868eba16faf43d2ccf5e151f05cf9f15e7f15",
+    "inliers": 121,
+    "route": "alternate"
+  },
+  "45d41b6eebb4ae55c2dcfc1b3b917e7258d7e96cf2652c84799e8557e601ba4e": {
+    "result": "Inconclusive",
+    "fields": {
+      "typography": {
+        "score": 0.19202398514610222,
+        "threshold": 0.68,
+        "review": false
+      },
+      "information": {
+        "score": 0.0065547101290020565,
+        "threshold": 0.77,
+        "review": false
+      },
+      "dosage": {
+        "score": 0.0014994122911461346,
+        "threshold": 0.5,
+        "review": false,
+        "expected": "650",
+        "reference_unit": "mg",
+        "read": "5",
+        "confirmed": false,
+        "original_read": "357",
+        "original_support": 0.1316366422284338,
+        "recovered_read": "5",
+        "support": 0.0659835960293357,
+        "margin": 0.008648637287911144,
+        "votes": 2
+      }
+    },
+    "missing": [],
+    "flagged": [],
+    "authenticity": "undetermined",
+    "reference": "dc2d8e499ad734593dd42cb0831868eba16faf43d2ccf5e151f05cf9f15e7f15",
+    "inliers": 93,
+    "route": "alternate"
+  },
+  "2059fd042ff5453302c2c1baf4f8c46d16264facbd92d6aa5b598d5a5eea3d8d": {
+    "result": "Review",
+    "fields": {
+      "typography": {
+        "score": 0.7742903779030526,
+        "threshold": 0.68,
+        "review": true
+      },
+      "information": {
+        "score": 0.04843994477008306,
+        "threshold": 0.77,
+        "review": false
+      },
+      "dosage": {
+        "score": 0.0009632862870041147,
+        "threshold": 0.5,
+        "review": false,
+        "expected": "650",
+        "reference_unit": "mg",
+        "read": "5",
+        "confirmed": false,
+        "original_read": "5501",
+        "original_support": 0.03849878907203674,
+        "recovered_read": "5",
+        "support": 0.12854133792477143,
+        "margin": 0.039819260278858334,
+        "votes": 2
+      }
+    },
+    "missing": [],
+    "flagged": [
+      "typography"
+    ],
+    "authenticity": "undetermined",
+    "reference": "7878f1e385612367f19d92982a693b72b0058c8ed03239dba571fcf558ec3809",
+    "inliers": 49,
+    "route": "alternate"
+  },
+  "13e65ad6a2b7932667f2deca3e876a1fb2240f35f79257d44db3b4c046d23c16": {
+    "result": "Review",
+    "fields": {
+      "typography": {
+        "score": 0.8921295093957596,
+        "threshold": 0.68,
+        "review": true
+      },
+      "information": {
+        "score": 0.9832955472648428,
+        "threshold": 0.77,
+        "review": true
+      },
+      "dosage": {
+        "score": 0.0013033414795278505,
+        "threshold": 0.5,
+        "review": false,
+        "expected": "650",
+        "reference_unit": "mg",
+        "read": "2",
+        "confirmed": false,
+        "original_read": "5",
+        "original_support": 0.0910078007053352,
+        "recovered_read": "2",
+        "support": 0.18637106374660534,
+        "margin": 0.05694404221434048,
+        "votes": 3
+      }
+    },
+    "missing": [],
+    "flagged": [
+      "typography",
+      "information"
+    ],
+    "authenticity": "undetermined",
+    "reference": "7878f1e385612367f19d92982a693b72b0058c8ed03239dba571fcf558ec3809",
+    "inliers": 20,
+    "route": "alternate"
+  },
+  "ed06bbf7682d04d97fbad5aa7d0f18015770020549509e14ad236d0778e22c9a": {
+    "result": "No visual discrepancy detected",
+    "fields": {
+      "typography": {
+        "score": 0.08400525776511238,
+        "threshold": 0.68,
+        "review": false
+      },
+      "information": {
+        "score": 0.010630369804589332,
+        "threshold": 0.77,
+        "review": false
+      },
+      "logo": {
+        "score": 0.006463366910491224,
+        "threshold": 0.96,
+        "review": false
+      }
+    },
+    "missing": [],
+    "flagged": [],
+    "authenticity": "undetermined",
+    "reference": "a85828e0a7b659ded9216ba2d5b2b372060ba41f839397d0961087322b1cb5cc",
+    "inliers": 29,
+    "route": "alternate"
+  },
+  "4d26ff1557c60d4b176cb8719acda77aafde57a64157f64bcc213fe0343ae65e": {
+    "result": "Review",
+    "fields": {
+      "typography": {
+        "score": 0.6972914838517811,
+        "threshold": 0.68,
+        "review": true
+      },
+      "information": {
+        "score": 0.007839449299805689,
+        "threshold": 0.77,
+        "review": false
+      },
+      "logo": {
+        "score": 0.021421634987777886,
+        "threshold": 0.96,
+        "review": false
+      }
+    },
+    "missing": [],
+    "flagged": [
+      "typography"
+    ],
+    "authenticity": "undetermined",
+    "reference": "a85828e0a7b659ded9216ba2d5b2b372060ba41f839397d0961087322b1cb5cc",
+    "inliers": 57,
+    "route": "alternate"
+  },
+  "fb3e88ec7b19bc585bf0922039e9bac9e68428a822a9935fd59cf4d3806fb33e": {
+    "result": "Review",
+    "fields": {
+      "typography": {
+        "score": 0.9385942094516704,
+        "threshold": 0.68,
+        "review": true
+      },
+      "information": {
+        "score": 0.009876299566505617,
+        "threshold": 0.77,
+        "review": false
+      },
+      "logo": {
+        "score": 0.7976025401113176,
+        "threshold": 0.96,
+        "review": false
+      }
+    },
+    "missing": [],
+    "flagged": [
+      "typography"
+    ],
+    "authenticity": "undetermined",
+    "reference": "a85828e0a7b659ded9216ba2d5b2b372060ba41f839397d0961087322b1cb5cc",
+    "inliers": 39,
+    "route": "alternate"
+  },
+  "9696023dea1f8cdaee23b9b492c6998f1fb7b8e298f46897229c91246209ca66": {
+    "result": "No visual discrepancy detected",
+    "fields": {
+      "typography": {
+        "score": 0.0173639563262843,
+        "threshold": 0.68,
+        "review": false
+      },
+      "information": {
+        "score": 0.0070996636721232746,
+        "threshold": 0.77,
+        "review": false
+      },
+      "dosage": {
+        "score": 0.0008717452389477911,
+        "threshold": 0.5,
+        "review": false,
+        "expected": "100",
+        "reference_unit": "mg",
+        "read": "100",
+        "confirmed": true,
+        "original_read": "1001",
+        "original_support": 0.3704996556043625,
+        "recovered_read": "100",
+        "support": 0.39910679177918834,
+        "margin": 0.16752491311707898,
+        "votes": 4
+      },
+      "logo": {
+        "score": 0.00963331175992514,
+        "threshold": 0.96,
+        "review": false
+      }
+    },
+    "missing": [],
+    "flagged": [],
+    "authenticity": "undetermined",
+    "reference": "e1537fbd4a745e4b5fb208711813d28f8198c139b79a14e8f885f82966e07ecf",
+    "inliers": 77,
+    "route": "alternate"
+  },
+  "eb849f58c77a7fb4bf57add45b09b600c9dc2b501ebfc4b0e03e273c8fa0ab54": {
+    "result": "Inconclusive",
+    "fields": {
+      "typography": {
+        "score": 0.037122199459705914,
+        "threshold": 0.68,
+        "review": false
+      },
+      "information": {
+        "score": 0.0070996636721232746,
+        "threshold": 0.77,
+        "review": false
+      },
+      "dosage": {
+        "score": 0.0008717521075023838,
+        "threshold": 0.5,
+        "review": false,
+        "expected": "100",
+        "reference_unit": "mg",
+        "read": "1001",
+        "confirmed": false,
+        "original_read": "1001",
+        "original_support": 0.3302416130900383,
+        "recovered_read": "1001",
+        "support": 0.15064773559570313,
+        "margin": 0.05099203143459653,
+        "votes": 2
+      },
+      "logo": {
+        "score": 0.011358585412154764,
+        "threshold": 0.96,
+        "review": false
+      }
+    },
+    "missing": [],
+    "flagged": [],
+    "authenticity": "undetermined",
+    "reference": "e1537fbd4a745e4b5fb208711813d28f8198c139b79a14e8f885f82966e07ecf",
+    "inliers": 28,
+    "route": "alternate"
+  },
+  "35d2e34fa86018fdedede9667a4b707229cd99810786f16f6e5b6eb4497ce13a": {
+    "result": "No visual discrepancy detected",
+    "fields": {
+      "typography": {
+        "score": 0.15779055181825166,
+        "threshold": 0.68,
+        "review": false
+      },
+      "information": {
+        "score": 0.006485597916649787,
+        "threshold": 0.77,
+        "review": false
+      },
+      "dosage": {
+        "score": 0.0008594518276622456,
+        "threshold": 0.5,
+        "review": false,
+        "expected": "100",
+        "reference_unit": "mg",
+        "read": "100",
+        "confirmed": true,
+        "original_read": "100",
+        "original_support": 0.23411381189151506,
+        "recovered_read": "100",
+        "support": 0.29953351827643016,
+        "margin": 0.2491620101862903,
+        "votes": 3
+      },
+      "logo": {
+        "score": 0.015457745570426134,
+        "threshold": 0.96,
+        "review": false
+      }
+    },
+    "missing": [],
+    "flagged": [],
+    "authenticity": "undetermined",
+    "reference": "e1537fbd4a745e4b5fb208711813d28f8198c139b79a14e8f885f82966e07ecf",
+    "inliers": 34,
+    "route": "alternate"
+  },
+  "8008cb612baa8e6ac7b6b65b0132669564000253badcbb88fd4be8e7ffce5460": {
+    "result": "Inconclusive",
+    "fields": {
+      "typography": {
+        "score": 0.42215630843243174,
+        "threshold": 0.68,
+        "review": false
+      },
+      "information": {
+        "score": 0.019318008968745408,
+        "threshold": 0.77,
+        "review": false
+      },
+      "dosage": {
+        "score": 0.0009877753117779186,
+        "threshold": 0.5,
+        "review": false,
+        "expected": "100",
+        "reference_unit": "mg",
+        "read": "1001",
+        "confirmed": false,
+        "original_read": "1001",
+        "original_support": 0.1928979456424713,
+        "recovered_read": "1001",
+        "support": 0.10478306040167809,
+        "margin": 0.011817581985279024,
+        "votes": 3
+      },
+      "logo": {
+        "score": 0.5964168946771469,
+        "threshold": 0.96,
+        "review": false
+      }
+    },
+    "missing": [],
+    "flagged": [],
+    "authenticity": "undetermined",
+    "reference": "e1537fbd4a745e4b5fb208711813d28f8198c139b79a14e8f885f82966e07ecf",
+    "inliers": 49,
+    "route": "alternate"
+  },
+  "fa246be397eb65a4f8c86742785dc330ccc6e52b9824943bda9a6eec7bd089d8": {
+    "result": "Review",
+    "fields": {
+      "typography": {
+        "score": 0.8975458120121287,
+        "threshold": 0.68,
+        "review": true
+      },
+      "information": {
+        "score": 0.849247314190477,
+        "threshold": 0.77,
+        "review": true
+      },
+      "dosage": {
+        "score": 0.00099197483683605,
+        "threshold": 0.5,
+        "review": false,
+        "expected": "100",
+        "reference_unit": "mg",
+        "read": "102",
+        "confirmed": false,
+        "original_read": "101",
+        "original_support": 0.1802294412389794,
+        "recovered_read": "102",
+        "support": 0.11930115111965697,
+        "margin": 0.015573795465472884,
+        "votes": 3
+      },
+      "logo": {
+        "score": 0.00882085992695192,
+        "threshold": 0.96,
+        "review": false
+      }
+    },
+    "missing": [],
+    "flagged": [
+      "typography",
+      "information"
+    ],
+    "authenticity": "undetermined",
+    "reference": "e1537fbd4a745e4b5fb208711813d28f8198c139b79a14e8f885f82966e07ecf",
+    "inliers": 99,
+    "route": "alternate"
+  },
+  "693fa0512144f8abf2d127a35676104583c1ae3a5bdeaf4bc4eb90c561a7743c": {
+    "result": "Inconclusive",
+    "fields": {
+      "typography": {
+        "score": 0.1785263277730804,
+        "threshold": 0.68,
+        "review": false
+      },
+      "information": {
+        "score": 0.010338847792396291,
+        "threshold": 0.77,
+        "review": false
+      },
+      "dosage": {
+        "score": 0.30524051857925066,
+        "threshold": 0.5,
+        "review": false,
+        "expected": "100",
+        "reference_unit": "mg",
+        "read": "1001",
+        "confirmed": false,
+        "original_read": "1001",
+        "original_support": 0.7434472441673279,
+        "recovered_read": "1001",
+        "support": 0.1643412172794342,
+        "margin": 0.07211963087320328,
+        "votes": 2
+      },
+      "logo": {
+        "score": 0.006599725691724756,
+        "threshold": 0.96,
+        "review": false
+      }
+    },
+    "missing": [],
+    "flagged": [],
+    "authenticity": "undetermined",
+    "reference": "e1537fbd4a745e4b5fb208711813d28f8198c139b79a14e8f885f82966e07ecf",
+    "inliers": 34,
+    "route": "alternate"
+  },
+  "74a067633f6f54a7d6d63bb889dc0a2b0c802ef6a8f853328d53626492e30415": {
+    "result": "Review",
+    "fields": {
+      "typography": {
+        "score": 0.8047374721636221,
+        "threshold": 0.68,
+        "review": true
+      },
+      "information": {
+        "score": 0.6335027209320572,
+        "threshold": 0.77,
+        "review": false
+      },
+      "dosage": {
+        "score": 0.19897905986201458,
+        "threshold": 0.5,
+        "review": false,
+        "expected": "100",
+        "reference_unit": "mg",
+        "read": "100",
+        "confirmed": true,
+        "original_read": "101",
+        "original_support": 0.21494395251902984,
+        "recovered_read": "100",
+        "support": 0.28500630432572216,
+        "margin": 0.15111305290665475,
+        "votes": 3
+      },
+      "logo": {
+        "score": 0.0053589205275406514,
+        "threshold": 0.96,
+        "review": false
+      }
+    },
+    "missing": [],
+    "flagged": [
+      "typography"
+    ],
+    "authenticity": "undetermined",
+    "reference": "e1537fbd4a745e4b5fb208711813d28f8198c139b79a14e8f885f82966e07ecf",
+    "inliers": 68,
+    "route": "alternate"
+  },
+  "7d85baee5888b9296bcdeaecc50b2de956ac33dd943437920dc3a3f746d0acab": {
+    "result": "Inconclusive",
+    "fields": {
+      "typography": {
+        "score": 0.17493754864598035,
+        "threshold": 0.68,
+        "review": false
+      },
+      "information": {
+        "score": 0.0065547101290020565,
+        "threshold": 0.77,
+        "review": false
+      },
+      "dosage": {
+        "score": 0.0008717521075023838,
+        "threshold": 0.5,
+        "review": false,
+        "expected": "100",
+        "reference_unit": "mg",
+        "read": "100",
+        "confirmed": false,
+        "original_read": "100",
+        "original_support": 0.227873914996391,
+        "recovered_read": "100",
+        "support": 0.1156269144429873,
+        "margin": 0.1156269144429873,
+        "votes": 2
+      },
+      "logo": {
+        "score": 0.015265325394103604,
+        "threshold": 0.96,
+        "review": false
+      }
+    },
+    "missing": [],
+    "flagged": [],
+    "authenticity": "undetermined",
+    "reference": "6e6ebe90957fc6fc1dc07d1cfd19df9e89df6924f08a264c5b7ecea08cd0aef9",
+    "inliers": 94,
+    "route": "alternate"
+  },
+  "b140f533632cc33d4e2eb623c4366170291160224537b0038dec431ab732d921": {
+    "result": "Inconclusive",
+    "fields": {
+      "typography": {
+        "score": 0.038919919064050575,
+        "threshold": 0.68,
+        "review": false
+      },
+      "information": {
+        "score": 0.05704411394339919,
+        "threshold": 0.77,
+        "review": false
+      },
+      "dosage": {
+        "score": 0.0008717452389477911,
+        "threshold": 0.5,
+        "review": false,
+        "expected": "100",
+        "reference_unit": "mg",
+        "read": "00",
+        "confirmed": false,
+        "original_read": "7004",
+        "original_support": 0.15005433559417725,
+        "recovered_read": "00",
+        "support": 0.09610387401234578,
+        "margin": 0.02608894232805862,
+        "votes": 1
+      },
+      "logo": {
+        "score": 0.31097628583892584,
+        "threshold": 0.96,
+        "review": false
+      }
+    },
+    "missing": [],
+    "flagged": [],
+    "authenticity": "undetermined",
+    "reference": "e1537fbd4a745e4b5fb208711813d28f8198c139b79a14e8f885f82966e07ecf",
+    "inliers": 14,
+    "route": "alternate"
+  },
+  "c15a940f045b77d2acfabab157b37686fdefabe5e94ae39544deac8b89a35afe": {
+    "result": "Inconclusive",
+    "fields": {
+      "typography": {
+        "score": 0.42121966765174645,
+        "threshold": 0.68,
+        "review": false
+      },
+      "information": {
+        "score": 0.010789735395538328,
+        "threshold": 0.77,
+        "review": false
+      },
+      "dosage": {
+        "score": 0.0011533971859548613,
+        "threshold": 0.5,
+        "review": false,
+        "expected": "100",
+        "reference_unit": "mg",
+        "read": "100",
+        "confirmed": false,
+        "original_read": "7001",
+        "original_support": 0.21862643584609032,
+        "recovered_read": "100",
+        "support": 0.0803010669952815,
+        "margin": 0.0521292833095973,
+        "votes": 1
+      },
+      "logo": {
+        "score": 0.021096606637335893,
+        "threshold": 0.96,
+        "review": false
+      }
+    },
+    "missing": [],
+    "flagged": [],
+    "authenticity": "undetermined",
+    "reference": "e1537fbd4a745e4b5fb208711813d28f8198c139b79a14e8f885f82966e07ecf",
+    "inliers": 42,
+    "route": "alternate"
+  },
+  "5d49c993311e38b29b57f3a876fbd22c3753f60bb8ed2fac74a6ee1549431058": {
+    "result": "Inconclusive",
+    "fields": {
+      "typography": {
+        "score": 0.3712826850082608,
+        "threshold": 0.68,
+        "review": false
+      },
+      "information": {
+        "score": 0.0070996636721232746,
+        "threshold": 0.77,
+        "review": false
+      },
+      "dosage": {
+        "score": 0.0008717452389477911,
+        "threshold": 0.5,
+        "review": false,
+        "expected": "100",
+        "reference_unit": "mg",
+        "read": "1001",
+        "confirmed": false,
+        "original_read": "1001",
+        "original_support": 0.5067950412631035,
+        "recovered_read": "100",
+        "support": 0.2989828181297882,
+        "margin": 0.05078826368166047,
+        "votes": 3
+      },
+      "logo": {
+        "score": 0.014238889062301597,
+        "threshold": 0.96,
+        "review": false
+      }
+    },
+    "missing": [],
+    "flagged": [],
+    "authenticity": "undetermined",
+    "reference": "e1537fbd4a745e4b5fb208711813d28f8198c139b79a14e8f885f82966e07ecf",
+    "inliers": 34,
+    "route": "alternate"
+  },
+  "25a57793d209e02ce1e8ce62d236b2cba3ace05f1dc29cf382e38bacc3b6810d": {
+    "result": "Inconclusive",
+    "fields": {
+      "typography": {
+        "score": 0.5102448414815293,
+        "threshold": 0.68,
+        "review": false
+      },
+      "information": {
+        "score": 0.010216715768352815,
+        "threshold": 0.77,
+        "review": false
+      },
+      "dosage": {
+        "score": 0.0008717521075023838,
+        "threshold": 0.5,
+        "review": false,
+        "expected": "100",
+        "reference_unit": "mg",
+        "read": "1001",
+        "confirmed": false,
+        "original_read": "1001",
+        "original_support": 0.4640517085790634,
+        "recovered_read": "1001",
+        "support": 0.17882892191410066,
+        "margin": 0.07980909459941307,
+        "votes": 3
+      },
+      "logo": {
+        "score": 0.6236673691795208,
+        "threshold": 0.96,
+        "review": false
+      }
+    },
+    "missing": [],
+    "flagged": [],
+    "authenticity": "undetermined",
+    "reference": "e1537fbd4a745e4b5fb208711813d28f8198c139b79a14e8f885f82966e07ecf",
+    "inliers": 26,
+    "route": "alternate"
+  },
+  "83deeeda4cfc00537722a7ddf503361473128474716da8808b521aa49f73e0c5": {
+    "result": "Inconclusive",
+    "fields": {
+      "typography": {
+        "score": 0.08034320227098084,
+        "threshold": 0.68,
+        "review": false
+      },
+      "information": {
+        "score": 0.0070996636721232746,
+        "threshold": 0.77,
+        "review": false
+      },
+      "dosage": {
+        "score": 0.0008630279480780394,
+        "threshold": 0.5,
+        "review": false,
+        "expected": "100",
+        "reference_unit": "mg",
+        "read": null,
+        "confirmed": false,
+        "original_read": "1001",
+        "original_support": 0.6431999653577805,
+        "recovered_read": "100",
+        "support": 0.3988701074391578,
+        "margin": 0.2050847767859672,
+        "votes": 4
+      },
+      "logo": {
+        "score": 0.011329309399896587,
+        "threshold": 0.96,
+        "review": false
+      }
+    },
+    "missing": [],
+    "flagged": [],
+    "authenticity": "undetermined",
+    "reference": "e1537fbd4a745e4b5fb208711813d28f8198c139b79a14e8f885f82966e07ecf",
+    "inliers": 54,
+    "route": "alternate"
+  },
+  "73dd7d36e44131aa33bf9a7cc4cd0f15cd37c364fe8f725bebe40f188546b94c": {
+    "result": "Review",
+    "fields": {
+      "typography": {
+        "score": 0.7530927749447396,
+        "threshold": 0.68,
+        "review": true
+      },
+      "information": {
+        "score": 0.0631814771490893,
+        "threshold": 0.77,
+        "review": false
+      }
+    },
+    "missing": [],
+    "flagged": [
+      "typography"
+    ],
+    "authenticity": "undetermined",
+    "reference": "91e7697f9e1181240362291d5161622e254ed3d6bdb4cc36779c95ef55ca87f7",
+    "inliers": 13,
+    "route": "alternate"
+  },
+  "8f3da069cff0c3a1c7bd8595b6292aa11675bf2d4a4fd563fcf317244d072f50": {
+    "result": "Inconclusive",
+    "fields": {
+      "information": {
+        "score": 0.009223624715065985,
+        "threshold": 0.77,
+        "review": false
+      },
+      "dosage": {
+        "score": 0.0008693398001425785,
+        "threshold": 0.5,
+        "review": false,
+        "expected": "500",
+        "reference_unit": "mg",
+        "read": "500",
+        "confirmed": true,
+        "original_read": "500",
+        "original_support": 0.7302208715910333,
+        "recovered_read": "500",
+        "support": 0.19974979334502535,
+        "margin": 0.11086274591877958,
+        "votes": 2
+      },
+      "logo": {
+        "score": 0.007078924363210749,
+        "threshold": 0.96,
+        "review": false
+      }
+    },
+    "missing": [
+      "typography"
+    ],
+    "flagged": [],
+    "authenticity": "undetermined",
+    "reference": "b2b3a8d2854ed89bcfc2a9a73b894f34a8ea29e247d9c50bebb4a5676fb314d9",
+    "inliers": 200,
+    "route": "alternate"
+  },
+  "4263edcfa0e9b3b7a335be747a8fa691de1881feb9ae0f29c048c586c918420a": {
+    "result": "Inconclusive",
+    "fields": {
+      "typography": {
+        "score": 0.4762771790580649,
+        "threshold": 0.68,
+        "review": false
+      },
+      "information": {
+        "score": 0.0065547101290020565,
+        "threshold": 0.77,
+        "review": false
+      },
+      "dosage": {
+        "score": 0.0016443074152646476,
+        "threshold": 0.5,
+        "review": false,
+        "expected": "500",
+        "reference_unit": "mg",
+        "read": "1500",
+        "confirmed": false,
+        "original_read": "7500",
+        "original_support": 0.15385203063488007,
+        "recovered_read": "1500",
+        "support": 0.15686092674732208,
+        "margin": 0.028374817967414857,
+        "votes": 3
+      },
+      "logo": {
+        "score": 0.007757214960554323,
+        "threshold": 0.96,
+        "review": false
+      }
+    },
+    "missing": [],
+    "flagged": [],
+    "authenticity": "undetermined",
+    "reference": "b2b3a8d2854ed89bcfc2a9a73b894f34a8ea29e247d9c50bebb4a5676fb314d9",
+    "inliers": 698,
+    "route": "alternate"
+  },
+  "905b28f7c2a31a54b7dac5c6a3b6955e869507d7527d5b05d407551d9689bb9d": {
+    "result": "Review",
+    "fields": {
+      "typography": {
+        "score": 0.8602821137620982,
+        "threshold": 0.68,
+        "review": true
+      },
+      "information": {
+        "score": 0.011420549034110048,
+        "threshold": 0.77,
+        "review": false
+      },
+      "dosage": {
+        "score": 0.000871547003448458,
+        "threshold": 0.5,
+        "review": false,
+        "expected": "500",
+        "reference_unit": "mg",
+        "read": "1500",
+        "confirmed": false,
+        "original_read": "1500",
+        "original_support": 0.5340256690979004,
+        "recovered_read": "500",
+        "support": 0.2198735345693621,
+        "margin": 0.02465470326862662,
+        "votes": 5
+      },
+      "logo": {
+        "score": 0.007757214960554323,
+        "threshold": 0.96,
+        "review": false
+      }
+    },
+    "missing": [],
+    "flagged": [
+      "typography"
+    ],
+    "authenticity": "undetermined",
+    "reference": "b2b3a8d2854ed89bcfc2a9a73b894f34a8ea29e247d9c50bebb4a5676fb314d9",
+    "inliers": 465,
+    "route": "alternate"
+  },
+  "3246228c7f4777dea143fa5cea21fda512b95245c491984af20449158707acb7": {
+    "result": "Review",
+    "fields": {
+      "typography": {
+        "score": 0.7784859875768866,
+        "threshold": 0.68,
+        "review": true
+      },
+      "information": {
+        "score": 0.008490302214867653,
+        "threshold": 0.77,
+        "review": false
+      },
+      "dosage": {
+        "score": 0.0008672760564878102,
+        "threshold": 0.5,
+        "review": false,
+        "expected": "500",
+        "reference_unit": "mg",
+        "read": "1500",
+        "confirmed": false,
+        "original_read": "6500",
+        "original_support": 0.12484131753444672,
+        "recovered_read": "1500",
+        "support": 0.12116672396659851,
+        "margin": 0.026139676570892334,
+        "votes": 2
+      },
+      "logo": {
+        "score": 0.007757214960554323,
+        "threshold": 0.96,
+        "review": false
+      }
+    },
+    "missing": [],
+    "flagged": [
+      "typography"
+    ],
+    "authenticity": "undetermined",
+    "reference": "b2b3a8d2854ed89bcfc2a9a73b894f34a8ea29e247d9c50bebb4a5676fb314d9",
+    "inliers": 406,
+    "route": "alternate"
+  },
+  "b5990fb3517f7e6d3059f966707055b206fbfcdd1419bd2c82afe736e978707e": {
+    "result": "Review",
+    "fields": {
+      "typography": {
+        "score": 0.9157640848748646,
+        "threshold": 0.68,
+        "review": true
+      },
+      "information": {
+        "score": 0.019270112248940888,
+        "threshold": 0.77,
+        "review": false
+      },
+      "dosage": {
+        "score": 0.0008759575029006253,
+        "threshold": 0.5,
+        "review": false,
+        "expected": "500",
+        "reference_unit": "mg",
+        "read": "6",
+        "confirmed": false,
+        "original_read": "0",
+        "original_support": 0.17529652125991024,
+        "recovered_read": "6",
+        "support": 0.12352368669609462,
+        "margin": 0.08690557145255226,
+        "votes": 5
+      },
+      "logo": {
+        "score": 0.007676030398748106,
+        "threshold": 0.96,
+        "review": false
+      }
+    },
+    "missing": [],
+    "flagged": [
+      "typography"
+    ],
+    "authenticity": "undetermined",
+    "reference": "b2b3a8d2854ed89bcfc2a9a73b894f34a8ea29e247d9c50bebb4a5676fb314d9",
+    "inliers": 66,
+    "route": "alternate"
+  },
+  "55236246f0c564d17b3b14fdec32c942490bf2c5f0581709f0f2e23be42a2162": {
+    "result": "Review",
+    "fields": {
+      "typography": {
+        "score": 0.09601153892701472,
+        "threshold": 0.68,
+        "review": false
+      },
+      "information": {
+        "score": 0.0065547101290020565,
+        "threshold": 0.77,
+        "review": false
+      },
+      "dosage": {
+        "score": 0.0017879129121753676,
+        "threshold": 0.5,
+        "review": false,
+        "expected": "120",
+        "reference_unit": "mg",
+        "read": null,
+        "confirmed": false,
+        "original_read": "0120",
+        "original_support": 0.580183669924736,
+        "recovered_read": "4120",
+        "support": 0.25194566321017536,
+        "margin": 0.1554505689273525,
+        "votes": 4
+      }
+    },
+    "missing": [],
+    "flagged": [
+      "variant"
+    ],
+    "authenticity": "undetermined",
+    "reference": "42e9546532f5032377b905c49f0e59428e99e01b43284d3b66767c7081af0a04",
+    "inliers": 547,
+    "route": "alternate",
+    "reason": "Closer match to a different enrolled strength",
+    "primary_number": "180",
+    "alternate_number": "120"
+  },
+  "0b261e771385354b6c989b20f30cf01587b75140ad47b1a3dac72c27bb7ea78b": {
+    "result": "Review",
+    "fields": {
+      "typography": {
+        "score": 0.6772266182620337,
+        "threshold": 0.68,
+        "review": false
+      },
+      "information": {
+        "score": 0.005528226561721995,
+        "threshold": 0.77,
+        "review": false
+      },
+      "dosage": {
+        "score": 0.0023861508285834953,
+        "threshold": 0.5,
+        "review": false,
+        "expected": "120",
+        "reference_unit": "mg",
+        "read": "1",
+        "confirmed": false,
+        "original_read": "120",
+        "original_support": 0.23203647303596392,
+        "recovered_read": "1",
+        "support": 0.28115578290597654,
+        "margin": 0.20092830854821483,
+        "votes": 4
+      }
+    },
+    "missing": [],
+    "flagged": [
+      "variant"
+    ],
+    "authenticity": "undetermined",
+    "reference": "42e9546532f5032377b905c49f0e59428e99e01b43284d3b66767c7081af0a04",
+    "inliers": 451,
+    "route": "alternate",
+    "reason": "Closer match to a different enrolled strength",
+    "primary_number": "180",
+    "alternate_number": "120"
+  },
+  "3a38ec7b6c4c116a826207f5e4191f35d36a5db3ef9ca4f6fbee64f750db953d": {
+    "result": "No visual discrepancy detected",
+    "fields": {
+      "typography": {
+        "score": 0.02732014209693316,
+        "threshold": 0.68,
+        "review": false
+      },
+      "information": {
+        "score": 0.01910840421463999,
+        "threshold": 0.77,
+        "review": false
+      }
+    },
+    "missing": [],
+    "flagged": [],
+    "authenticity": "undetermined",
+    "reference": "7c1c8fdd1659782761465692d874da59338541082569e03e43d596bb5e4e93c7",
+    "inliers": 133,
+    "route": "alternate"
+  },
+  "5cddf0855c42f76ba166e50891c132a654ecef622a4d99b5c2583db4124fc1dd": {
+    "result": "Review",
+    "fields": {
+      "typography": {
+        "score": 0.3634415416645987,
+        "threshold": 0.68,
+        "review": false
+      },
+      "information": {
+        "score": 0.884240188663028,
+        "threshold": 0.77,
+        "review": true
+      },
+      "dosage": {
+        "score": 0.001162300463192037,
+        "threshold": 0.5,
+        "review": false,
+        "expected": "10",
+        "reference_unit": "mg",
+        "read": "1",
+        "confirmed": false,
+        "original_read": "1",
+        "original_support": 0.2777494453435967,
+        "recovered_read": "1",
+        "support": 0.06512950877844474,
+        "margin": 0.005352868206560046,
+        "votes": 2
+      }
+    },
+    "missing": [],
+    "flagged": [
+      "information"
+    ],
+    "authenticity": "undetermined",
+    "reference": "f0d6f55a0253be8bf1f470d217addd9b07385ed56d3013c551a59216825bceee",
+    "inliers": 52,
+    "route": "alternate"
+  },
+  "dcf25e7ab123e7db66547c009da39dbc04f5a7551a93cc8f21fa1a926a949526": {
+    "result": "No visual discrepancy detected",
+    "fields": {
+      "typography": {
+        "score": 0.6012500521960193,
+        "threshold": 0.68,
+        "review": false
+      },
+      "information": {
+        "score": 0.013482799710847225,
+        "threshold": 0.77,
+        "review": false
+      },
+      "dosage": {
+        "score": 0.0008718239891903738,
+        "threshold": 0.5,
+        "review": false,
+        "expected": "10",
+        "reference_unit": "mg",
+        "read": "10",
+        "confirmed": true,
+        "original_read": "10",
+        "original_support": 0.747775203321083,
+        "recovered_read": "10",
+        "support": 0.8784194166948648,
+        "margin": 0.812514035282128,
+        "votes": 9
+      }
+    },
+    "missing": [],
+    "flagged": [],
+    "authenticity": "undetermined",
+    "reference": "f0d6f55a0253be8bf1f470d217addd9b07385ed56d3013c551a59216825bceee",
+    "inliers": 41,
+    "route": "alternate"
+  },
+  "d08c5d442585c176177fcb050417c82bf42cdbf7f2ddcdbbb68c6d7c2faac281": {
+    "result": "Inconclusive",
+    "fields": {
+      "typography": {
+        "score": 0.3939047816913903,
+        "threshold": 0.68,
+        "review": false
+      },
+      "information": {
+        "score": 0.008618900301311886,
+        "threshold": 0.77,
+        "review": false
+      },
+      "dosage": {
+        "score": 0.00639014172189408,
+        "threshold": 0.5,
+        "review": false,
+        "expected": "5",
+        "reference_unit": "mg",
+        "read": "6",
+        "confirmed": false,
+        "original_read": "6",
+        "original_support": 0.6823663955809431,
+        "recovered_read": "6",
+        "support": 0.5915486527269124,
+        "margin": 0.5671958137133812,
+        "votes": 7
+      },
+      "logo": {
+        "score": 0.005345796726624983,
+        "threshold": 0.96,
+        "review": false
+      }
+    },
+    "missing": [],
+    "flagged": [],
+    "authenticity": "undetermined",
+    "reference": "3ceb59d03c467a3e8d4b1bc5750f226088f2fbb23223f793f3ba531266875c4e",
+    "inliers": 32,
+    "route": "alternate"
+  }
+}

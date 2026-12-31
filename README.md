@@ -9,6 +9,10 @@ The project has two independent image workflows. Run all commands from the repos
 
 V12 identifies pill products. The [counterfeit research pilot](pill_recognition/docs/published_pills.md) is separate. A visual match cannot establish authenticity, contents or safety.
 
+## Blister print recovery
+
+The [deformation and OCR study](package_analysis/docs/foil_recovery.md) achieved 90.79% and 91.88% balanced accuracy on two simulated print tests. Across 200 photos, secondary references and revised scoring reduced inconclusive outcomes from 132 to 81 while reviews rose from 19 to 53. This command remains experimental.
+
 ## Blister print inspection
 
 The [blister-specific study](package_analysis/docs/foil.md) improved balanced accuracy on simulated print changes from 82.24% to 89.47%. It reduced reviews of 40 unmodified photos from 24 to nine, with 21 inconclusive. Five additional products scored 88.75% on eligible region pairs. The experimental command requires a specific reference and leaves authenticity undetermined.
