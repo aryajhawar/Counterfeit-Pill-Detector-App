@@ -1,78 +1,147 @@
-# Counterfeit Pill Detector App
+# Veralityx · Medication screening research
 
-The project has two image workflows and an experimental spectrometer workflow. Run all commands from the repository root.
+Veralityx compares pill photos, packaging and light measurements with known examples. The three workflows run separately. Each answers a different question about a sample.
 
-| Workflow | Input | Start here |
+| Workflow | What you provide | What you learn |
 |---|---|---|
-| **1 · [Pill recognition](pill_recognition/)** | Front and back photos of a pill | [Prepare ePillID](pill_recognition/README.md#dataset-setup) · [Screen two photos](pill_recognition/docs/pill_authenticity.md) · [V12 results](pill_recognition/evaluation/pill_v12_test_pairs_results.csv) |
-| **2 · [Packaging analysis](package_analysis/)** | Box, label and blister pack images | [Brand matching](package_analysis/docs/brand_matching.md) · [Dataset inventory](package_analysis/docs/datasets.md) · [OCR and model training](package_analysis/README.md) |
-| **3 · [Spectral analysis](spectral_analysis/)** | Laboratory NIR spectra or AS7265x field-kit CSV | [Held-out results](spectral_analysis/evaluation/held_out.json) · [Sensor instructions](spectral_analysis/README.md#as7265x-field-kit) |
+| [CNN 1 · Pill recognition](#cnn-1-pill-recognition) | Front and back photos of one pill | Which catalog entry looks closest, and do both faces support that match? |
+| [CNN 2 · Packaging analysis](#cnn-2-packaging-analysis) | A package photo and a claimed product | Does the photo match a known package, and which printed details need review? |
+| [CNN 3 · Spectral analysis](#cnn-3-spectral-analysis) | Laboratory spectra or AS7265x sensor readings | Can we distinguish controlled formulations or check a product's optical signature? |
 
-V12 identifies pill products. The [counterfeit research pilot](pill_recognition/docs/published_pills.md) is separate. A visual match cannot establish authenticity, contents or safety.
+**Research use only.** Veralityx has not been clinically validated. A close match cannot establish authenticity, ingredients, dose or safety. The project has no validated overall counterfeit detection rate. Do not use these results to decide whether to take a medication.
 
-## Spectrometer pilot
+[Run a saved experiment](#quick-start) · [Find the code and data](#repository-guide) · [Run tests](#tests) · [What's next](#next-steps)
 
-The [1D CNN study](spectral_analysis/README.md) tested 20 configurations. The selected CNN detected 455 of 600 lactose dilutions on a held-out brand and flagged none of 201 unmodified scans. All 145 misses involved 10% added lactose. These laboratory results do not establish counterfeit detection or performance on the AS7265x sensor.
+## How to read the results
 
-## Blister ensemble
+**Identification** ranks known products. **Verification** asks whether the evidence for a claimed product is strong enough to accept it. **Anomaly detection** looks for specific discrepancies. A product can rank first and still fail verification.
 
-The [calibrated ensemble](package_analysis/docs/foil_ensemble.md) scored 90.79% and 90.22% balanced accuracy on simulated changes. Among 200 unmodified photos it reduced inconclusive decisions from 81 to 68, while reviews fell from 53 to 52. It missed more changes on the second test and remains experimental.
+For example, in the [expanded blister results](package_analysis/evaluation/generalization/expanded_predictions.csv), one Amalong photo ranked Amalong first. Its similarity score of 0.662 fell below the 0.836 verification threshold, so the system flagged the claim. That score measures resemblance. It is not a probability of authenticity.
 
-## Blister print recovery
+The studies below use different datasets and tasks. Some test sets were reused during development. Their scores cannot be averaged into an accuracy for the whole product.
 
-The [deformation and OCR study](package_analysis/docs/foil_recovery.md) achieved 90.79% and 91.88% balanced accuracy on two simulated print tests. Across 200 photos, secondary references and revised scoring reduced inconclusive outcomes from 132 to 81 while reviews rose from 19 to 53. This command remains experimental.
+## CNN 1. Pill recognition
 
-## Blister print inspection
+1. [Prepare the photos](pill_recognition/training/pill_photos.py). The program checks for duplicates and insufficient detail, corrects orientation and pads each photo to 224 × 224 pixels.
+2. [Encode both faces](pill_recognition/models/pill_cnn.py). The same ResNet-18 convolutional neural network (CNN) processes each side. Its original two-view model joins two lists of 512 numbers that describe visual patterns. Later versions also use details from intermediate layers.
+3. [Rank the candidates](pill_recognition/models/pill_matcher_v12.py). The search covers 4,902 catalog IDs. V12 compares the 15 finalists using aligned markings, color and the positions of distinctive points. It tries both possible front and back assignments.
+4. [Check the imprints](pill_recognition/scripts/screen_imprint.py). Each face gets a separate comparison against alternative references. Conflicting evidence can trigger a review. An ambiguous identification can yield an inconclusive result. Even when the research label is `real_looking`, authenticity stays `undetermined`.
 
-The [blister-specific study](package_analysis/docs/foil.md) improved balanced accuracy on simulated print changes from 82.24% to 89.47%. It reduced reviews of 40 unmodified photos from 24 to nine, with 21 inconclusive. Five additional products scored 88.75% on eligible region pairs. The experimental command requires a specific reference and leaves authenticity undetermined.
-
-## CNN 2 print inspection
-
-The [experimental print inspector](package_analysis/docs/print_audit.md) checks numeric strength, typography, manufacturer logos and stable printed information against a specific enrolled package. It flagged all 44 wrong-strength claims across three families, mostly through alternate template matching. Among 74 matching claims it flagged five and left 15 inconclusive. It also flagged 24 of 40 unmodified blister photos, so it remains separate from the default verifier.
-
-## CNN 2 generalization
-
-The [packaging generalization study](package_analysis/docs/generalization.md) improved top-1 blister identification from 217 to 248 of the original 265 queries. On aligned blister images the border-only diagnostic fell from 58.11% to 50.75%. Mobile claim accuracy fell to 92.42%, so the new model has a separate experimental command. With 1,520 additional reference photos the same model identified 262/265. This larger gallery changes the benchmark.
-
-## Two-view identification and packaging verification
-
-After 20 trials per model, the [RxImage comparison](pill_recognition/docs/rx_rank.md) tied V12 on 206/225 held-out pill pairs. V12 remains the default. The [packaging verifier](package_analysis/docs/verification.md) identified 66/66 mobile queries and 217/265 independently sourced blister queries. The mobile border-only control reached 71.21% balanced accuracy. Both tasks measure product matching. Neither validates counterfeit detection.
-
-## Adaptive ensemble experiment
-
-The [adaptive ensemble](pill_recognition/docs/adaptive.md) learns separate weights for pair, imprint and surface evidence on each photo pair. It caught 154 of 225 lookalike swaps and flagged 21 matched pairs. The imprint screen remains the primary research decision.
-
-## Experimental surface comparison
-
-The [surface and simulated mark study](pill_recognition/docs/surface.md) flagged 11 of 16 published counterfeit examples and 4 of 11 comparison controls. Lookalike detection fell to 157 of 225. The imprint screen remains the primary visual check.
-
-## Imprint checks after identification
-
-The [imprint screen](pill_recognition/docs/imprint_anomaly.md) independently compares each face with other products. It flagged 162 of 225 lookalike swaps and 7 of 16 published counterfeit examples. Five published counterfeits looked consistent. Authenticity remains undetermined.
-
-## Anomaly detection after identification
-
-The [front and back anomaly screen](pill_recognition/docs/pair_anomaly.md) compares the photos with each other and with V12's best reference. It reports visual inconsistencies, ambiguous IDs and close matches. The [evaluation](pill_recognition/evaluation/screening/anomaly/test.json) shows 85.11% balanced accuracy on constructed mismatches and matched pairs. Only 5 of 16 published counterfeit examples were flagged. Authenticity remains undetermined.
-
-## Dual-view ResNet-18 pilot
-
-The [two-photo research classifier](pill_recognition/docs/dual_view.md) reused the trained V5 encoder and fit a new head on 18 published pairs. It agreed with 2 of 6 agency labels. Verified phone-photo accuracy remains unknown.
-
-## Where files belong
-
-Each workflow owns its models, scripts, training code, tests, data, saved weights and evaluation results. Place new, unsorted datasets in the matching local folder.
-
-| Pill photos | Packaging photos |
+| Question | Recorded result |
 |---|---|
-| `pill_recognition/data/raw/incoming/` | `package_analysis/data/raw/incoming/` |
+| Did V12 rank the correct product first? | [206/225 pairs (91.56%)](pill_recognition/evaluation/pill_v12_test_pairs_results.csv) across 145 products |
+| Was the correct product in the first five? | 223/225 pairs (99.11%) |
+| Did the imprint screen flag deliberately swapped lookalike faces? | [162/225 swaps (72.00%)](pill_recognition/docs/imprint_anomaly.md), with 21 false alerts on 225 matched pairs |
+| Did it flag published counterfeit examples? | 7/16 flagged, 5 appeared consistent and 4 were inconclusive |
 
-Incoming files stay outside the training lists until reviewed. Git excludes raw data, processed datasets, weights and caches. See the [pill data guide](pill_recognition/data/README.md) and [packaging data guide](package_analysis/data/README.md) for the expected filenames. Image inference needs local data and checkpoints. The spectral workflow includes two small public research checkpoints. Place field-kit CSVs in `spectral_analysis/data/raw/kit/`.
+V12 and the imprint screen remain the primary research workflow. Adding [RxImage references](pill_recognition/docs/rx_rank.md) tied V12. The [surface model](pill_recognition/docs/surface.md) flagged 11/16 published counterfeits but also flagged 4/11 comparison controls. The [adaptive ensemble](pill_recognition/docs/adaptive.md) missed more lookalike swaps than the imprint screen.
 
-Shared fitting utilities live in [screening/](screening/). Root-level `data`, `models`, `scripts` and `training` preserve earlier Python imports and module commands. For example, `python -m training.train_pill_v5 --help` uses the same trainer as `python -m pill_recognition.training.train_pill_v5 --help`. Use the model-specific paths in new commands.
+For the model history, see the [V5–V12 training guide](pill_recognition/README.md), [direct two-photo classification pilot](pill_recognition/docs/dual_view.md), [pair consistency study](pill_recognition/docs/pair_anomaly.md) and [published sample sources](pill_recognition/docs/published_pills.md).
 
-### Existing local datasets
+## CNN 2. Packaging analysis
 
-If your checkout still uses the earlier layout, move your local files according to this table. Skip any path already linked to its destination. Keep both copies if files differ.
+The [original verifier](package_analysis/pipeline.py) locates the package and compares it with saved reference photos. It combines a separate ResNet-18 model, local artwork matches and optical character recognition (OCR) for printed text. The [V2 experiment](package_analysis/scripts/verify_interior.py) trims image borders, aligns the package and combines features from ResNet-18 and a second vision model, DINOv2, with geometric matches.
+
+The same 265 blister photos across 53 products were used for all three comparisons. Each photo also contributed a correct claim and a competing claim for the binary verification test.
+
+| Blister experiment | Reference photos | Correct first choice | Binary claim accuracy |
+|---|---:|---:|---:|
+| [Original verifier](package_analysis/docs/verification.md) | 265 | 217/265 (81.89%) | 81.89% |
+| [V2](package_analysis/docs/generalization.md) | 265 | 248/265 (93.58%) | 86.42% |
+| [V2 with expanded gallery](package_analysis/docs/generalization.md#additional-reference-coverage) | 1,785 | 262/265 (98.87%) | 94.15% |
+
+The expanded gallery gave the same model more examples of each product. With inconclusive outcomes counted as unresolved, it made 494/530 correct claim decisions (93.21%). Different photographs may show the same physical pack.
+
+**Background check.** On the original blister set, a [diagnostic using only the outer ten pixels](package_analysis/docs/generalization.md#border-only-diagnostics) scored 58.11% on standardized photos and 50.75% after alignment. Chance was 50%. Other background cues may remain. V2 stays experimental because claim accuracy on the separate mobile set fell from 100% to 92.42%.
+
+**Print inspection.** Separate tools compare [strength, typography, logos and printed information](package_analysis/docs/print_audit.md) against an exact package variant. The [blister inspector](package_analysis/docs/foil.md) and [alignment and OCR experiments](package_analysis/docs/foil_recovery.md) address wrinkled foil and hard-to-read digits. The [calibrated ensemble](package_analysis/docs/foil_ensemble.md) reached 90.79% and 90.22% balanced accuracy on two tests of simulated edits. Balanced accuracy averages the detection rate on edits and the share of unchanged regions correctly left unflagged. Across 200 unmodified photos, 52 triggered review and 68 were inconclusive. No verified counterfeit packs were used in these tests.
+
+## CNN 3. Spectral analysis
+
+A spectrometer measures light at a series of wavelengths. A [one-dimensional CNN](spectral_analysis/models.py) looks for patterns across neighboring wavelengths, much as an image CNN looks for patterns across neighboring pixels.
+
+### Laboratory experiments
+
+The [benchmark](spectral_analysis/benchmark.py) compared 20 CNN configurations with a support vector machine, random forest and multilayer neural network. It selected the CNNs on validation data before evaluating them on separate test scans.
+
+- **Brand transfer.** The CNN trained and validated on Tylenol formulations and scored [81.90% accuracy and 87.92% balanced accuracy](spectral_analysis/evaluation/held_out.json) on TopCare. It flagged 455/600 diluted scans and 0/201 unmodified scans. The random forest reached 85.77% accuracy with six false alerts.
+- **Mild dilution.** All 145 CNN misses came from the 200 scans with 10% added lactose. The 801 test scans cover eight formulation groups. Repeated scans may share a preparation.
+- **Unknown mixtures.** A separate CNN classified [8/10 named samples](spectral_analysis/evaluation/mixture_groups.csv) correctly. Both misses involved isoniazid, which was absent from training.
+
+![TopCare test showing the CNN missed most samples with 10% added lactose](spectral_analysis/evaluation/brand.png)
+
+### AS7265x field kit
+
+The lab models expect 228 measurements from 900.81 to 1700.98 nm. The planned sensor provides 18 bands from 410 to 940 nm. Only the 940 nm band center falls inside the lab range. **The lab checkpoints cannot process AS7265x readings directly.**
+
+The [sensor workflow](spectral_analysis/sensor.py) uses dark and white references to correct for illumination. It checks five repositioned scans per tablet, computes their mean and spread, and keeps related lots and packages in the same data split. It can train a separate product classifier and flag inconsistent claims once measured data are available. Sensor accuracy remains unknown.
+
+[Collection instructions](spectral_analysis/README.md#as7265x-field-kit) · [CSV templates](spectral_analysis/templates/) · [Laboratory data and assay study](spectral_analysis/README.md#local-tablet-data)
+
+## Quick start
+
+The easiest experiment to reproduce from a fresh clone is the laboratory spectral benchmark. The two trained CNNs are included. No physical sensor or local image collection is required.
+
+### Installation
+
+Use Python 3.11. If you already have this branch checked out, start in the repository root and skip cloning.
+
+```bash
+git clone --branch feature/dual-view-and-package-verification https://github.com/aryajhawar/Counterfeit-Pill-Detector-App.git
+cd Counterfeit-Pill-Detector-App
+conda create -n pill-detector python=3.11
+conda activate pill-detector
+python -m pip install -r requirements.txt
+python -m pill_recognition.scripts.test_environment
+```
+
+### Replay the laboratory results
+
+```bash
+python -m spectral_analysis.sources
+python -m spectral_analysis.replay
+```
+
+The first command downloads missing [public datasets](spectral_analysis/sources.json) and verifies their checksums. The second loads the saved models and checks their predictions against the recorded metrics and group counts. It leaves the trained models unchanged. See the [reproduction guide](spectral_analysis/README.md#reproduce-the-experiments) for retraining.
+
+### Run the image workflows
+
+These examples require local data and checkpoints. Replace the filenames and claimed product with your inputs.
+
+**Pill photos.** Follow the [ePillID setup](pill_recognition/README.md#dataset-setup) and [imprint screening instructions](pill_recognition/docs/imprint_anomaly.md#run-on-a-pair). Use focused, tightly cropped photos of opposite sides of one pill.
+
+```bash
+python -m pill_recognition.scripts.screen_imprint --front front.jpg --back back.jpg
+```
+
+**Packaging.** Prepare the [original gallery and OCR cache](package_analysis/docs/verification.md#rebuild) first. That workflow uses macOS Vision and Swift. The second command also requires [V2 features and weights](package_analysis/docs/generalization.md#reproduction). Use the product name exactly as recorded in the gallery.
+
+```bash
+python -m package_analysis.pipeline --gallery pharmassist --image blister.jpg --claim Acemiz
+python -m package_analysis.scripts.verify_interior --gallery pharmassist --image blister.jpg --claim Acemiz
+```
+
+## Repository guide
+
+| Location | What lives there |
+|---|---|
+| [pill_recognition/](pill_recognition/) | Pill identification, imprint checks, surface analysis and model history |
+| [package_analysis/](package_analysis/) | Package localization, artwork matching, OCR and print inspection |
+| [spectral_analysis/](spectral_analysis/) | Spectral models, laboratory benchmarks and sensor calibration |
+| [screening/fit.py](screening/fit.py) | Shared training and threshold selection utilities for image experiments |
+| [tests/](tests/) | Repository layout checks and test discovery across the three workflows |
+| [requirements.txt](requirements.txt) | Python dependencies including PyTorch, Torchvision, OpenCV, SciPy and scikit-learn |
+
+In the image workflows, `models/` defines the networks and comparison logic, `training/` fits them, and `scripts/` runs specific tasks. The learned parameters live in `weights/` or selected checkpoints under `evaluation/`. Evaluation folders also contain predictions, metrics and experiment logs. The spectral workflow keeps its Python modules directly under `spectral_analysis/`.
+
+### Local data
+
+Git excludes raw data, processed datasets, large image checkpoints and caches. Keep unreviewed images under `pill_recognition/data/raw/incoming/` or `package_analysis/data/raw/incoming/` until they are indexed. Place field-kit CSVs under `spectral_analysis/data/raw/kit/`. See the [pill data guide](pill_recognition/data/README.md) and [packaging data guide](package_analysis/data/README.md) for dataset-specific paths.
+
+<details>
+<summary>Moving data from an older checkout</summary>
+
+The root-level `data`, `models`, `scripts` and `training` directories preserve older imports and commands. Use workflow-specific paths for new work. Skip any path already linked to its destination. Keep both copies if files differ.
 
 | Former location | Current location |
 |---|---|
@@ -82,172 +151,30 @@ If your checkout still uses the earlier layout, move your local files according 
 | Pill checkpoints and cache in `weights/` | `pill_recognition/weights/` |
 | Local pill reports in `evaluation/` | `pill_recognition/evaluation/` |
 
-## Installation
-
-### 1. Clone the Repository
-
-```bash
-git clone https://github.com/aryajhawar/Counterfeit-Pill-Detector-App.git
-
-cd Counterfeit-Pill-Detector-App
-```
-
-### 2. Create a Conda Environment
-
-```bash
-conda create -n pill-detector python=3.11
-conda activate pill-detector
-```
-
-### 3. Install Dependencies
-
-```bash
-python -m pip install -r requirements.txt
-```
-
-### 4. Verify the Environment
-
-```bash
-python -m scripts.test_environment
-```
-
-The project supports CPU execution and Apple Silicon GPU
-acceleration through PyTorch MPS when available.
+</details>
 
 ## Tests
+
+Run from the repository root. The second command opts into real OCR inference on a generated label and may download EasyOCR weights. Neither command needs local photographs.
 
 ```bash
 python -m unittest discover -s tests -v
 RUN_EASYOCR=1 python -m unittest discover -s tests -v
 ```
 
-The second command includes real OCR inference on a generated label. Neither
-command requires local pill photographs or a packaging dataset.
+To run one workflow, replace `tests` with `pill_recognition/tests`, `package_analysis/tests` or `spectral_analysis/tests`. Passing software tests verifies code behavior. Model performance is measured separately in each workflow's evaluation reports.
 
-Run one suite with `python -m unittest discover -s pill_recognition/tests`, `python -m unittest discover -s package_analysis/tests` or `python -m unittest discover -s spectral_analysis/tests`.
+## Next steps
 
-## Project goals
-
-The Counterfeit Pill Detector App aims to provide an accessible,
-low-cost medication screening solution using computer vision,
-deep learning, metric learning, and anomaly detection.
-
-The application will analyze both sides of a pill, extract visual
-features, and compare them against known medication reference images
-to identify potentially suspicious deviations.
-
-The system is intended to support preliminary screening rather than
-provide definitive authentication or determine whether a medication
-is safe to consume.
-
-## Planned Features
-
-- Front and back pill image analysis
-- Shared dual-input ResNet-18 architecture
-- Pill identification using reference image matching
-- Visual feature extraction and similarity scoring
-- Anomaly detection
-- Uncertainty estimation and inconclusive results
-- User-friendly image upload and screening interface
-- Packaging image analysis and OCR
-- Spectral analysis integration
-
-## Current Development Status
-
-### Completed
-
-- [x] GitHub repository and development environment setup
-- [x] ePillID dataset acquisition
-- [x] Dataset inspection and metadata validation
-- [x] Image path resolution
-- [x] Training, validation, and testing splits
-- [x] Overlap and image coverage checks
-- [x] Front and back image pairing
-- [x] Individual-image PyTorch Dataset
-- [x] Paired-image PyTorch Dataset
-- [x] DataLoader implementation and testing
-- [x] Image visualization and visual validation
-- [x] Shared ResNet-18 encoder and metric learning
-- [x] Paired gallery evaluation and V6 imprint reranking
-- [x] V7 trainable imprint comparison, multi-scale features and hard negatives
-- [x] V8 character detection and gallery-wide imprint search
-- [x] V9 real-image imprint fine-tuning and comparison of the top two candidates
-- [x] V10 dual-reader imprint CNN and six-candidate comparison
-- [x] V11 lookalike training and optional imprint review workflow
-- [x] V12 print and color comparison with geometric verification
-- [x] V12 two-photo visual screening with review and inconclusive results
-- [x] Packaging manifest, image preprocessing and English OCR
-
-### Upcoming
-
-- [ ] Train and evaluate authenticity predictions on independently verified samples
-- [ ] Additional verified sample acquisition
-- [ ] Application interface development
-- [ ] Packaging metadata extraction, reference matching and integration
-
-## Technology Stack
-
-| Technology | Purpose |
-|---|---|
-| Python 3.11 | Primary programming language |
-| PyTorch | Deep learning framework |
-| Torchvision | Pretrained CNNs and image transformations |
-| NumPy | Numerical computations |
-| Pandas | Dataset preparation and metadata management |
-| Pillow | Image loading |
-| OpenCV | Image preprocessing |
-| EasyOCR | English text detection and recognition on packaging |
-| Scikit-learn | Machine learning and model evaluation |
-| Matplotlib | Data visualization |
-| Conda | Environment management |
-| Git and GitHub | Version control and collaboration |
-| VS Code | Development environment |
-
-## Development Workflow
-
-The project follows a modular machine learning development
-pipeline:
-
-```text
-Raw Dataset
-    ↓
-Dataset Inspection
-    ↓
-Data Preprocessing
-    ↓
-Training / Validation / Testing Splits
-    ↓
-Front and Back Image Pairing
-    ↓
-PyTorch Dataset and DataLoader
-    ↓
-CNN Feature Extraction
-    ↓
-Reference Similarity Matching
-    ↓
-Anomaly Detection
-    ↓
-Screening Application
-```
+- Collect linked pill photos, package photos and AS7265x readings from the same physical specimens, with verified reference labels and separate test lots.
+- Measure how much the 18-band sensor adds beyond ordinary color photography. Investigate knowledge distillation if paired laboratory scans become available.
+- Train and evaluate a combined decision model, including missing or conflicting inputs. The existing ensembles combine evidence within a single workflow.
+- Evaluate independently verified counterfeit samples and develop a user-facing interface.
 
 ## References
 
-- [ePillID Benchmark Repository](https://github.com/usuyama/ePillID-benchmark)
-- [ePillID Research Paper](https://arxiv.org/abs/2005.14288)
-- [PyTorch Documentation](https://pytorch.org/docs/stable/)
-- [Torchvision Documentation](https://pytorch.org/vision/stable/)
-- [openFDA Drug NDC Directory](https://open.fda.gov/apis/drug/ndc/)
-- [FDA Counterfeit Medicine Information](https://www.fda.gov/drugs/buying-using-medicine-safely/counterfeit-medicine)
-
-## Disclaimer
-
-This project is currently under development and is not a
-clinically validated medical device.
-
-Visual appearance alone cannot establish medication
-authenticity, chemical composition, dosage, or safety.
-
-The application must not be used as the sole basis for deciding
-whether a medication is safe to consume. Suspicious or unknown
-medications should be assessed by qualified professionals using
-appropriate verification and testing methods.
+- [ePillID benchmark](https://github.com/usuyama/ePillID-benchmark) and [research paper](https://arxiv.org/abs/2005.14288)
+- [Packaging datasets and licenses](package_analysis/docs/verification.md#sources-and-partitions) and [Roboflow inventory](package_analysis/docs/datasets.md)
+- [Spectral study and source license](spectral_analysis/README.md#cross-brand-evaluation)
+- [PyTorch documentation](https://pytorch.org/docs/stable/) and [Torchvision documentation](https://pytorch.org/vision/stable/)
+- [openFDA Drug NDC Directory](https://open.fda.gov/apis/drug/ndc/) and [FDA counterfeit medicine information](https://www.fda.gov/drugs/buying-using-medicine-safely/counterfeit-medicine)
