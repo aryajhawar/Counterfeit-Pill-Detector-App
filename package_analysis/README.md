@@ -12,6 +12,10 @@ Use this workflow for medication packaging, blister packs and printed labels. Ru
 | [evaluation](evaluation/) | Packaging reports and split summaries |
 | [tests](tests/) | Image processing, OCR and COCO tests |
 
+## Blister ensemble
+
+The [calibrated ensemble](docs/foil_ensemble.md) scored 90.79% and 90.22% balanced accuracy on simulated changes. Among 200 unmodified photos it reduced inconclusive decisions from 81 to 68, while reviews fell from 53 to 52. It missed more changes on the second test and remains experimental.
+
 ## Blister print recovery
 
 The [deformation and OCR study](docs/foil_recovery.md) achieved 90.79% and 91.88% balanced accuracy on two simulated print tests. Across 200 photos, secondary references and revised scoring reduced inconclusive outcomes from 132 to 81 while reviews rose from 19 to 53. This command remains experimental.

@@ -5,6 +5,7 @@ pandas
 pillow
 opencv-python-headless
 scikit-learn
+scipy
 matplotlib
 tqdm
 easyocr==1.7.2

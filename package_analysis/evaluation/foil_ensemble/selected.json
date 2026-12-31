@@ -1,0 +1,58 @@
+{
+  "heads": {
+    "dosage": {
+      "weights": [
+        0.5407206182285031,
+        1.668584707302128
+      ],
+      "bias": -1.93067321733667,
+      "indices": [
+        0,
+        1
+      ],
+      "scale": "linear",
+      "threshold": 0.7
+    },
+    "typography": {
+      "weights": [
+        0.0,
+        1.2261218827438838
+      ],
+      "bias": -0.7000782705489276,
+      "indices": [
+        0,
+        1
+      ],
+      "scale": "linear",
+      "threshold": 0.65
+    },
+    "logo": {
+      "weights": [
+        1.2328908798181046,
+        1.5783750636856555
+      ],
+      "bias": -6.2061059263278295,
+      "indices": [
+        0,
+        1
+      ],
+      "scale": "linear",
+      "threshold": 0.85
+    },
+    "information": {
+      "weights": [
+        1.700207084212446,
+        2.0039939583533877
+      ],
+      "bias": -7.3163257011114835,
+      "indices": [
+        0,
+        1
+      ],
+      "scale": "linear",
+      "threshold": 0.7
+    }
+  },
+  "iteration": 1,
+  "cost": 0.75
+}

@@ -1,0 +1,363 @@
+{
+  "iteration": 1,
+  "external": {
+    "fields": {
+      "typography": {
+        "original": {
+          "n": 26,
+          "flagged": 1
+        },
+        "control": {
+          "n": 26,
+          "flagged": 4
+        },
+        "altered": {
+          "n": 26,
+          "flagged": 20
+        }
+      },
+      "logo": {
+        "original": {
+          "n": 6,
+          "flagged": 0
+        },
+        "control": {
+          "n": 6,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 6,
+          "flagged": 5
+        },
+        "camera_control": {
+          "n": 6,
+          "flagged": 0
+        },
+        "camera_altered": {
+          "n": 6,
+          "flagged": 5
+        }
+      },
+      "information": {
+        "original": {
+          "n": 27,
+          "flagged": 10
+        },
+        "control": {
+          "n": 27,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 27,
+          "flagged": 24
+        },
+        "camera_control": {
+          "n": 27,
+          "flagged": 11
+        },
+        "camera_altered": {
+          "n": 27,
+          "flagged": 24
+        }
+      },
+      "dosage": {
+        "original": {
+          "n": 17,
+          "flagged": 1
+        },
+        "control": {
+          "n": 17,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 17,
+          "flagged": 17
+        }
+      }
+    },
+    "standard": {
+      "pairs": 76,
+      "detected": 66,
+      "false_alarms": 4,
+      "sensitivity": 0.868421052631579,
+      "false_alarm_rate": 0.05263157894736842,
+      "balanced": 0.9078947368421053
+    },
+    "camera": {
+      "pairs": 33,
+      "detected": 29,
+      "false_alarms": 11,
+      "sensitivity": 0.8787878787878788,
+      "false_alarm_rate": 0.3333333333333333,
+      "balanced": 0.7727272727272727
+    },
+    "original_scored": 27,
+    "original_flagged": 10,
+    "calibration": {
+      "foil": {
+        "brier": 0.12379647758117521,
+        "ece": 0.11456920556038225
+      },
+      "recovery": {
+        "brier": 0.12284713336908143,
+        "ece": 0.11564984487116549
+      },
+      "mean": {
+        "brier": 0.11877445816517804,
+        "ece": 0.11350827262210879
+      },
+      "ensemble": {
+        "brier": 0.12275945545586549,
+        "ece": 0.10073292231119277
+      }
+    },
+    "numeric": {
+      "original": {
+        "n": 17,
+        "match": 9,
+        "uncertain": 5,
+        "other": 3
+      },
+      "control": {
+        "n": 17,
+        "match": 16,
+        "uncertain": 1
+      },
+      "altered": {
+        "n": 17,
+        "match": 16,
+        "uncertain": 1
+      }
+    },
+    "photos": 40,
+    "outcomes": {
+      "foil": {
+        "No visual discrepancy detected": 10,
+        "Inconclusive": 21,
+        "Review": 9
+      },
+      "recovery": {
+        "No visual discrepancy detected": 13,
+        "Inconclusive": 13,
+        "Review": 14
+      },
+      "result": {
+        "No visual discrepancy detected": 15,
+        "Inconclusive": 12,
+        "Review": 13
+      }
+    },
+    "route": {
+      "alternate": {
+        "Review": 3,
+        "No visual discrepancy detected": 2,
+        "Inconclusive": 1
+      },
+      "none": {
+        "Inconclusive": 7
+      },
+      "primary": {
+        "No visual discrepancy detected": 13,
+        "Inconclusive": 4,
+        "Review": 10
+      }
+    },
+    "recovery": {
+      "Inconclusive": {
+        "Inconclusive": 12,
+        "No visual discrepancy detected": 1
+      },
+      "No visual discrepancy detected": {
+        "No visual discrepancy detected": 13
+      },
+      "Review": {
+        "Review": 13,
+        "No visual discrepancy detected": 1
+      }
+    }
+  },
+  "holdout": {
+    "fields": {
+      "typography": {
+        "original": {
+          "n": 88,
+          "flagged": 13
+        },
+        "control": {
+          "n": 88,
+          "flagged": 10
+        },
+        "altered": {
+          "n": 88,
+          "flagged": 75
+        }
+      },
+      "information": {
+        "original": {
+          "n": 88,
+          "flagged": 7
+        },
+        "control": {
+          "n": 88,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 88,
+          "flagged": 84
+        },
+        "camera_control": {
+          "n": 88,
+          "flagged": 5
+        },
+        "camera_altered": {
+          "n": 88,
+          "flagged": 80
+        }
+      },
+      "dosage": {
+        "original": {
+          "n": 50,
+          "flagged": 0
+        },
+        "control": {
+          "n": 50,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 50,
+          "flagged": 49
+        }
+      },
+      "logo": {
+        "original": {
+          "n": 45,
+          "flagged": 1
+        },
+        "control": {
+          "n": 45,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 45,
+          "flagged": 20
+        },
+        "camera_control": {
+          "n": 45,
+          "flagged": 0
+        },
+        "camera_altered": {
+          "n": 45,
+          "flagged": 18
+        }
+      }
+    },
+    "standard": {
+      "pairs": 271,
+      "detected": 228,
+      "false_alarms": 10,
+      "sensitivity": 0.8413284132841329,
+      "false_alarm_rate": 0.03690036900369004,
+      "balanced": 0.9022140221402214
+    },
+    "camera": {
+      "pairs": 133,
+      "detected": 98,
+      "false_alarms": 5,
+      "sensitivity": 0.7368421052631579,
+      "false_alarm_rate": 0.03759398496240601,
+      "balanced": 0.849624060150376
+    },
+    "original_scored": 91,
+    "original_flagged": 19,
+    "calibration": {
+      "foil": {
+        "brier": 0.06158908144401174,
+        "ece": 0.04400179272143476
+      },
+      "recovery": {
+        "brier": 0.056878954110266965,
+        "ece": 0.05772603529901756
+      },
+      "mean": {
+        "brier": 0.05455532958705593,
+        "ece": 0.04595338911313698
+      },
+      "ensemble": {
+        "brier": 0.058599548034449445,
+        "ece": 0.026130613849475418
+      }
+    },
+    "numeric": {
+      "original": {
+        "n": 50,
+        "uncertain": 16,
+        "match": 28,
+        "other": 6
+      },
+      "control": {
+        "n": 50,
+        "match": 50
+      },
+      "altered": {
+        "n": 50,
+        "match": 45,
+        "uncertain": 5
+      }
+    },
+    "photos": 160,
+    "outcomes": {
+      "foil": {
+        "Inconclusive": 111,
+        "No visual discrepancy detected": 39,
+        "Review": 10
+      },
+      "recovery": {
+        "Inconclusive": 68,
+        "Review": 39,
+        "No visual discrepancy detected": 53
+      },
+      "result": {
+        "Inconclusive": 56,
+        "Review": 39,
+        "No visual discrepancy detected": 65
+      }
+    },
+    "route": {
+      "alternate": {
+        "Inconclusive": 22,
+        "No visual discrepancy detected": 6,
+        "Review": 20
+      },
+      "none": {
+        "Inconclusive": 21
+      },
+      "primary": {
+        "Review": 19,
+        "Inconclusive": 13,
+        "No visual discrepancy detected": 59
+      }
+    },
+    "recovery": {
+      "Inconclusive": {
+        "Inconclusive": 56,
+        "No visual discrepancy detected": 12
+      },
+      "No visual discrepancy detected": {
+        "No visual discrepancy detected": 53
+      },
+      "Review": {
+        "Review": 39
+      }
+    }
+  },
+  "alternate": {
+    "numeric": {
+      "original": {
+        "n": 49,
+        "uncertain": 26,
+        "match": 12,
+        "other": 11
+      }
+    }
+  }
+}
