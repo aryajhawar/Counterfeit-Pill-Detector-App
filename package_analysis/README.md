@@ -12,6 +12,10 @@ Use this workflow for medication packaging, blister packs and printed labels. Ru
 | [evaluation](evaluation/) | Packaging reports and split summaries |
 | [tests](tests/) | Image processing, OCR and COCO tests |
 
+## Reference verification
+
+The [verification guide](docs/verification.md) covers enrollment, 20 contrastive training runs, OCR, artwork matching, shortcut checks and the command for a single photograph. Mobile product matching reached 66/66. External blister matching reached 217/265. These scores cannot establish authenticity.
+
 ## Brand matching
 
 The [brand matching guide](docs/brand_matching.md) covers the ResNet-18 training and evaluation scripts for 632 labeled package photos. The reported 97.4% test score measures recognition of known products photographed in the same sessions. Counterfeit packaging was outside that evaluation.
@@ -50,5 +54,4 @@ files alongside readable ones. A missing, empty or entirely unreadable
 dataset leaves the previous manifest intact. Sampling skips unreadable
 JPEGs and reports their filenames. The comparison prints OCR confidence
 for both versions of an image. Assess accuracy against transcribed labels.
-Metadata extraction, reference matching and pipeline orchestration are
-placeholders. The brand matching experiment runs separately.
+The verification pipeline uses a separate macOS Vision reader. The earlier brand matching experiment runs separately.

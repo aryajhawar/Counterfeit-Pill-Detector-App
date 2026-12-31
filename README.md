@@ -9,6 +9,10 @@ The project has two independent image workflows. Run all commands from the repos
 
 V12 identifies pill products. The [counterfeit research pilot](pill_recognition/docs/published_pills.md) is separate. A visual match cannot establish authenticity, contents or safety.
 
+## Two-view identification and packaging verification
+
+After 20 trials per model, the [RxImage comparison](pill_recognition/docs/rx_rank.md) tied V12 on 206/225 held-out pill pairs. V12 remains the default. The [packaging verifier](package_analysis/docs/verification.md) identified 66/66 mobile queries and 217/265 independently sourced blister queries. The mobile border-only control reached 71.21% balanced accuracy. Both tasks measure product matching. Neither validates counterfeit detection.
+
 ## Adaptive ensemble experiment
 
 The [adaptive ensemble](pill_recognition/docs/adaptive.md) learns separate weights for pair, imprint and surface evidence on each photo pair. It caught 154 of 225 lookalike swaps and flagged 21 matched pairs. The imprint screen remains the primary research decision.

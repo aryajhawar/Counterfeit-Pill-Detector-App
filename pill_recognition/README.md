@@ -14,6 +14,10 @@ Use this workflow for front and back photos of individual pills. Run commands fr
 
 [Dataset setup](#dataset-setup) · [V12](#v12-print-and-color-comparison) · [Published photo pilot](docs/published_pills.md) · [Packaging CNN](../package_analysis/)
 
+## Additional reference views
+
+The [RxImage experiment](docs/rx_rank.md) covers the new datasets, 20 ranking trials and the experimental identification command. V12 remains the default at 91.56% top-1 test accuracy.
+
 ## Adaptive ensemble experiment
 
 The [adaptive ensemble](docs/adaptive.md) learns separate weights for pair, imprint and surface evidence on each photo pair. It caught 154 of 225 lookalike swaps and flagged 21 matched pairs. The imprint screen remains the primary research decision.

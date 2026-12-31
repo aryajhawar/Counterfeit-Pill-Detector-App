@@ -1,0 +1,82 @@
+{
+  "selected": 20,
+  "train_images": 401,
+  "test": {
+    "n": 66,
+    "correct": 66,
+    "top1": 1.0,
+    "balanced": 1.0,
+    "false_accept": 0,
+    "false_reject": 0,
+    "replacement_top1_stability": 1.0,
+    "replacement_claim_stability": 1.0,
+    "controls_balanced": {
+      "metadata": 0.5454545454545454,
+      "background": 0.5833333333333333,
+      "border": 0.7121212121212122,
+      "crop_resnet": 0.8560606060606061,
+      "local": 0.9924242424242424,
+      "ocr": 0.75
+    },
+    "controls_thresholds": {
+      "metadata": -0.2960514836707242,
+      "background": 0.894199013710022,
+      "border": 0.9633195400238037,
+      "crop_resnet": 0.8994481563568115,
+      "local": 0.28788208961486816,
+      "ocr": 0.5029190394557315
+    },
+    "held_out_camera": {
+      "n": 10,
+      "correct": 10,
+      "top1": 1.0,
+      "balanced": 1.0,
+      "false_accept": 0,
+      "false_reject": 0
+    },
+    "matched": {
+      "Consistent": 66
+    },
+    "mismatched": {
+      "Suspicious": 66
+    },
+    "three_way_correct_over_all": 1.0
+  },
+  "external": {
+    "n": 265,
+    "correct": 217,
+    "top1": 0.8188679245283019,
+    "balanced": 0.8188679245283019,
+    "false_accept": 7,
+    "false_reject": 89,
+    "replacement_top1_stability": 0.9433962264150944,
+    "replacement_claim_stability": 1.0,
+    "controls_balanced": {
+      "metadata": 0.4981132075471698,
+      "background": 0.560377358490566,
+      "border": 0.5811320754716981,
+      "crop_resnet": 0.6679245283018868,
+      "local": 0.8301886792452831,
+      "ocr": 0.5320754716981132
+    },
+    "controls_thresholds": {
+      "metadata": -0.2960514836707242,
+      "background": 0.894199013710022,
+      "border": 0.9633195400238037,
+      "crop_resnet": 0.8994481563568115,
+      "local": 0.28788208961486816,
+      "ocr": 0.5029190394557315
+    },
+    "matched": {
+      "Consistent": 171,
+      "Suspicious": 81,
+      "Inconclusive": 13
+    },
+    "mismatched": {
+      "Suspicious": 256,
+      "Consistent": 7,
+      "Inconclusive": 2
+    },
+    "three_way_correct_over_all": 0.8056603773584906
+  }
+}
