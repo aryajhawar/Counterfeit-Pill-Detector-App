@@ -1,13 +1,18 @@
 # Counterfeit Pill Detector App
 
-The project has two independent image workflows. Run all commands from the repository root.
+The project has two image workflows and an experimental spectrometer workflow. Run all commands from the repository root.
 
 | Workflow | Input | Start here |
 |---|---|---|
 | **1 · [Pill recognition](pill_recognition/)** | Front and back photos of a pill | [Prepare ePillID](pill_recognition/README.md#dataset-setup) · [Screen two photos](pill_recognition/docs/pill_authenticity.md) · [V12 results](pill_recognition/evaluation/pill_v12_test_pairs_results.csv) |
 | **2 · [Packaging analysis](package_analysis/)** | Box, label and blister pack images | [Brand matching](package_analysis/docs/brand_matching.md) · [Dataset inventory](package_analysis/docs/datasets.md) · [OCR and model training](package_analysis/README.md) |
+| **3 · [Spectral analysis](spectral_analysis/)** | Laboratory NIR spectra or AS7265x field-kit CSV | [Held-out results](spectral_analysis/evaluation/held_out.json) · [Sensor instructions](spectral_analysis/README.md#as7265x-field-kit) |
 
 V12 identifies pill products. The [counterfeit research pilot](pill_recognition/docs/published_pills.md) is separate. A visual match cannot establish authenticity, contents or safety.
+
+## Spectrometer pilot
+
+The [1D CNN study](spectral_analysis/README.md) tested 20 configurations. The selected CNN detected 455 of 600 lactose dilutions on a held-out brand and flagged none of 201 unmodified scans. All 145 misses involved 10% added lactose. These laboratory results do not establish counterfeit detection or performance on the AS7265x sensor.
 
 ## Blister ensemble
 
@@ -61,7 +66,7 @@ Each workflow owns its models, scripts, training code, tests, data, saved weight
 |---|---|
 | `pill_recognition/data/raw/incoming/` | `package_analysis/data/raw/incoming/` |
 
-Incoming files stay outside the training lists until reviewed. Git excludes raw data, processed datasets, weights and caches. See the [pill data guide](pill_recognition/data/README.md) and [packaging data guide](package_analysis/data/README.md) for the expected filenames. A fresh clone needs local data and checkpoints to run inference.
+Incoming files stay outside the training lists until reviewed. Git excludes raw data, processed datasets, weights and caches. See the [pill data guide](pill_recognition/data/README.md) and [packaging data guide](package_analysis/data/README.md) for the expected filenames. Image inference needs local data and checkpoints. The spectral workflow includes two small public research checkpoints. Place field-kit CSVs in `spectral_analysis/data/raw/kit/`.
 
 Shared fitting utilities live in [screening/](screening/). Root-level `data`, `models`, `scripts` and `training` preserve earlier Python imports and module commands. For example, `python -m training.train_pill_v5 --help` uses the same trainer as `python -m pill_recognition.training.train_pill_v5 --help`. Use the model-specific paths in new commands.
 
@@ -119,7 +124,7 @@ RUN_EASYOCR=1 python -m unittest discover -s tests -v
 The second command includes real OCR inference on a generated label. Neither
 command requires local pill photographs or a packaging dataset.
 
-Run one suite with `python -m unittest discover -s pill_recognition/tests` or `python -m unittest discover -s package_analysis/tests`.
+Run one suite with `python -m unittest discover -s pill_recognition/tests`, `python -m unittest discover -s package_analysis/tests` or `python -m unittest discover -s spectral_analysis/tests`.
 
 ## Project goals
 

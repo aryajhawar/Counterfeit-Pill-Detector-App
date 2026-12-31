@@ -1,0 +1,111 @@
+{
+  "brand": {
+    "selected_trial": 16,
+    "cnn": {
+      "n": 801,
+      "tn": 201,
+      "fp": 0,
+      "fn": 145,
+      "tp": 455,
+      "accuracy": 0.818976279650437,
+      "balanced_accuracy": 0.8791666666666667,
+      "sensitivity": 0.7583333333333333,
+      "specificity": 1.0
+    },
+    "svm": {
+      "n": 801,
+      "tn": 195,
+      "fp": 6,
+      "fn": 131,
+      "tp": 469,
+      "accuracy": 0.8289637952559301,
+      "balanced_accuracy": 0.875907960199005,
+      "sensitivity": 0.7816666666666666,
+      "specificity": 0.9701492537313433
+    },
+    "forest": {
+      "n": 801,
+      "tn": 195,
+      "fp": 6,
+      "fn": 108,
+      "tp": 492,
+      "accuracy": 0.8576779026217228,
+      "balanced_accuracy": 0.8950746268656716,
+      "sensitivity": 0.82,
+      "specificity": 0.9701492537313433
+    },
+    "mlp": {
+      "n": 801,
+      "tn": 194,
+      "fp": 7,
+      "fn": 133,
+      "tp": 467,
+      "accuracy": 0.8252184769038702,
+      "balanced_accuracy": 0.8717537313432836,
+      "sensitivity": 0.7783333333333333,
+      "specificity": 0.9651741293532339
+    }
+  },
+  "mixture": {
+    "selected_trial": 7,
+    "cnn": {
+      "n": 100,
+      "tn": 30,
+      "fp": 0,
+      "fn": 20,
+      "tp": 50,
+      "accuracy": 0.8,
+      "balanced_accuracy": 0.8571428571428572,
+      "sensitivity": 0.7142857142857143,
+      "specificity": 1.0
+    },
+    "svm": {
+      "n": 100,
+      "tn": 30,
+      "fp": 0,
+      "fn": 20,
+      "tp": 50,
+      "accuracy": 0.8,
+      "balanced_accuracy": 0.8571428571428572,
+      "sensitivity": 0.7142857142857143,
+      "specificity": 1.0
+    },
+    "forest": {
+      "n": 100,
+      "tn": 30,
+      "fp": 0,
+      "fn": 20,
+      "tp": 50,
+      "accuracy": 0.8,
+      "balanced_accuracy": 0.8571428571428572,
+      "sensitivity": 0.7142857142857143,
+      "specificity": 1.0
+    },
+    "mlp": {
+      "n": 100,
+      "tn": 30,
+      "fp": 0,
+      "fn": 20,
+      "tp": 50,
+      "accuracy": 0.8,
+      "balanced_accuracy": 0.8571428571428572,
+      "sensitivity": 0.7142857142857143,
+      "specificity": 1.0
+    },
+    "cnn_sample_vote": {
+      "n": 10,
+      "tn": 3,
+      "fp": 0,
+      "fn": 2,
+      "tp": 5,
+      "accuracy": 0.8,
+      "balanced_accuracy": 0.8571428571428572,
+      "sensitivity": 0.7142857142857143,
+      "specificity": 1.0
+    },
+    "ternary": {
+      "flagged": 400,
+      "n": 400
+    }
+  }
+}

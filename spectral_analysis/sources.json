@@ -1,0 +1,26 @@
+{
+  "Acetaminophen_mixture_CNN_Binary.csv": {
+    "url": "https://raw.githubusercontent.com/aawotund/Discrimination-of-substandard-and-falsified-formulations-from-genuine-drugs-using-NIR-and-ML/ae6c6de25a7e45c4c77d5b36f516bda8676416e8/Manuscript_NIRcode_CNN/Data/Acetaminophen_mixture_CNN_Binary.csv",
+    "sha256": "32f64be8ba496c10bbb95c4365a7dfd297f2b5ec8d6cdf1f1fc9c025872151c6"
+  },
+  "Mystery_labels.csv": {
+    "url": "https://raw.githubusercontent.com/aawotund/Discrimination-of-substandard-and-falsified-formulations-from-genuine-drugs-using-NIR-and-ML/ae6c6de25a7e45c4c77d5b36f516bda8676416e8/Manuscript_NIRcode_CNN/Data/Mystery_labels.csv",
+    "sha256": "932a2de21ced845f233f04beba67b471dc79e287f4927f8da151625f0762171d"
+  },
+  "Mystery_testing_data.csv": {
+    "url": "https://raw.githubusercontent.com/aawotund/Discrimination-of-substandard-and-falsified-formulations-from-genuine-drugs-using-NIR-and-ML/ae6c6de25a7e45c4c77d5b36f516bda8676416e8/Manuscript_NIRcode_CNN/Data/Mystery_testing_data.csv",
+    "sha256": "93b0e916ea9fee0f43012548acea9cfe4fd807feace61067448b71e7708afc0d"
+  },
+  "shootout.zip": {
+    "url": "https://eigenvector.com/wp-content/uploads/2019/06/nir_shootout_2002.mat_.zip",
+    "sha256": "04c03a4314ab8e8f63e0ecc788b657b5d1b5450791ce465ad41ad90cb5d52125"
+  },
+  "ternary_samples.csv": {
+    "url": "https://raw.githubusercontent.com/aawotund/Discrimination-of-substandard-and-falsified-formulations-from-genuine-drugs-using-NIR-and-ML/ae6c6de25a7e45c4c77d5b36f516bda8676416e8/Manuscript_NIRcode_CNN/Data/ternary_samples.csv",
+    "sha256": "63d9cde76e2f7400ed1615a696f96489799562f62c1a8dc33aae104ddcefd49c"
+  },
+  "tylenol_topcare_samples.csv": {
+    "url": "https://raw.githubusercontent.com/aawotund/Discrimination-of-substandard-and-falsified-formulations-from-genuine-drugs-using-NIR-and-ML/ae6c6de25a7e45c4c77d5b36f516bda8676416e8/Manuscript_NIRcode_CNN/Data/tylenol_topcare_samples.csv",
+    "sha256": "deb472595cfc20618575271b9b83b9fe65b4a9c2f65ceac999fa093d1c5e2e4e"
+  }
+}
