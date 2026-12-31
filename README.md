@@ -9,6 +9,10 @@ The project has two independent image workflows. Run all commands from the repos
 
 V12 identifies pill products. The [counterfeit research pilot](pill_recognition/docs/published_pills.md) is separate. A visual match cannot establish authenticity, contents or safety.
 
+## CNN 2 print inspection
+
+The [experimental print inspector](package_analysis/docs/print_audit.md) checks numeric strength, typography, manufacturer logos and stable printed information against a specific enrolled package. It flagged all 44 wrong-strength claims across three families, mostly through alternate template matching. Among 74 matching claims it flagged five and left 15 inconclusive. It also flagged 24 of 40 unmodified blister photos, so it remains separate from the default verifier.
+
 ## CNN 2 generalization
 
 The [packaging generalization study](package_analysis/docs/generalization.md) improved top-1 blister identification from 217 to 248 of the original 265 queries. On aligned blister images the border-only diagnostic fell from 58.11% to 50.75%. Mobile claim accuracy fell to 92.42%, so the new model has a separate experimental command. With 1,520 additional reference photos the same model identified 262/265. This larger gallery changes the benchmark.

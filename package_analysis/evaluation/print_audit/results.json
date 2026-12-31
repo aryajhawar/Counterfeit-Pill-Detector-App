@@ -1,0 +1,443 @@
+{
+  "iteration": 17,
+  "threshold": 0.01744469255208969,
+  "splits": {
+    "val": {
+      "fields": {
+        "dosage": {
+          "original": {
+            "n": 52,
+            "flagged": 0
+          },
+          "control": {
+            "n": 52,
+            "flagged": 9
+          },
+          "altered": {
+            "n": 52,
+            "flagged": 51
+          }
+        },
+        "typography": {
+          "original": {
+            "n": 52,
+            "flagged": 0
+          },
+          "control": {
+            "n": 52,
+            "flagged": 0
+          },
+          "altered": {
+            "n": 52,
+            "flagged": 52
+          }
+        },
+        "logo": {
+          "original": {
+            "n": 34,
+            "flagged": 0
+          },
+          "control": {
+            "n": 34,
+            "flagged": 0
+          },
+          "altered": {
+            "n": 34,
+            "flagged": 34
+          }
+        },
+        "information": {
+          "original": {
+            "n": 52,
+            "flagged": 0
+          },
+          "control": {
+            "n": 52,
+            "flagged": 0
+          },
+          "altered": {
+            "n": 52,
+            "flagged": 52
+          }
+        }
+      },
+      "original_photos": 52,
+      "photos_flagged": 0,
+      "pairs": 190,
+      "sensitivity": 0.9947368421052631,
+      "sham_false_alarm": 0.04736842105263158,
+      "balanced": 0.9736842105263158,
+      "photos": 52,
+      "registered": 52,
+      "original_decisions": {
+        "No visual discrepancy detected": 45,
+        "Inconclusive": 7
+      },
+      "numeric_ocr": {
+        "original": {
+          "n": 52,
+          "readable": 45,
+          "exact": 50
+        },
+        "control": {
+          "n": 52,
+          "readable": 46,
+          "exact": 52
+        },
+        "altered": {
+          "n": 52,
+          "readable": 46,
+          "exact": 49
+        }
+      },
+      "actions": {
+        "typography_stroke_weight": {
+          "n": 18,
+          "detected": 18
+        },
+        "information_replace_region": {
+          "n": 23,
+          "detected": 23
+        },
+        "dosage_one_digit": {
+          "n": 52,
+          "detected": 51
+        },
+        "typography_slant": {
+          "n": 34,
+          "detected": 34
+        },
+        "information_partial_line": {
+          "n": 29,
+          "detected": 29
+        },
+        "logo_missing_section": {
+          "n": 21,
+          "detected": 21
+        },
+        "logo_replace_region": {
+          "n": 13,
+          "detected": 13
+        }
+      }
+    },
+    "test": {
+      "fields": {
+        "dosage": {
+          "original": {
+            "n": 66,
+            "flagged": 3
+          },
+          "control": {
+            "n": 66,
+            "flagged": 22
+          },
+          "altered": {
+            "n": 66,
+            "flagged": 66
+          }
+        },
+        "typography": {
+          "original": {
+            "n": 66,
+            "flagged": 4
+          },
+          "control": {
+            "n": 66,
+            "flagged": 5
+          },
+          "altered": {
+            "n": 66,
+            "flagged": 66
+          }
+        },
+        "logo": {
+          "original": {
+            "n": 66,
+            "flagged": 4
+          },
+          "control": {
+            "n": 66,
+            "flagged": 0
+          },
+          "altered": {
+            "n": 66,
+            "flagged": 66
+          }
+        },
+        "information": {
+          "original": {
+            "n": 66,
+            "flagged": 4
+          },
+          "control": {
+            "n": 66,
+            "flagged": 0
+          },
+          "altered": {
+            "n": 66,
+            "flagged": 66
+          }
+        }
+      },
+      "original_photos": 66,
+      "photos_flagged": 7,
+      "pairs": 264,
+      "sensitivity": 1.0,
+      "sham_false_alarm": 0.10227272727272728,
+      "balanced": 0.9488636363636364,
+      "photos": 66,
+      "registered": 66,
+      "original_decisions": {
+        "No visual discrepancy detected": 50,
+        "Inconclusive": 9,
+        "Review": 7
+      },
+      "numeric_ocr": {
+        "original": {
+          "n": 66,
+          "readable": 52,
+          "exact": 55
+        },
+        "control": {
+          "n": 66,
+          "readable": 66,
+          "exact": 66
+        },
+        "altered": {
+          "n": 66,
+          "readable": 60,
+          "exact": 62
+        }
+      },
+      "actions": {
+        "typography_slant": {
+          "n": 37,
+          "detected": 37
+        },
+        "logo_replace_region": {
+          "n": 33,
+          "detected": 33
+        },
+        "information_replace_region": {
+          "n": 35,
+          "detected": 35
+        },
+        "dosage_one_digit": {
+          "n": 66,
+          "detected": 66
+        },
+        "typography_stroke_weight": {
+          "n": 29,
+          "detected": 29
+        },
+        "logo_missing_section": {
+          "n": 33,
+          "detected": 33
+        },
+        "information_partial_line": {
+          "n": 31,
+          "detected": 31
+        }
+      }
+    },
+    "external": {
+      "fields": {
+        "dosage": {
+          "original": {
+            "n": 17,
+            "flagged": 7
+          },
+          "control": {
+            "n": 17,
+            "flagged": 6
+          },
+          "altered": {
+            "n": 17,
+            "flagged": 17
+          }
+        },
+        "typography": {
+          "original": {
+            "n": 26,
+            "flagged": 21
+          },
+          "control": {
+            "n": 26,
+            "flagged": 21
+          },
+          "altered": {
+            "n": 26,
+            "flagged": 26
+          }
+        },
+        "logo": {
+          "original": {
+            "n": 6,
+            "flagged": 1
+          },
+          "control": {
+            "n": 6,
+            "flagged": 0
+          },
+          "altered": {
+            "n": 6,
+            "flagged": 6
+          }
+        },
+        "information": {
+          "original": {
+            "n": 27,
+            "flagged": 20
+          },
+          "control": {
+            "n": 27,
+            "flagged": 0
+          },
+          "altered": {
+            "n": 27,
+            "flagged": 27
+          }
+        }
+      },
+      "original_photos": 27,
+      "photos_flagged": 24,
+      "pairs": 76,
+      "sensitivity": 1.0,
+      "sham_false_alarm": 0.35526315789473684,
+      "balanced": 0.8223684210526316,
+      "photos": 40,
+      "registered": 27,
+      "original_decisions": {
+        "Review": 24,
+        "No visual discrepancy detected": 1,
+        "Inconclusive": 15
+      },
+      "numeric_ocr": {
+        "original": {
+          "n": 17,
+          "readable": 9,
+          "exact": 5
+        },
+        "control": {
+          "n": 17,
+          "readable": 12,
+          "exact": 12
+        },
+        "altered": {
+          "n": 17,
+          "readable": 14,
+          "exact": 13
+        }
+      },
+      "actions": {
+        "typography_stroke_weight": {
+          "n": 14,
+          "detected": 14
+        },
+        "logo_replace_region": {
+          "n": 4,
+          "detected": 4
+        },
+        "information_replace_region": {
+          "n": 11,
+          "detected": 11
+        },
+        "dosage_one_digit": {
+          "n": 17,
+          "detected": 17
+        },
+        "typography_slant": {
+          "n": 12,
+          "detected": 12
+        },
+        "information_partial_line": {
+          "n": 16,
+          "detected": 16
+        },
+        "logo_missing_section": {
+          "n": 2,
+          "detected": 2
+        }
+      }
+    },
+    "natural": {
+      "fields": {
+        "dosage": {
+          "original": {
+            "n": 43,
+            "flagged": 1
+          },
+          "control": {
+            "n": 0,
+            "flagged": 0
+          },
+          "altered": {
+            "n": 0,
+            "flagged": 0
+          }
+        },
+        "typography": {
+          "original": {
+            "n": 43,
+            "flagged": 1
+          },
+          "control": {
+            "n": 0,
+            "flagged": 0
+          },
+          "altered": {
+            "n": 0,
+            "flagged": 0
+          }
+        },
+        "logo": {
+          "original": {
+            "n": 43,
+            "flagged": 1
+          },
+          "control": {
+            "n": 0,
+            "flagged": 0
+          },
+          "altered": {
+            "n": 0,
+            "flagged": 0
+          }
+        },
+        "information": {
+          "original": {
+            "n": 43,
+            "flagged": 1
+          },
+          "control": {
+            "n": 0,
+            "flagged": 0
+          },
+          "altered": {
+            "n": 0,
+            "flagged": 0
+          }
+        }
+      },
+      "original_photos": 43,
+      "photos_flagged": 1,
+      "pairs": 0,
+      "photos": 43,
+      "registered": 43,
+      "original_decisions": {
+        "No visual discrepancy detected": 27,
+        "Review": 1,
+        "Inconclusive": 15
+      },
+      "numeric_ocr": {
+        "original": {
+          "n": 43,
+          "readable": 40,
+          "exact": 29
+        }
+      },
+      "actions": {}
+    }
+  }
+}

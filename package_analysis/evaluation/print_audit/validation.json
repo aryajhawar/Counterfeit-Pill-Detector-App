@@ -1,0 +1,1442 @@
+[
+  {
+    "iteration": 1,
+    "width": 0,
+    "specialized": false,
+    "original_weight": 0.5,
+    "threshold": 0.09525548666715622,
+    "macro_sensitivity": 0.9903846153846154,
+    "fields": {
+      "dosage": {
+        "original": {
+          "n": 52,
+          "flagged": 0
+        },
+        "control": {
+          "n": 52,
+          "flagged": 7
+        },
+        "altered": {
+          "n": 52,
+          "flagged": 50
+        }
+      },
+      "typography": {
+        "original": {
+          "n": 52,
+          "flagged": 0
+        },
+        "control": {
+          "n": 52,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 52,
+          "flagged": 52
+        }
+      },
+      "logo": {
+        "original": {
+          "n": 34,
+          "flagged": 2
+        },
+        "control": {
+          "n": 34,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 34,
+          "flagged": 34
+        }
+      },
+      "information": {
+        "original": {
+          "n": 52,
+          "flagged": 0
+        },
+        "control": {
+          "n": 52,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 52,
+          "flagged": 52
+        }
+      }
+    },
+    "original_photos": 52,
+    "photos_flagged": 2,
+    "pairs": 190,
+    "sensitivity": 0.9894736842105263,
+    "sham_false_alarm": 0.03684210526315789,
+    "balanced": 0.9763157894736842
+  },
+  {
+    "iteration": 2,
+    "width": 0,
+    "specialized": false,
+    "original_weight": 2.0,
+    "threshold": 0.1385488361120224,
+    "macro_sensitivity": 0.9903846153846154,
+    "fields": {
+      "dosage": {
+        "original": {
+          "n": 52,
+          "flagged": 0
+        },
+        "control": {
+          "n": 52,
+          "flagged": 8
+        },
+        "altered": {
+          "n": 52,
+          "flagged": 50
+        }
+      },
+      "typography": {
+        "original": {
+          "n": 52,
+          "flagged": 0
+        },
+        "control": {
+          "n": 52,
+          "flagged": 1
+        },
+        "altered": {
+          "n": 52,
+          "flagged": 52
+        }
+      },
+      "logo": {
+        "original": {
+          "n": 34,
+          "flagged": 0
+        },
+        "control": {
+          "n": 34,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 34,
+          "flagged": 34
+        }
+      },
+      "information": {
+        "original": {
+          "n": 52,
+          "flagged": 0
+        },
+        "control": {
+          "n": 52,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 52,
+          "flagged": 52
+        }
+      }
+    },
+    "original_photos": 52,
+    "photos_flagged": 0,
+    "pairs": 190,
+    "sensitivity": 0.9894736842105263,
+    "sham_false_alarm": 0.04736842105263158,
+    "balanced": 0.9710526315789474
+  },
+  {
+    "iteration": 3,
+    "width": 0,
+    "specialized": true,
+    "original_weight": 0.5,
+    "threshold": 0.08629070222377777,
+    "macro_sensitivity": 0.9903846153846154,
+    "fields": {
+      "dosage": {
+        "original": {
+          "n": 52,
+          "flagged": 0
+        },
+        "control": {
+          "n": 52,
+          "flagged": 7
+        },
+        "altered": {
+          "n": 52,
+          "flagged": 50
+        }
+      },
+      "typography": {
+        "original": {
+          "n": 52,
+          "flagged": 1
+        },
+        "control": {
+          "n": 52,
+          "flagged": 2
+        },
+        "altered": {
+          "n": 52,
+          "flagged": 52
+        }
+      },
+      "logo": {
+        "original": {
+          "n": 34,
+          "flagged": 0
+        },
+        "control": {
+          "n": 34,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 34,
+          "flagged": 34
+        }
+      },
+      "information": {
+        "original": {
+          "n": 52,
+          "flagged": 0
+        },
+        "control": {
+          "n": 52,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 52,
+          "flagged": 52
+        }
+      }
+    },
+    "original_photos": 52,
+    "photos_flagged": 1,
+    "pairs": 190,
+    "sensitivity": 0.9894736842105263,
+    "sham_false_alarm": 0.04736842105263158,
+    "balanced": 0.9710526315789474
+  },
+  {
+    "iteration": 4,
+    "width": 0,
+    "specialized": true,
+    "original_weight": 2.0,
+    "threshold": 0.2699640691280365,
+    "macro_sensitivity": 0.9903846153846154,
+    "fields": {
+      "dosage": {
+        "original": {
+          "n": 52,
+          "flagged": 0
+        },
+        "control": {
+          "n": 52,
+          "flagged": 9
+        },
+        "altered": {
+          "n": 52,
+          "flagged": 50
+        }
+      },
+      "typography": {
+        "original": {
+          "n": 52,
+          "flagged": 0
+        },
+        "control": {
+          "n": 52,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 52,
+          "flagged": 52
+        }
+      },
+      "logo": {
+        "original": {
+          "n": 34,
+          "flagged": 0
+        },
+        "control": {
+          "n": 34,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 34,
+          "flagged": 34
+        }
+      },
+      "information": {
+        "original": {
+          "n": 52,
+          "flagged": 0
+        },
+        "control": {
+          "n": 52,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 52,
+          "flagged": 52
+        }
+      }
+    },
+    "original_photos": 52,
+    "photos_flagged": 0,
+    "pairs": 190,
+    "sensitivity": 0.9894736842105263,
+    "sham_false_alarm": 0.04736842105263158,
+    "balanced": 0.9710526315789474
+  },
+  {
+    "iteration": 5,
+    "width": 12,
+    "specialized": false,
+    "original_weight": 0.5,
+    "threshold": 0.059505920857191086,
+    "macro_sensitivity": 0.9903846153846154,
+    "fields": {
+      "dosage": {
+        "original": {
+          "n": 52,
+          "flagged": 0
+        },
+        "control": {
+          "n": 52,
+          "flagged": 9
+        },
+        "altered": {
+          "n": 52,
+          "flagged": 50
+        }
+      },
+      "typography": {
+        "original": {
+          "n": 52,
+          "flagged": 0
+        },
+        "control": {
+          "n": 52,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 52,
+          "flagged": 52
+        }
+      },
+      "logo": {
+        "original": {
+          "n": 34,
+          "flagged": 0
+        },
+        "control": {
+          "n": 34,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 34,
+          "flagged": 34
+        }
+      },
+      "information": {
+        "original": {
+          "n": 52,
+          "flagged": 0
+        },
+        "control": {
+          "n": 52,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 52,
+          "flagged": 52
+        }
+      }
+    },
+    "original_photos": 52,
+    "photos_flagged": 0,
+    "pairs": 190,
+    "sensitivity": 0.9894736842105263,
+    "sham_false_alarm": 0.04736842105263158,
+    "balanced": 0.9710526315789474
+  },
+  {
+    "iteration": 6,
+    "width": 12,
+    "specialized": false,
+    "original_weight": 2.0,
+    "threshold": 0.04752809554338455,
+    "macro_sensitivity": 0.9711538461538463,
+    "fields": {
+      "dosage": {
+        "original": {
+          "n": 52,
+          "flagged": 0
+        },
+        "control": {
+          "n": 52,
+          "flagged": 9
+        },
+        "altered": {
+          "n": 52,
+          "flagged": 50
+        }
+      },
+      "typography": {
+        "original": {
+          "n": 52,
+          "flagged": 0
+        },
+        "control": {
+          "n": 52,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 52,
+          "flagged": 52
+        }
+      },
+      "logo": {
+        "original": {
+          "n": 34,
+          "flagged": 0
+        },
+        "control": {
+          "n": 34,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 34,
+          "flagged": 34
+        }
+      },
+      "information": {
+        "original": {
+          "n": 52,
+          "flagged": 0
+        },
+        "control": {
+          "n": 52,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 52,
+          "flagged": 48
+        }
+      }
+    },
+    "original_photos": 52,
+    "photos_flagged": 0,
+    "pairs": 190,
+    "sensitivity": 0.968421052631579,
+    "sham_false_alarm": 0.04736842105263158,
+    "balanced": 0.9605263157894737
+  },
+  {
+    "iteration": 7,
+    "width": 12,
+    "specialized": true,
+    "original_weight": 0.5,
+    "threshold": 0.0281330905854702,
+    "macro_sensitivity": 0.9903846153846154,
+    "fields": {
+      "dosage": {
+        "original": {
+          "n": 52,
+          "flagged": 0
+        },
+        "control": {
+          "n": 52,
+          "flagged": 9
+        },
+        "altered": {
+          "n": 52,
+          "flagged": 50
+        }
+      },
+      "typography": {
+        "original": {
+          "n": 52,
+          "flagged": 0
+        },
+        "control": {
+          "n": 52,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 52,
+          "flagged": 52
+        }
+      },
+      "logo": {
+        "original": {
+          "n": 34,
+          "flagged": 0
+        },
+        "control": {
+          "n": 34,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 34,
+          "flagged": 34
+        }
+      },
+      "information": {
+        "original": {
+          "n": 52,
+          "flagged": 0
+        },
+        "control": {
+          "n": 52,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 52,
+          "flagged": 52
+        }
+      }
+    },
+    "original_photos": 52,
+    "photos_flagged": 0,
+    "pairs": 190,
+    "sensitivity": 0.9894736842105263,
+    "sham_false_alarm": 0.04736842105263158,
+    "balanced": 0.9710526315789474
+  },
+  {
+    "iteration": 8,
+    "width": 12,
+    "specialized": true,
+    "original_weight": 2.0,
+    "threshold": 0.13085900247097015,
+    "macro_sensitivity": 0.9903846153846154,
+    "fields": {
+      "dosage": {
+        "original": {
+          "n": 52,
+          "flagged": 0
+        },
+        "control": {
+          "n": 52,
+          "flagged": 9
+        },
+        "altered": {
+          "n": 52,
+          "flagged": 50
+        }
+      },
+      "typography": {
+        "original": {
+          "n": 52,
+          "flagged": 0
+        },
+        "control": {
+          "n": 52,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 52,
+          "flagged": 52
+        }
+      },
+      "logo": {
+        "original": {
+          "n": 34,
+          "flagged": 0
+        },
+        "control": {
+          "n": 34,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 34,
+          "flagged": 34
+        }
+      },
+      "information": {
+        "original": {
+          "n": 52,
+          "flagged": 0
+        },
+        "control": {
+          "n": 52,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 52,
+          "flagged": 52
+        }
+      }
+    },
+    "original_photos": 52,
+    "photos_flagged": 0,
+    "pairs": 190,
+    "sensitivity": 0.9894736842105263,
+    "sham_false_alarm": 0.04736842105263158,
+    "balanced": 0.9710526315789474
+  },
+  {
+    "iteration": 9,
+    "width": 24,
+    "specialized": false,
+    "original_weight": 0.5,
+    "threshold": 0.004141538869589567,
+    "macro_sensitivity": 0.9903846153846154,
+    "fields": {
+      "dosage": {
+        "original": {
+          "n": 52,
+          "flagged": 0
+        },
+        "control": {
+          "n": 52,
+          "flagged": 9
+        },
+        "altered": {
+          "n": 52,
+          "flagged": 50
+        }
+      },
+      "typography": {
+        "original": {
+          "n": 52,
+          "flagged": 0
+        },
+        "control": {
+          "n": 52,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 52,
+          "flagged": 52
+        }
+      },
+      "logo": {
+        "original": {
+          "n": 34,
+          "flagged": 0
+        },
+        "control": {
+          "n": 34,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 34,
+          "flagged": 34
+        }
+      },
+      "information": {
+        "original": {
+          "n": 52,
+          "flagged": 0
+        },
+        "control": {
+          "n": 52,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 52,
+          "flagged": 52
+        }
+      }
+    },
+    "original_photos": 52,
+    "photos_flagged": 0,
+    "pairs": 190,
+    "sensitivity": 0.9894736842105263,
+    "sham_false_alarm": 0.04736842105263158,
+    "balanced": 0.9710526315789474
+  },
+  {
+    "iteration": 10,
+    "width": 24,
+    "specialized": false,
+    "original_weight": 2.0,
+    "threshold": 0.0501905120909214,
+    "macro_sensitivity": 0.9903846153846154,
+    "fields": {
+      "dosage": {
+        "original": {
+          "n": 52,
+          "flagged": 0
+        },
+        "control": {
+          "n": 52,
+          "flagged": 9
+        },
+        "altered": {
+          "n": 52,
+          "flagged": 50
+        }
+      },
+      "typography": {
+        "original": {
+          "n": 52,
+          "flagged": 0
+        },
+        "control": {
+          "n": 52,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 52,
+          "flagged": 52
+        }
+      },
+      "logo": {
+        "original": {
+          "n": 34,
+          "flagged": 0
+        },
+        "control": {
+          "n": 34,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 34,
+          "flagged": 34
+        }
+      },
+      "information": {
+        "original": {
+          "n": 52,
+          "flagged": 0
+        },
+        "control": {
+          "n": 52,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 52,
+          "flagged": 52
+        }
+      }
+    },
+    "original_photos": 52,
+    "photos_flagged": 0,
+    "pairs": 190,
+    "sensitivity": 0.9894736842105263,
+    "sham_false_alarm": 0.04736842105263158,
+    "balanced": 0.9710526315789474
+  },
+  {
+    "iteration": 11,
+    "width": 24,
+    "specialized": true,
+    "original_weight": 0.5,
+    "threshold": 0.05514960736036301,
+    "macro_sensitivity": 0.9903846153846154,
+    "fields": {
+      "dosage": {
+        "original": {
+          "n": 52,
+          "flagged": 0
+        },
+        "control": {
+          "n": 52,
+          "flagged": 9
+        },
+        "altered": {
+          "n": 52,
+          "flagged": 50
+        }
+      },
+      "typography": {
+        "original": {
+          "n": 52,
+          "flagged": 0
+        },
+        "control": {
+          "n": 52,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 52,
+          "flagged": 52
+        }
+      },
+      "logo": {
+        "original": {
+          "n": 34,
+          "flagged": 0
+        },
+        "control": {
+          "n": 34,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 34,
+          "flagged": 34
+        }
+      },
+      "information": {
+        "original": {
+          "n": 52,
+          "flagged": 0
+        },
+        "control": {
+          "n": 52,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 52,
+          "flagged": 52
+        }
+      }
+    },
+    "original_photos": 52,
+    "photos_flagged": 0,
+    "pairs": 190,
+    "sensitivity": 0.9894736842105263,
+    "sham_false_alarm": 0.04736842105263158,
+    "balanced": 0.9710526315789474
+  },
+  {
+    "iteration": 12,
+    "width": 24,
+    "specialized": true,
+    "original_weight": 2.0,
+    "threshold": 0.20779265463352203,
+    "macro_sensitivity": 0.9567307692307693,
+    "fields": {
+      "dosage": {
+        "original": {
+          "n": 52,
+          "flagged": 0
+        },
+        "control": {
+          "n": 52,
+          "flagged": 9
+        },
+        "altered": {
+          "n": 52,
+          "flagged": 50
+        }
+      },
+      "typography": {
+        "original": {
+          "n": 52,
+          "flagged": 0
+        },
+        "control": {
+          "n": 52,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 52,
+          "flagged": 52
+        }
+      },
+      "logo": {
+        "original": {
+          "n": 34,
+          "flagged": 0
+        },
+        "control": {
+          "n": 34,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 34,
+          "flagged": 34
+        }
+      },
+      "information": {
+        "original": {
+          "n": 52,
+          "flagged": 0
+        },
+        "control": {
+          "n": 52,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 52,
+          "flagged": 45
+        }
+      }
+    },
+    "original_photos": 52,
+    "photos_flagged": 0,
+    "pairs": 190,
+    "sensitivity": 0.9526315789473684,
+    "sham_false_alarm": 0.04736842105263158,
+    "balanced": 0.9526315789473685
+  },
+  {
+    "iteration": 13,
+    "width": 48,
+    "specialized": false,
+    "original_weight": 0.5,
+    "threshold": 0.01819087564945221,
+    "macro_sensitivity": 0.9903846153846154,
+    "fields": {
+      "dosage": {
+        "original": {
+          "n": 52,
+          "flagged": 0
+        },
+        "control": {
+          "n": 52,
+          "flagged": 9
+        },
+        "altered": {
+          "n": 52,
+          "flagged": 50
+        }
+      },
+      "typography": {
+        "original": {
+          "n": 52,
+          "flagged": 0
+        },
+        "control": {
+          "n": 52,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 52,
+          "flagged": 52
+        }
+      },
+      "logo": {
+        "original": {
+          "n": 34,
+          "flagged": 0
+        },
+        "control": {
+          "n": 34,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 34,
+          "flagged": 34
+        }
+      },
+      "information": {
+        "original": {
+          "n": 52,
+          "flagged": 0
+        },
+        "control": {
+          "n": 52,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 52,
+          "flagged": 52
+        }
+      }
+    },
+    "original_photos": 52,
+    "photos_flagged": 0,
+    "pairs": 190,
+    "sensitivity": 0.9894736842105263,
+    "sham_false_alarm": 0.04736842105263158,
+    "balanced": 0.9710526315789474
+  },
+  {
+    "iteration": 14,
+    "width": 48,
+    "specialized": false,
+    "original_weight": 2.0,
+    "threshold": 0.07676667720079422,
+    "macro_sensitivity": 0.9326923076923077,
+    "fields": {
+      "dosage": {
+        "original": {
+          "n": 52,
+          "flagged": 0
+        },
+        "control": {
+          "n": 52,
+          "flagged": 9
+        },
+        "altered": {
+          "n": 52,
+          "flagged": 50
+        }
+      },
+      "typography": {
+        "original": {
+          "n": 52,
+          "flagged": 0
+        },
+        "control": {
+          "n": 52,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 52,
+          "flagged": 52
+        }
+      },
+      "logo": {
+        "original": {
+          "n": 34,
+          "flagged": 0
+        },
+        "control": {
+          "n": 34,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 34,
+          "flagged": 34
+        }
+      },
+      "information": {
+        "original": {
+          "n": 52,
+          "flagged": 0
+        },
+        "control": {
+          "n": 52,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 52,
+          "flagged": 40
+        }
+      }
+    },
+    "original_photos": 52,
+    "photos_flagged": 0,
+    "pairs": 190,
+    "sensitivity": 0.9263157894736842,
+    "sham_false_alarm": 0.04736842105263158,
+    "balanced": 0.9394736842105263
+  },
+  {
+    "iteration": 15,
+    "width": 48,
+    "specialized": true,
+    "original_weight": 0.5,
+    "threshold": 0.03270431607961655,
+    "macro_sensitivity": 0.9903846153846154,
+    "fields": {
+      "dosage": {
+        "original": {
+          "n": 52,
+          "flagged": 0
+        },
+        "control": {
+          "n": 52,
+          "flagged": 9
+        },
+        "altered": {
+          "n": 52,
+          "flagged": 50
+        }
+      },
+      "typography": {
+        "original": {
+          "n": 52,
+          "flagged": 0
+        },
+        "control": {
+          "n": 52,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 52,
+          "flagged": 52
+        }
+      },
+      "logo": {
+        "original": {
+          "n": 34,
+          "flagged": 0
+        },
+        "control": {
+          "n": 34,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 34,
+          "flagged": 34
+        }
+      },
+      "information": {
+        "original": {
+          "n": 52,
+          "flagged": 0
+        },
+        "control": {
+          "n": 52,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 52,
+          "flagged": 52
+        }
+      }
+    },
+    "original_photos": 52,
+    "photos_flagged": 0,
+    "pairs": 190,
+    "sensitivity": 0.9894736842105263,
+    "sham_false_alarm": 0.04736842105263158,
+    "balanced": 0.9710526315789474
+  },
+  {
+    "iteration": 16,
+    "width": 48,
+    "specialized": true,
+    "original_weight": 2.0,
+    "threshold": 0.34656664729118347,
+    "macro_sensitivity": 0.9567307692307693,
+    "fields": {
+      "dosage": {
+        "original": {
+          "n": 52,
+          "flagged": 0
+        },
+        "control": {
+          "n": 52,
+          "flagged": 9
+        },
+        "altered": {
+          "n": 52,
+          "flagged": 50
+        }
+      },
+      "typography": {
+        "original": {
+          "n": 52,
+          "flagged": 0
+        },
+        "control": {
+          "n": 52,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 52,
+          "flagged": 52
+        }
+      },
+      "logo": {
+        "original": {
+          "n": 34,
+          "flagged": 0
+        },
+        "control": {
+          "n": 34,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 34,
+          "flagged": 34
+        }
+      },
+      "information": {
+        "original": {
+          "n": 52,
+          "flagged": 0
+        },
+        "control": {
+          "n": 52,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 52,
+          "flagged": 45
+        }
+      }
+    },
+    "original_photos": 52,
+    "photos_flagged": 0,
+    "pairs": 190,
+    "sensitivity": 0.9526315789473684,
+    "sham_false_alarm": 0.04736842105263158,
+    "balanced": 0.9526315789473685
+  },
+  {
+    "iteration": 17,
+    "width": 96,
+    "specialized": false,
+    "original_weight": 0.5,
+    "threshold": 0.01744469255208969,
+    "macro_sensitivity": 0.9951923076923077,
+    "fields": {
+      "dosage": {
+        "original": {
+          "n": 52,
+          "flagged": 0
+        },
+        "control": {
+          "n": 52,
+          "flagged": 9
+        },
+        "altered": {
+          "n": 52,
+          "flagged": 51
+        }
+      },
+      "typography": {
+        "original": {
+          "n": 52,
+          "flagged": 0
+        },
+        "control": {
+          "n": 52,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 52,
+          "flagged": 52
+        }
+      },
+      "logo": {
+        "original": {
+          "n": 34,
+          "flagged": 0
+        },
+        "control": {
+          "n": 34,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 34,
+          "flagged": 34
+        }
+      },
+      "information": {
+        "original": {
+          "n": 52,
+          "flagged": 0
+        },
+        "control": {
+          "n": 52,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 52,
+          "flagged": 52
+        }
+      }
+    },
+    "original_photos": 52,
+    "photos_flagged": 0,
+    "pairs": 190,
+    "sensitivity": 0.9947368421052631,
+    "sham_false_alarm": 0.04736842105263158,
+    "balanced": 0.9736842105263158
+  },
+  {
+    "iteration": 18,
+    "width": 96,
+    "specialized": false,
+    "original_weight": 2.0,
+    "threshold": 0.01154814101755619,
+    "macro_sensitivity": 0.9567307692307693,
+    "fields": {
+      "dosage": {
+        "original": {
+          "n": 52,
+          "flagged": 0
+        },
+        "control": {
+          "n": 52,
+          "flagged": 9
+        },
+        "altered": {
+          "n": 52,
+          "flagged": 50
+        }
+      },
+      "typography": {
+        "original": {
+          "n": 52,
+          "flagged": 0
+        },
+        "control": {
+          "n": 52,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 52,
+          "flagged": 52
+        }
+      },
+      "logo": {
+        "original": {
+          "n": 34,
+          "flagged": 0
+        },
+        "control": {
+          "n": 34,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 34,
+          "flagged": 34
+        }
+      },
+      "information": {
+        "original": {
+          "n": 52,
+          "flagged": 0
+        },
+        "control": {
+          "n": 52,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 52,
+          "flagged": 45
+        }
+      }
+    },
+    "original_photos": 52,
+    "photos_flagged": 0,
+    "pairs": 190,
+    "sensitivity": 0.9526315789473684,
+    "sham_false_alarm": 0.04736842105263158,
+    "balanced": 0.9526315789473685
+  },
+  {
+    "iteration": 19,
+    "width": 96,
+    "specialized": true,
+    "original_weight": 0.5,
+    "threshold": 0.01333259791135788,
+    "macro_sensitivity": 0.9903846153846154,
+    "fields": {
+      "dosage": {
+        "original": {
+          "n": 52,
+          "flagged": 0
+        },
+        "control": {
+          "n": 52,
+          "flagged": 9
+        },
+        "altered": {
+          "n": 52,
+          "flagged": 50
+        }
+      },
+      "typography": {
+        "original": {
+          "n": 52,
+          "flagged": 0
+        },
+        "control": {
+          "n": 52,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 52,
+          "flagged": 52
+        }
+      },
+      "logo": {
+        "original": {
+          "n": 34,
+          "flagged": 0
+        },
+        "control": {
+          "n": 34,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 34,
+          "flagged": 34
+        }
+      },
+      "information": {
+        "original": {
+          "n": 52,
+          "flagged": 0
+        },
+        "control": {
+          "n": 52,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 52,
+          "flagged": 52
+        }
+      }
+    },
+    "original_photos": 52,
+    "photos_flagged": 0,
+    "pairs": 190,
+    "sensitivity": 0.9894736842105263,
+    "sham_false_alarm": 0.04736842105263158,
+    "balanced": 0.9710526315789474
+  },
+  {
+    "iteration": 20,
+    "width": 96,
+    "specialized": true,
+    "original_weight": 2.0,
+    "threshold": 0.3460789918899536,
+    "macro_sensitivity": 0.9326923076923077,
+    "fields": {
+      "dosage": {
+        "original": {
+          "n": 52,
+          "flagged": 0
+        },
+        "control": {
+          "n": 52,
+          "flagged": 9
+        },
+        "altered": {
+          "n": 52,
+          "flagged": 50
+        }
+      },
+      "typography": {
+        "original": {
+          "n": 52,
+          "flagged": 0
+        },
+        "control": {
+          "n": 52,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 52,
+          "flagged": 52
+        }
+      },
+      "logo": {
+        "original": {
+          "n": 34,
+          "flagged": 0
+        },
+        "control": {
+          "n": 34,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 34,
+          "flagged": 34
+        }
+      },
+      "information": {
+        "original": {
+          "n": 52,
+          "flagged": 0
+        },
+        "control": {
+          "n": 52,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 52,
+          "flagged": 40
+        }
+      }
+    },
+    "original_photos": 52,
+    "photos_flagged": 0,
+    "pairs": 190,
+    "sensitivity": 0.9263157894736842,
+    "sham_false_alarm": 0.04736842105263158,
+    "balanced": 0.9394736842105263
+  }
+]

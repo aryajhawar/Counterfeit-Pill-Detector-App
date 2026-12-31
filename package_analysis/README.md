@@ -12,6 +12,10 @@ Use this workflow for medication packaging, blister packs and printed labels. Ru
 | [evaluation](evaluation/) | Packaging reports and split summaries |
 | [tests](tests/) | Image processing, OCR and COCO tests |
 
+## Fine-grained print inspection
+
+The [experimental print inspector](docs/print_audit.md) checks numeric strength, typography, manufacturer logos and stable printed information against a specific enrolled package. It flagged all 44 wrong-strength claims across three families, mostly through alternate template matching. Among 74 matching claims it flagged five and left 15 inconclusive. It also flagged 24 of 40 unmodified blister photos, so it remains separate from the default verifier.
+
 ## Generalization study
 
 The [V2 retrieval experiment](docs/generalization.md) achieved 248/265 (93.58%) with the same 53 products and five references per product. The border-only probe on aligned blister images scored 50.75%. The earlier verifier remains available because mobile claim accuracy regressed. The separate expanded enrollment experiment reached 262/265 (98.87%) with the same queries and 1,785 reference photographs. See the study guide for the experimental CLI.

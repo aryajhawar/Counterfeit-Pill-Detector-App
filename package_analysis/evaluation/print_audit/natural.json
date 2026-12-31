@@ -1,0 +1,30 @@
+{
+  "flumox": {
+    "matching": {
+      "Review": 4,
+      "No visual discrepancy detected": 27
+    },
+    "wrong_strength": {
+      "Review": 31
+    }
+  },
+  "diflucan": {
+    "matching": {
+      "No visual discrepancy detected": 4,
+      "Inconclusive": 14
+    },
+    "wrong_strength": {
+      "Review": 11
+    }
+  },
+  "diclac": {
+    "wrong_strength": {
+      "Review": 2
+    },
+    "matching": {
+      "No visual discrepancy detected": 23,
+      "Review": 1,
+      "Inconclusive": 1
+    }
+  }
+}

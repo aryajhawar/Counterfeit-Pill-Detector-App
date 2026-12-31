@@ -1,0 +1,960 @@
+{
+  "mobile": {
+    "flumox-1000": {
+      "uid": "6eddd8d7bc69eedfb637856f57e08c105d22e91bc8351bda1e97b9b37ebb727a",
+      "rotate": 3,
+      "regions": {
+        "typography": [
+          48,
+          20,
+          428,
+          44
+        ],
+        "logo": [
+          23,
+          199,
+          171,
+          235
+        ],
+        "information": [
+          52,
+          9,
+          375,
+          22
+        ],
+        "dosage": [
+          252,
+          66,
+          316,
+          78
+        ]
+      },
+      "number": "500",
+      "unit": "mg"
+    },
+    "betadine-solution": {
+      "uid": "3eb6ca3cfd30314a549728435d517624da7b4b6b8b79141346c63d4a5695e0f0",
+      "rotate": 3,
+      "regions": {
+        "typography": [
+          47,
+          11,
+          438,
+          33
+        ],
+        "information": [
+          305,
+          210,
+          457,
+          236
+        ],
+        "dosage": [
+          238,
+          164,
+          264,
+          175
+        ]
+      },
+      "number": "10",
+      "unit": "%"
+    },
+    "diclac-gel": {
+      "uid": "c1c57c3eeb7a69ce776d5db8aa79cc1cffd4ca7d2206914075054b03c6edcbad",
+      "rotate": 0,
+      "regions": {
+        "typography": [
+          11,
+          8,
+          141,
+          86
+        ],
+        "logo": [
+          351,
+          191,
+          467,
+          238
+        ],
+        "information": [
+          9,
+          187,
+          90,
+          227
+        ],
+        "dosage": [
+          151,
+          11,
+          182,
+          90
+        ]
+      },
+      "number": "5",
+      "unit": "%"
+    },
+    "alphintern": {
+      "uid": "3b4026c2ff35c0f47c22d74c1c8ee486f6a10d04e4e4f7cf6f00eb249a216570",
+      "rotate": 3,
+      "regions": {
+        "typography": [
+          34,
+          36,
+          458,
+          61
+        ],
+        "information": [
+          56,
+          166,
+          436,
+          182
+        ]
+      },
+      "number": null,
+      "unit": null
+    },
+    "ambezim": {
+      "uid": "72f77378b6ab05dd2da2435c3a03bce80f082ccc340cd417681f59457246b0e2",
+      "rotate": 0,
+      "regions": {
+        "typography": [
+          39,
+          88,
+          232,
+          132
+        ],
+        "logo": [
+          17,
+          194,
+          82,
+          224
+        ],
+        "information": [
+          315,
+          188,
+          467,
+          209
+        ],
+        "dosage": [
+          81,
+          134,
+          93,
+          150
+        ]
+      },
+      "number": "5",
+      "unit": "mg"
+    },
+    "betaderm": {
+      "uid": "706fe3767fe5af455c1824996e384079f30434a6f985db418e6c147d82e393da",
+      "rotate": 0,
+      "regions": {
+        "typography": [
+          73,
+          66,
+          259,
+          130
+        ],
+        "logo": [
+          12,
+          77,
+          64,
+          169
+        ],
+        "information": [
+          169,
+          43,
+          246,
+          69
+        ],
+        "dosage": [
+          165,
+          128,
+          185,
+          148
+        ]
+      },
+      "number": "0.1",
+      "unit": "gm/100 gm"
+    },
+    "betadine-ointment": {
+      "uid": "08ba549a7894861ed01106a3b19cd99c64c4f3af833ee55fd083faee97fe31d9",
+      "rotate": 0,
+      "regions": {
+        "typography": [
+          25,
+          10,
+          189,
+          73
+        ],
+        "information": [
+          203,
+          40,
+          290,
+          110
+        ],
+        "dosage": [
+          101,
+          78,
+          115,
+          100
+        ]
+      },
+      "number": "10",
+      "unit": "%"
+    },
+    "carbamide": {
+      "uid": "07dedca31d83c0ef2ee8d0f0e45459c1dfe9d7237a4e01e0f55cbe5087fea0a0",
+      "rotate": 2,
+      "regions": {
+        "typography": [
+          306,
+          49,
+          420,
+          100
+        ],
+        "logo": [
+          59,
+          152,
+          104,
+          221
+        ],
+        "information": [
+          311,
+          185,
+          390,
+          213
+        ],
+        "dosage": [
+          381,
+          109,
+          396,
+          134
+        ]
+      },
+      "number": "0.1",
+      "unit": "g/g"
+    },
+    "cemicresto": {
+      "uid": "e8929dcb3b27aca2bd84bff5fcc08c6dd15591afd7f9aff3878c56b71f9c576c",
+      "rotate": 1,
+      "regions": {
+        "typography": [
+          69,
+          34,
+          423,
+          64
+        ],
+        "information": [
+          76,
+          64,
+          230,
+          78
+        ],
+        "dosage": [
+          337,
+          64,
+          371,
+          78
+        ]
+      },
+      "number": "10",
+      "unit": "mg"
+    },
+    "cetal": {
+      "uid": "4e8bfcfe72c36c598665c4d42ba44c3a03ca32930be5c032d420210e10e297a6",
+      "rotate": 0,
+      "regions": {
+        "typography": [
+          27,
+          93,
+          263,
+          124
+        ],
+        "logo": [
+          314,
+          15,
+          380,
+          61
+        ],
+        "information": [
+          23,
+          19,
+          110,
+          39
+        ],
+        "dosage": [
+          88,
+          124,
+          108,
+          136
+        ]
+      },
+      "number": "500",
+      "unit": "mg"
+    },
+    "cholerose": {
+      "uid": "dc6c303c233806dc84d8492d0dbc9432bdf7f26300d8c2df6494d21d77589f7d",
+      "rotate": 0,
+      "regions": {
+        "typography": [
+          94,
+          60,
+          372,
+          116
+        ],
+        "information": [
+          295,
+          186,
+          452,
+          218
+        ],
+        "dosage": [
+          375,
+          69,
+          403,
+          102
+        ]
+      },
+      "number": "10",
+      "unit": "mg"
+    },
+    "ciprofloxacin": {
+      "uid": "a953de7466b7ba455037f8d2395ba8ec8cc9f29ffd8c4026e3d8f43da494b45d",
+      "rotate": 0,
+      "regions": {
+        "typography": [
+          15,
+          59,
+          254,
+          89
+        ],
+        "logo": [
+          12,
+          189,
+          94,
+          227
+        ],
+        "information": [
+          13,
+          141,
+          149,
+          165
+        ],
+        "dosage": [
+          16,
+          89,
+          52,
+          111
+        ]
+      },
+      "number": "500",
+      "unit": "mg"
+    },
+    "congestal": {
+      "uid": "77259c7ce509b59fefcda25d1810daa8855b603bcd91b5e1dd1c81a9a683f13b",
+      "rotate": 0,
+      "regions": {
+        "typography": [
+          44,
+          33,
+          353,
+          112
+        ],
+        "logo": [
+          345,
+          190,
+          411,
+          239
+        ],
+        "information": [
+          11,
+          194,
+          91,
+          222
+        ],
+        "dosage": [
+          112,
+          139,
+          135,
+          156
+        ]
+      },
+      "number": "650",
+      "unit": "mg"
+    },
+    "daktarin": {
+      "uid": "7e9edf4d9a07fac77e08e12497d491d5d87b35029781833c0a09b1a7375e4ba6",
+      "rotate": 0,
+      "regions": {
+        "typography": [
+          41,
+          10,
+          265,
+          69
+        ],
+        "logo": [
+          340,
+          139,
+          434,
+          210
+        ],
+        "information": [
+          41,
+          111,
+          125,
+          145
+        ],
+        "dosage": [
+          81,
+          80,
+          91,
+          98
+        ]
+      },
+      "number": "20",
+      "unit": "mg/g"
+    },
+    "diclac-75": {
+      "uid": "9ed6445136b7b69b73f2d589f225c311f942da9f982330c0205c4569735c827d",
+      "rotate": 2,
+      "regions": {
+        "typography": [
+          23,
+          70,
+          321,
+          119
+        ],
+        "logo": [
+          286,
+          129,
+          386,
+          226
+        ],
+        "information": [
+          53,
+          202,
+          164,
+          223
+        ],
+        "dosage": [
+          24,
+          158,
+          80,
+          201
+        ]
+      },
+      "number": "75",
+      "unit": "mg"
+    },
+    "diflucan-150": {
+      "uid": "d74f631d4e64de982f222cb128482383942b4e52771b3e173ea9dad338be48a2",
+      "rotate": 0,
+      "regions": {
+        "typography": [
+          162,
+          13,
+          408,
+          56
+        ],
+        "logo": [
+          22,
+          13,
+          96,
+          49
+        ],
+        "information": [
+          196,
+          205,
+          295,
+          230
+        ],
+        "dosage": [
+          161,
+          54,
+          213,
+          76
+        ]
+      },
+      "number": "150",
+      "unit": "mg"
+    },
+    "flumox-500": {
+      "uid": "cf979d18757ecf51b460b60006e9e126d8eb1ef8da1cda410799391d13ef5fc6",
+      "rotate": 3,
+      "regions": {
+        "typography": [
+          30,
+          54,
+          340,
+          78
+        ],
+        "logo": [
+          176,
+          7,
+          325,
+          43
+        ],
+        "information": [
+          30,
+          39,
+          472,
+          54
+        ],
+        "dosage": [
+          286,
+          78,
+          353,
+          89
+        ]
+      },
+      "number": "250",
+      "unit": "mg"
+    },
+    "fucicort": {
+      "uid": "7156aa2dee51658e826476a19ab1e76acbe50cc39fb0b23378461e1d7c2e2b6a",
+      "rotate": 0,
+      "regions": {
+        "typography": [
+          149,
+          31,
+          284,
+          84
+        ],
+        "logo": [
+          9,
+          33,
+          88,
+          136
+        ],
+        "information": [
+          154,
+          104,
+          240,
+          127
+        ],
+        "dosage": [
+          285,
+          145,
+          300,
+          166
+        ]
+      },
+      "number": "20",
+      "unit": "mg/g"
+    },
+    "lamifen": {
+      "uid": "4f3210dc05e0db0b60e7649f352b03569639aa6e1d2a18c87a98e73a8e32c540",
+      "rotate": 2,
+      "regions": {
+        "typography": [
+          65,
+          91,
+          257,
+          184
+        ],
+        "information": [
+          68,
+          22,
+          113,
+          54
+        ]
+      },
+      "number": null,
+      "unit": null
+    },
+    "lamisil": {
+      "uid": "8a4a99b7c44e0f0a8edfd9691c645fb2b4b0403cfbfb53ffb80c29b6f40a51ca",
+      "rotate": 0,
+      "regions": {
+        "typography": [
+          30,
+          49,
+          239,
+          143
+        ],
+        "logo": [
+          392,
+          10,
+          434,
+          61
+        ],
+        "information": [
+          109,
+          11,
+          282,
+          44
+        ],
+        "dosage": [
+          240,
+          59,
+          262,
+          136
+        ]
+      },
+      "number": "1",
+      "unit": "%"
+    },
+    "metronidazole": {
+      "uid": "bc8f661bc098073bc05d8267514175013b3d437e701a02fce8de1c8ba2720c82",
+      "rotate": 2,
+      "regions": {
+        "typography": [
+          10,
+          10,
+          160,
+          77
+        ],
+        "logo": [
+          308,
+          185,
+          454,
+          231
+        ],
+        "information": [
+          12,
+          149,
+          184,
+          180
+        ],
+        "dosage": [
+          258,
+          20,
+          332,
+          68
+        ]
+      },
+      "number": "500",
+      "unit": "mg"
+    },
+    "multirelax": {
+      "uid": "fe7c7b75646a72ddcd27ccf24b6a1b8762cbec99f98a5836f5a9a3cfb04963e7",
+      "rotate": 0,
+      "regions": {
+        "typography": [
+          56,
+          64,
+          318,
+          125
+        ],
+        "logo": [
+          344,
+          4,
+          458,
+          47
+        ],
+        "information": [
+          86,
+          129,
+          295,
+          161
+        ],
+        "dosage": [
+          360,
+          151,
+          412,
+          205
+        ]
+      },
+      "number": "10",
+      "unit": "mg"
+    },
+    "paramol": {
+      "uid": "f83d02b2ed472dfad4f8c7ac03e395e96bff0903f99d0a2bced0235325c92839",
+      "rotate": 2,
+      "regions": {
+        "typography": [
+          235,
+          28,
+          386,
+          81
+        ],
+        "logo": [
+          35,
+          34,
+          93,
+          106
+        ],
+        "information": [
+          330,
+          203,
+          394,
+          230
+        ],
+        "dosage": [
+          246,
+          91,
+          281,
+          119
+        ]
+      },
+      "number": "500",
+      "unit": "mg"
+    },
+    "prinorelax": {
+      "uid": "1ec95eec354b53ffbad5d65f4bcb40f205a9bec5becacb98b363b835be373fd6",
+      "rotate": 2,
+      "regions": {
+        "typography": [
+          13,
+          13,
+          259,
+          54
+        ],
+        "logo": [
+          48,
+          194,
+          171,
+          232
+        ],
+        "information": [
+          36,
+          114,
+          239,
+          136
+        ],
+        "dosage": [
+          365,
+          31,
+          405,
+          55
+        ]
+      },
+      "number": "30",
+      "unit": "mg"
+    },
+    "remowax": {
+      "uid": "e6238b0596809d3db5ea08d79cd3b4fc048979069ba40503d388c6610118a715",
+      "rotate": 3,
+      "regions": {
+        "typography": [
+          54,
+          29,
+          470,
+          52
+        ],
+        "logo": [
+          81,
+          216,
+          413,
+          240
+        ],
+        "information": [
+          274,
+          9,
+          478,
+          26
+        ],
+        "dosage": [
+          53,
+          50,
+          74,
+          60
+        ]
+      },
+      "number": "5",
+      "unit": "%"
+    }
+  },
+  "pharmassist": {
+    "Acemiz": {
+      "uid": "ec71ebc0e91f3d81947af67b5a7cd2b93a8247dcfad3dda0af144f7a75c8895d",
+      "rotate": 0,
+      "regions": {
+        "typography": [
+          18,
+          101,
+          169,
+          118
+        ],
+        "logo": [
+          181,
+          59,
+          229,
+          83
+        ],
+        "information": [
+          142,
+          11,
+          180,
+          24
+        ],
+        "dosage": [
+          218,
+          85,
+          237,
+          106
+        ]
+      },
+      "number": "100",
+      "unit": "mg"
+    },
+    "Allegra": {
+      "uid": "1cb6cdfe014052c08ed3c5172cac925d64664023e09a2664400c9936256d043c",
+      "rotate": 0,
+      "regions": {
+        "typography": [
+          63,
+          75,
+          141,
+          90
+        ],
+        "information": [
+          11,
+          86,
+          190,
+          107
+        ],
+        "dosage": [
+          255,
+          84,
+          282,
+          103
+        ]
+      },
+      "number": "180",
+      "unit": "mg"
+    },
+    "Bifilac": {
+      "uid": "326ec495a5b0610d7c6b2005ac72107dac0a011a646ea7cef1c1e58b8384240e",
+      "rotate": 0,
+      "regions": {
+        "typography": [
+          0,
+          89,
+          154,
+          137
+        ],
+        "information": [
+          212,
+          136,
+          314,
+          155
+        ]
+      },
+      "number": null,
+      "unit": null
+    },
+    "Cofsils": {
+      "uid": "5507c4a28a507d93f00ad96e628ca3a4d1a53dd37a706e34bf5a4cc005772c2c",
+      "rotate": 0,
+      "regions": {
+        "typography": [
+          185,
+          98,
+          360,
+          148
+        ],
+        "information": [
+          181,
+          150,
+          290,
+          167
+        ]
+      },
+      "number": null,
+      "unit": null
+    },
+    "Gelusil": {
+      "uid": "a3198b8443d41ca502737b501f1bb9b84ea673642019ed5ea245e34692bb240d",
+      "rotate": 0,
+      "regions": {
+        "typography": [
+          177,
+          45,
+          247,
+          62
+        ],
+        "information": [
+          147,
+          16,
+          270,
+          46
+        ]
+      },
+      "number": null,
+      "unit": null
+    },
+    "Gestorab": {
+      "uid": "79db7a0aa3aa604c9f4a1d8ab1ff80ad0606279bfc91d20b680d594dbf2f82ec",
+      "rotate": 0,
+      "regions": {
+        "typography": [
+          68,
+          83,
+          320,
+          136
+        ],
+        "information": [
+          27,
+          136,
+          232,
+          154
+        ],
+        "dosage": [
+          208,
+          149,
+          234,
+          166
+        ]
+      },
+      "number": "20",
+      "unit": "mg"
+    },
+    "Gluxit10": {
+      "uid": "d21bbd4bfa3cf678dc71cc713c232ca9766820cfee615bd653ac81979708465e",
+      "rotate": 0,
+      "regions": {
+        "typography": [
+          11,
+          72,
+          93,
+          107
+        ],
+        "information": [
+          8,
+          36,
+          260,
+          78
+        ],
+        "dosage": [
+          267,
+          24,
+          306,
+          62
+        ]
+      },
+      "number": "10",
+      "unit": "mg"
+    },
+    "Montair": {
+      "uid": "1be18bfca0f5ad1cd1ea73da74537b19c381a08e26f2b5b07498392319647e29",
+      "rotate": 0,
+      "regions": {
+        "typography": [
+          42,
+          196,
+          126,
+          224
+        ],
+        "logo": [
+          53,
+          118,
+          99,
+          139
+        ],
+        "information": [
+          42,
+          162,
+          338,
+          201
+        ],
+        "dosage": [
+          347,
+          163,
+          361,
+          192
+        ]
+      },
+      "number": "5",
+      "unit": "mg"
+    }
+  }
+}
