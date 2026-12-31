@@ -1,0 +1,50 @@
+{
+  "simulated_only": true,
+  "policy_state_counts": {
+    "consistent": 1,
+    "review": 19,
+    "inconclusive": 7
+  },
+  "examples": {
+    "all_support": {
+      "inputs": {
+        "pill": 88,
+        "package": 92,
+        "spectrum": 90
+      },
+      "decision": "consistent",
+      "consistency_index": 89.8,
+      "disagreement": false
+    },
+    "spectral_conflict": {
+      "inputs": {
+        "pill": 88,
+        "package": 92,
+        "spectrum": 35
+      },
+      "decision": "review",
+      "consistency_index": 67.8,
+      "disagreement": true
+    },
+    "missing_spectrum": {
+      "inputs": {
+        "pill": 88,
+        "package": 92,
+        "spectrum": null
+      },
+      "decision": "inconclusive",
+      "consistency_index": null,
+      "disagreement": false
+    },
+    "missing_package_with_alert": {
+      "inputs": {
+        "pill": 88,
+        "package": null,
+        "spectrum": 35
+      },
+      "decision": "review",
+      "consistency_index": null,
+      "disagreement": true
+    }
+  }
+}

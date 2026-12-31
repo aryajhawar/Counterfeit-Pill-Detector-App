@@ -1,6 +1,6 @@
 # Veralityx · Medication screening research
 
-Veralityx compares pill photos, packaging and light measurements with known examples. The three workflows run separately. Each answers a different question about a sample.
+Veralityx compares pill photos, packaging and light measurements with known examples. Three independent workflows can now feed a [single research decision](screening/README.md) for one registered tablet and product claim.
 
 | Workflow | What you provide | What you learn |
 |---|---|---|
@@ -11,6 +11,12 @@ Veralityx compares pill photos, packaging and light measurements with known exam
 **Research use only.** Veralityx has not been clinically validated. A close match cannot establish authenticity, ingredients, dose or safety. The project has no validated overall counterfeit detection rate. Do not use these results to decide whether to take a medication.
 
 [Run a saved experiment](#quick-start) · [Find the code and data](#repository-guide) · [Run tests](#tests) · [What's next](#next-steps)
+
+## Multimodal fusion
+
+The [decision engine](screening/fusion.py) combines the V12 imprint screen, V2 package verifier and 18-band sensor workflow. A reliable conflict triggers **review**. Missing or ambiguous evidence without an alert leaves the result **inconclusive**. Only three supporting inputs can give **consistent**. The illustrative weighted index cannot cancel an alert.
+
+Run `python -m screening.replay` from the repository root to replay [1,337 single-input claims](screening/evaluation/unpaired.json) and inspect [simulated conflicts](screening/evaluation/simulated.json). No physical specimen in the current datasets links all three measurements, so combined accuracy is unknown. See the [field-kit instructions](screening/README.md#run-one-linked-case) and [seven-way comparison](screening/README.md#measure-the-contribution-of-each-input).
 
 ## How to read the results
 
@@ -87,7 +93,7 @@ The easiest experiment to reproduce from a fresh clone is the laboratory spectra
 Use Python 3.11. If you already have this branch checked out, start in the repository root and skip cloning.
 
 ```bash
-git clone --branch feature/dual-view-and-package-verification https://github.com/aryajhawar/Counterfeit-Pill-Detector-App.git
+git clone --branch main https://github.com/aryajhawar/Counterfeit-Pill-Detector-App.git
 cd Counterfeit-Pill-Detector-App
 conda create -n pill-detector python=3.11
 conda activate pill-detector
@@ -128,6 +134,7 @@ python -m package_analysis.scripts.verify_interior --gallery pharmassist --image
 | [pill_recognition/](pill_recognition/) | Pill identification, imprint checks, surface analysis and model history |
 | [package_analysis/](package_analysis/) | Package localization, artwork matching, OCR and print inspection |
 | [spectral_analysis/](spectral_analysis/) | Spectral models, laboratory benchmarks and sensor calibration |
+| [screening/](screening/) | Multimodal decision rules, field-kit inputs and comparison of individual and combined models |
 | [screening/fit.py](screening/fit.py) | Shared training and threshold selection utilities for image experiments |
 | [tests/](tests/) | Repository layout checks and test discovery across the three workflows |
 | [requirements.txt](requirements.txt) | Python dependencies including PyTorch, Torchvision, OpenCV, SciPy and scikit-learn |
@@ -162,13 +169,13 @@ python -m unittest discover -s tests -v
 RUN_EASYOCR=1 python -m unittest discover -s tests -v
 ```
 
-To run one workflow, replace `tests` with `pill_recognition/tests`, `package_analysis/tests` or `spectral_analysis/tests`. Passing software tests verifies code behavior. Model performance is measured separately in each workflow's evaluation reports.
+To run one workflow, replace `tests` with `pill_recognition/tests`, `package_analysis/tests`, `spectral_analysis/tests` or `screening/tests`. Passing software tests verifies code behavior. Model performance is measured separately in each workflow's evaluation reports.
 
 ## Next steps
 
 - Collect linked pill photos, package photos and AS7265x readings from the same physical specimens, with verified reference labels and separate test lots.
 - Measure how much the 18-band sensor adds beyond ordinary color photography. Investigate knowledge distillation if paired laboratory scans become available.
-- Train and evaluate a combined decision model, including missing or conflicting inputs. The existing ensembles combine evidence within a single workflow.
+- Evaluate the fusion policy on linked test specimens and compare it with a learned model trained on out-of-fold scores when enough data are available.
 - Evaluate independently verified counterfeit samples and develop a user-facing interface.
 
 ## References

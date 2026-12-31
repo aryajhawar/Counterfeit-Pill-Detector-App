@@ -1,0 +1,16 @@
+{
+  "pill": {
+    "source": "imprint/val/matched",
+    "n": 221,
+    "median": 0.30735777450620644,
+    "threshold": 0.41142362208901406,
+    "sha256": "cba47d20c361840b09d859f160c4043aa73ddfae7ed3f45de1809f3d9e2bea11"
+  },
+  "package": {
+    "source": "mobile/val/clean",
+    "n": 52,
+    "median": 0.9521454960613707,
+    "threshold": 0.8363858461380005,
+    "sha256": "c6d6be5d5d01167e0e9ce6f16e3e36ee08f6a7e69cb1fb28fe3139be0e441ba9"
+  }
+}

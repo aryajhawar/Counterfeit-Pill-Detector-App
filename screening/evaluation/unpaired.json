@@ -1,0 +1,39 @@
+{
+  "single_modality_counts": {
+    "pill_matched": {
+      "support": 179,
+      "review": 26,
+      "inconclusive": 20
+    },
+    "pill_random": {
+      "review": 224,
+      "support": 1
+    },
+    "pill_lookalike": {
+      "review": 191,
+      "support": 24,
+      "inconclusive": 10
+    },
+    "mobile_match": {
+      "support": 66
+    },
+    "mobile_wrong": {
+      "review": 54,
+      "inconclusive": 12
+    },
+    "pharmassist_match": {
+      "support": 175,
+      "inconclusive": 26,
+      "review": 64
+    },
+    "pharmassist_wrong": {
+      "review": 265
+    }
+  },
+  "partial_screen_decisions": {
+    "inconclusive": 513,
+    "review": 824
+  },
+  "linked_three_way_cases": 0,
+  "fused_accuracy": null
+}

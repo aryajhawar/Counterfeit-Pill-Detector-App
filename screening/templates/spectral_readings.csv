@@ -1,0 +1,1 @@
+reading_id,sample_id,session_id,sensor_id,reading_type,dark_id,white_id,scan_index,face,timestamp_utc,firmware,gain,integration_ms,illumination,distance_mm,units,qc,nm_410,nm_435,nm_460,nm_485,nm_510,nm_535,nm_560,nm_585,nm_610,nm_645,nm_680,nm_705,nm_730,nm_760,nm_810,nm_860,nm_900,nm_940

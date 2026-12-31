@@ -1,6 +1,7 @@
 """AS7265x field-kit ingestion and one prediction per physical tablet."""
 
 import argparse
+import hashlib
 import json
 from pathlib import Path
 
@@ -116,6 +117,13 @@ def distances(x, centers, scale):
     return np.sqrt(np.mean(((x[:, None, :] - centers) / scale) ** 2, axis=2))
 
 
+def split_digest(df):
+    """Bind the calibration and evaluation sets to the exact field-kit split."""
+    fields = ["sample_id", "product_id", "package_id", "lot_id", "group_id", "split"]
+    groups = df[fields].sort_values("sample_id").to_csv(index=False, lineterminator="\n")
+    return hashlib.sha256(groups.encode()).hexdigest()
+
+
 def train(df, out):
     labels = sorted(df.product_id.unique())
 
@@ -138,6 +146,10 @@ def train(df, out):
         centers=centers.tolist(),
         scale=scale.tolist(),
         threshold=threshold,
+        validation_median=float(np.median(matched)),
+        validation_n=len(matched),
+        split_sha256=split_digest(df),
+        model_sha256=hashlib.sha256((out / "sensor.npz").read_bytes()).hexdigest(),
         settings=df.iloc[0][SETTINGS].to_dict(),
         labels=labels,
     )
@@ -167,26 +179,34 @@ def train(df, out):
     print(json.dumps(report, indent=2))
 
 
-def screen(features, settings, out, claim):
+def predictions(features, settings, out, claim):
+    """Yield the same measurements for standalone and multimodal screening."""
     model, labels = load_cnn(out / "sensor.npz", NM, DOMAIN)
     ref = json.loads((out / "reference.json").read_text())
+    if (
+        "model_sha256" in ref
+        and hashlib.sha256((out / "sensor.npz").read_bytes()).hexdigest() != ref["model_sha256"]
+    ):
+        raise ValueError("Sensor model and references do not match")
     if settings != ref["settings"] or labels != ref["labels"] or claim not in labels:
         raise ValueError("Unknown product, sensor settings or incompatible reference")
     x = features[BANDS].to_numpy()
     scores = distances(x, np.array(ref["centers"]), np.array(ref["scale"]))[:, labels.index(claim)]
     for sid, pred, score in zip(features.sample_id, model.predict(x), scores):
-        print(
-            json.dumps(
-                dict(
-                    sample_id=sid,
-                    cnn_product=labels[pred],
-                    claim=claim,
-                    distance=float(score),
-                    threshold=ref["threshold"],
-                    review=bool(score > ref["threshold"] or labels[pred] != claim),
-                )
-            )
+        yield dict(
+            sample_id=sid,
+            cnn_product=labels[pred],
+            claim=claim,
+            distance=float(score),
+            threshold=ref["threshold"],
+            validation_median=ref.get("validation_median"),
+            review=bool(score > ref["threshold"] or labels[pred] != claim),
         )
+
+
+def screen(features, settings, out, claim):
+    for row in predictions(features, settings, out, claim):
+        print(json.dumps(row, allow_nan=False))
 
 
 def main():
