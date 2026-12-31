@@ -1,0 +1,512 @@
+{
+  "iteration": 16,
+  "external": {
+    "fields": {
+      "typography": {
+        "original": {
+          "n": 26,
+          "flagged": 2
+        },
+        "control": {
+          "n": 26,
+          "flagged": 3
+        },
+        "altered": {
+          "n": 26,
+          "flagged": 16
+        }
+      },
+      "logo": {
+        "original": {
+          "n": 6,
+          "flagged": 0
+        },
+        "control": {
+          "n": 6,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 6,
+          "flagged": 5
+        },
+        "camera_control": {
+          "n": 6,
+          "flagged": 0
+        },
+        "camera_altered": {
+          "n": 6,
+          "flagged": 5
+        }
+      },
+      "information": {
+        "original": {
+          "n": 27,
+          "flagged": 9
+        },
+        "control": {
+          "n": 27,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 27,
+          "flagged": 25
+        },
+        "camera_control": {
+          "n": 27,
+          "flagged": 11
+        },
+        "camera_altered": {
+          "n": 27,
+          "flagged": 25
+        }
+      },
+      "dosage": {
+        "original": {
+          "n": 17,
+          "flagged": 1
+        },
+        "control": {
+          "n": 17,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 17,
+          "flagged": 17
+        }
+      }
+    },
+    "standard": {
+      "pairs": 76,
+      "detected": 63,
+      "false_alarms": 3,
+      "sensitivity": 0.8289473684210527,
+      "false_alarm_rate": 0.039473684210526314,
+      "balanced": 0.8947368421052632
+    },
+    "camera": {
+      "pairs": 33,
+      "detected": 30,
+      "false_alarms": 11,
+      "sensitivity": 0.9090909090909091,
+      "false_alarm_rate": 0.3333333333333333,
+      "balanced": 0.7878787878787878
+    },
+    "original_scored": 27,
+    "original_flagged": 9,
+    "attempts": 40,
+    "aligned": 27,
+    "outcomes": {
+      "No visual discrepancy detected": 10,
+      "Inconclusive": 21,
+      "Review": 9
+    },
+    "numeric_ocr": {
+      "original": {
+        "n": 17,
+        "exact": 5
+      },
+      "control": {
+        "n": 17,
+        "exact": 17
+      },
+      "altered": {
+        "n": 17,
+        "exact": 17
+      }
+    },
+    "review_comparison": {
+      "resolved": 15,
+      "new": 0,
+      "repeated": 9
+    },
+    "excluding_near_duplicates": {
+      "attempts": 39,
+      "fields": {
+        "typography": {
+          "original": {
+            "n": 25,
+            "flagged": 2
+          },
+          "control": {
+            "n": 25,
+            "flagged": 3
+          },
+          "altered": {
+            "n": 25,
+            "flagged": 16
+          }
+        },
+        "logo": {
+          "original": {
+            "n": 6,
+            "flagged": 0
+          },
+          "control": {
+            "n": 6,
+            "flagged": 0
+          },
+          "altered": {
+            "n": 6,
+            "flagged": 5
+          },
+          "camera_control": {
+            "n": 6,
+            "flagged": 0
+          },
+          "camera_altered": {
+            "n": 6,
+            "flagged": 5
+          }
+        },
+        "information": {
+          "original": {
+            "n": 26,
+            "flagged": 9
+          },
+          "control": {
+            "n": 26,
+            "flagged": 0
+          },
+          "altered": {
+            "n": 26,
+            "flagged": 24
+          },
+          "camera_control": {
+            "n": 26,
+            "flagged": 11
+          },
+          "camera_altered": {
+            "n": 26,
+            "flagged": 24
+          }
+        },
+        "dosage": {
+          "original": {
+            "n": 16,
+            "flagged": 1
+          },
+          "control": {
+            "n": 16,
+            "flagged": 0
+          },
+          "altered": {
+            "n": 16,
+            "flagged": 16
+          }
+        }
+      },
+      "standard": {
+        "pairs": 73,
+        "detected": 61,
+        "false_alarms": 3,
+        "sensitivity": 0.8356164383561644,
+        "false_alarm_rate": 0.0410958904109589,
+        "balanced": 0.8972602739726028
+      },
+      "camera": {
+        "pairs": 32,
+        "detected": 29,
+        "false_alarms": 11,
+        "sensitivity": 0.90625,
+        "false_alarm_rate": 0.34375,
+        "balanced": 0.78125
+      },
+      "original_scored": 26,
+      "original_flagged": 9
+    },
+    "products": {
+      "Acemiz": {
+        "No visual discrepancy detected": 4,
+        "Inconclusive": 1,
+        "trials": 38,
+        "correct": 36
+      },
+      "Allegra": {
+        "Inconclusive": 5,
+        "trials": 18,
+        "correct": 15
+      },
+      "Bifilac": {
+        "Inconclusive": 4,
+        "Review": 1,
+        "trials": 4,
+        "correct": 4
+      },
+      "Cofsils": {
+        "No visual discrepancy detected": 4,
+        "Review": 1,
+        "trials": 20,
+        "correct": 19
+      },
+      "Gelusil": {
+        "Review": 2,
+        "No visual discrepancy detected": 2,
+        "Inconclusive": 1,
+        "trials": 16,
+        "correct": 13
+      },
+      "Gestorab": {
+        "Review": 2,
+        "Inconclusive": 3,
+        "trials": 30,
+        "correct": 26
+      },
+      "Gluxit10": {
+        "Inconclusive": 2,
+        "Review": 3,
+        "trials": 18,
+        "correct": 16
+      },
+      "Montair": {
+        "Inconclusive": 5,
+        "trials": 8,
+        "correct": 7
+      }
+    },
+    "mean_product_accuracy": 0.8967196637426901
+  },
+  "holdout": {
+    "fields": {
+      "typography": {
+        "original": {
+          "n": 88,
+          "flagged": 6
+        },
+        "control": {
+          "n": 88,
+          "flagged": 2
+        },
+        "altered": {
+          "n": 88,
+          "flagged": 49
+        }
+      },
+      "information": {
+        "original": {
+          "n": 88,
+          "flagged": 6
+        },
+        "control": {
+          "n": 88,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 88,
+          "flagged": 84
+        },
+        "camera_control": {
+          "n": 88,
+          "flagged": 6
+        },
+        "camera_altered": {
+          "n": 88,
+          "flagged": 83
+        }
+      },
+      "dosage": {
+        "original": {
+          "n": 50,
+          "flagged": 0
+        },
+        "control": {
+          "n": 50,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 50,
+          "flagged": 49
+        }
+      },
+      "logo": {
+        "original": {
+          "n": 45,
+          "flagged": 1
+        },
+        "control": {
+          "n": 45,
+          "flagged": 0
+        },
+        "altered": {
+          "n": 45,
+          "flagged": 30
+        },
+        "camera_control": {
+          "n": 45,
+          "flagged": 0
+        },
+        "camera_altered": {
+          "n": 45,
+          "flagged": 25
+        }
+      }
+    },
+    "standard": {
+      "pairs": 271,
+      "detected": 212,
+      "false_alarms": 2,
+      "sensitivity": 0.7822878228782287,
+      "false_alarm_rate": 0.007380073800738007,
+      "balanced": 0.8874538745387454
+    },
+    "camera": {
+      "pairs": 133,
+      "detected": 108,
+      "false_alarms": 6,
+      "sensitivity": 0.8120300751879699,
+      "false_alarm_rate": 0.045112781954887216,
+      "balanced": 0.8834586466165414
+    },
+    "original_scored": 91,
+    "original_flagged": 10,
+    "attempts": 160,
+    "aligned": 91,
+    "outcomes": {
+      "Inconclusive": 111,
+      "No visual discrepancy detected": 39,
+      "Review": 10
+    },
+    "numeric_ocr": {
+      "original": {
+        "n": 50,
+        "exact": 4
+      },
+      "control": {
+        "n": 50,
+        "exact": 50
+      },
+      "altered": {
+        "n": 50,
+        "exact": 50
+      }
+    },
+    "excluding_near_duplicates": {
+      "attempts": 160,
+      "fields": {
+        "typography": {
+          "original": {
+            "n": 88,
+            "flagged": 6
+          },
+          "control": {
+            "n": 88,
+            "flagged": 2
+          },
+          "altered": {
+            "n": 88,
+            "flagged": 49
+          }
+        },
+        "information": {
+          "original": {
+            "n": 88,
+            "flagged": 6
+          },
+          "control": {
+            "n": 88,
+            "flagged": 0
+          },
+          "altered": {
+            "n": 88,
+            "flagged": 84
+          },
+          "camera_control": {
+            "n": 88,
+            "flagged": 6
+          },
+          "camera_altered": {
+            "n": 88,
+            "flagged": 83
+          }
+        },
+        "dosage": {
+          "original": {
+            "n": 50,
+            "flagged": 0
+          },
+          "control": {
+            "n": 50,
+            "flagged": 0
+          },
+          "altered": {
+            "n": 50,
+            "flagged": 49
+          }
+        },
+        "logo": {
+          "original": {
+            "n": 45,
+            "flagged": 1
+          },
+          "control": {
+            "n": 45,
+            "flagged": 0
+          },
+          "altered": {
+            "n": 45,
+            "flagged": 30
+          },
+          "camera_control": {
+            "n": 45,
+            "flagged": 0
+          },
+          "camera_altered": {
+            "n": 45,
+            "flagged": 25
+          }
+        }
+      },
+      "standard": {
+        "pairs": 271,
+        "detected": 212,
+        "false_alarms": 2,
+        "sensitivity": 0.7822878228782287,
+        "false_alarm_rate": 0.007380073800738007,
+        "balanced": 0.8874538745387454
+      },
+      "camera": {
+        "pairs": 133,
+        "detected": 108,
+        "false_alarms": 6,
+        "sensitivity": 0.8120300751879699,
+        "false_alarm_rate": 0.045112781954887216,
+        "balanced": 0.8834586466165414
+      },
+      "original_scored": 91,
+      "original_flagged": 10
+    },
+    "products": {
+      "Dolo-650": {
+        "Inconclusive": 40,
+        "Review": 1,
+        "trials": 62,
+        "correct": 58
+      },
+      "M-Strong": {
+        "No visual discrepancy detected": 9,
+        "Inconclusive": 9,
+        "trials": 54,
+        "correct": 44
+      },
+      "Redotil": {
+        "Inconclusive": 43,
+        "Review": 5,
+        "trials": 206,
+        "correct": 188
+      },
+      "Tayo60k": {
+        "No visual discrepancy detected": 30,
+        "Inconclusive": 3,
+        "Review": 1,
+        "trials": 124,
+        "correct": 117
+      },
+      "Udapa-Trio": {
+        "Inconclusive": 16,
+        "Review": 3,
+        "trials": 96,
+        "correct": 74
+      }
+    },
+    "mean_product_accuracy": 0.8754603530871929
+  }
+}

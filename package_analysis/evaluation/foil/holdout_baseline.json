@@ -1,0 +1,71 @@
+{
+  "fields": {
+    "dosage": {
+      "original": {
+        "n": 50,
+        "flagged": 21
+      },
+      "control": {
+        "n": 50,
+        "flagged": 10
+      },
+      "altered": {
+        "n": 50,
+        "flagged": 50
+      }
+    },
+    "typography": {
+      "original": {
+        "n": 88,
+        "flagged": 82
+      },
+      "control": {
+        "n": 88,
+        "flagged": 82
+      },
+      "altered": {
+        "n": 88,
+        "flagged": 85
+      }
+    },
+    "logo": {
+      "original": {
+        "n": 45,
+        "flagged": 34
+      },
+      "control": {
+        "n": 45,
+        "flagged": 0
+      },
+      "altered": {
+        "n": 45,
+        "flagged": 45
+      }
+    },
+    "information": {
+      "original": {
+        "n": 88,
+        "flagged": 58
+      },
+      "control": {
+        "n": 88,
+        "flagged": 0
+      },
+      "altered": {
+        "n": 88,
+        "flagged": 88
+      }
+    }
+  },
+  "original_photos": 91,
+  "photos_flagged": 86,
+  "pairs": 271,
+  "sensitivity": 0.988929889298893,
+  "sham_false_alarm": 0.33948339483394835,
+  "balanced": 0.8247232472324723,
+  "outcomes": {
+    "Inconclusive": 73,
+    "Review": 86,
+    "No visual discrepancy detected": 1
+  }
+}

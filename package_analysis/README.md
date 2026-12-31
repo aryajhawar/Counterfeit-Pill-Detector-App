@@ -12,6 +12,10 @@ Use this workflow for medication packaging, blister packs and printed labels. Ru
 | [evaluation](evaluation/) | Packaging reports and split summaries |
 | [tests](tests/) | Image processing, OCR and COCO tests |
 
+## Blister print inspection
+
+The [blister-specific study](docs/foil.md) improved balanced accuracy on simulated print changes from 82.24% to 89.47%. It reduced reviews of 40 unmodified photos from 24 to nine, with 21 inconclusive. Five additional products scored 88.75% on eligible region pairs. The experimental command requires a specific reference and leaves authenticity undetermined.
+
 ## Fine-grained print inspection
 
 The [experimental print inspector](docs/print_audit.md) checks numeric strength, typography, manufacturer logos and stable printed information against a specific enrolled package. It flagged all 44 wrong-strength claims across three families, mostly through alternate template matching. Among 74 matching claims it flagged five and left 15 inconclusive. It also flagged 24 of 40 unmodified blister photos, so it remains separate from the default verifier.

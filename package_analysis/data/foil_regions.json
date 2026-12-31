@@ -1,0 +1,858 @@
+{
+  "Acemiz": {
+    "uid": "ec71ebc0e91f3d81947af67b5a7cd2b93a8247dcfad3dda0af144f7a75c8895d",
+    "rotate": 0,
+    "regions": {
+      "typography": [
+        18,
+        101,
+        169,
+        118
+      ],
+      "logo": [
+        181,
+        59,
+        229,
+        83
+      ],
+      "information": [
+        142,
+        11,
+        180,
+        24
+      ],
+      "dosage": [
+        218,
+        85,
+        237,
+        106
+      ]
+    },
+    "number": "100",
+    "unit": "mg"
+  },
+  "Allegra": {
+    "uid": "1cb6cdfe014052c08ed3c5172cac925d64664023e09a2664400c9936256d043c",
+    "rotate": 0,
+    "regions": {
+      "typography": [
+        63,
+        75,
+        141,
+        90
+      ],
+      "information": [
+        11,
+        86,
+        190,
+        107
+      ],
+      "dosage": [
+        255,
+        84,
+        282,
+        103
+      ]
+    },
+    "number": "180",
+    "unit": "mg"
+  },
+  "Bifilac": {
+    "uid": "326ec495a5b0610d7c6b2005ac72107dac0a011a646ea7cef1c1e58b8384240e",
+    "rotate": 0,
+    "regions": {
+      "typography": [
+        0,
+        89,
+        154,
+        137
+      ],
+      "information": [
+        212,
+        136,
+        314,
+        155
+      ]
+    },
+    "number": null,
+    "unit": null
+  },
+  "Cofsils": {
+    "uid": "5507c4a28a507d93f00ad96e628ca3a4d1a53dd37a706e34bf5a4cc005772c2c",
+    "rotate": 0,
+    "regions": {
+      "typography": [
+        185,
+        98,
+        360,
+        148
+      ],
+      "information": [
+        181,
+        150,
+        290,
+        167
+      ]
+    },
+    "number": null,
+    "unit": null
+  },
+  "Gelusil": {
+    "uid": "a3198b8443d41ca502737b501f1bb9b84ea673642019ed5ea245e34692bb240d",
+    "rotate": 0,
+    "regions": {
+      "typography": [
+        177,
+        45,
+        247,
+        62
+      ],
+      "information": [
+        147,
+        16,
+        270,
+        46
+      ]
+    },
+    "number": null,
+    "unit": null
+  },
+  "Gestorab": {
+    "uid": "79db7a0aa3aa604c9f4a1d8ab1ff80ad0606279bfc91d20b680d594dbf2f82ec",
+    "rotate": 0,
+    "regions": {
+      "typography": [
+        68,
+        83,
+        320,
+        136
+      ],
+      "information": [
+        27,
+        136,
+        232,
+        154
+      ],
+      "dosage": [
+        208,
+        149,
+        234,
+        166
+      ]
+    },
+    "number": "20",
+    "unit": "mg"
+  },
+  "Gluxit10": {
+    "uid": "d21bbd4bfa3cf678dc71cc713c232ca9766820cfee615bd653ac81979708465e",
+    "rotate": 0,
+    "regions": {
+      "typography": [
+        11,
+        72,
+        93,
+        107
+      ],
+      "information": [
+        8,
+        36,
+        260,
+        78
+      ],
+      "dosage": [
+        267,
+        24,
+        306,
+        62
+      ]
+    },
+    "number": "10",
+    "unit": "mg"
+  },
+  "Montair": {
+    "uid": "1be18bfca0f5ad1cd1ea73da74537b19c381a08e26f2b5b07498392319647e29",
+    "rotate": 0,
+    "regions": {
+      "typography": [
+        42,
+        196,
+        126,
+        224
+      ],
+      "logo": [
+        53,
+        118,
+        99,
+        139
+      ],
+      "information": [
+        42,
+        162,
+        338,
+        201
+      ],
+      "dosage": [
+        347,
+        163,
+        361,
+        192
+      ]
+    },
+    "number": "5",
+    "unit": "mg"
+  },
+  "Becozinc": {
+    "uid": "d259d8b3108d24a09e4ab9facf501692d9c1bc93dad50cd0666c19333a5ab1e2",
+    "rotate": 0,
+    "regions": {
+      "typography": [
+        119,
+        42,
+        196,
+        55
+      ],
+      "logo": [
+        173,
+        43,
+        196,
+        55
+      ],
+      "information": [
+        40,
+        55,
+        202,
+        70
+      ]
+    },
+    "number": null,
+    "unit": null
+  },
+  "Cranmed": {
+    "uid": "25d2d63c132099e8f27e22bef0332cce7978909132552da46d524f8002f0801c",
+    "rotate": 2,
+    "regions": {
+      "typography": [
+        77,
+        118,
+        292,
+        144
+      ],
+      "information": [
+        17,
+        94,
+        310,
+        114
+      ]
+    },
+    "number": null,
+    "unit": null
+  },
+  "D-Rise": {
+    "uid": "acc8060f867e9039a506c89961044c8de242f9d058d6b9b1115b59a1474aafe6",
+    "rotate": 0,
+    "regions": {
+      "typography": [
+        51,
+        122,
+        141,
+        142
+      ],
+      "logo": [
+        311,
+        91,
+        347,
+        107
+      ],
+      "information": [
+        55,
+        101,
+        161,
+        122
+      ],
+      "dosage": [
+        163,
+        101,
+        199,
+        123
+      ]
+    },
+    "number": "60000",
+    "unit": "IU"
+  },
+  "D-Well": {
+    "uid": "f8efdd6a13127b89701788e7471bfc74851eeae2cd0603b601a4bb6ea40a888a",
+    "rotate": 0,
+    "regions": {
+      "typography": [
+        15,
+        96,
+        158,
+        118
+      ],
+      "information": [
+        17,
+        120,
+        123,
+        135
+      ],
+      "dosage": [
+        157,
+        125,
+        188,
+        138
+      ]
+    },
+    "number": "60000",
+    "unit": "IU"
+  },
+  "Eldoper": {
+    "uid": "bbc9b5ef310eb960ae1426388664de8acd66b7141715da4b466e276c7ed8dc07",
+    "rotate": 3,
+    "regions": {
+      "typography": [
+        39,
+        154,
+        275,
+        187
+      ],
+      "information": [
+        37,
+        91,
+        335,
+        123
+      ]
+    },
+    "number": null,
+    "unit": null
+  },
+  "Emeset": {
+    "uid": "d538bb56c81a71e8b2937a5491730f3164e9c266be319a771ce6c72bd73f302d",
+    "rotate": 3,
+    "regions": {
+      "typography": [
+        51,
+        32,
+        281,
+        48
+      ],
+      "logo": [
+        51,
+        111,
+        183,
+        128
+      ],
+      "information": [
+        52,
+        7,
+        232,
+        32
+      ],
+      "dosage": [
+        208,
+        19,
+        234,
+        34
+      ]
+    },
+    "number": "4",
+    "unit": "mg"
+  },
+  "GlimiSave M 0-5": {
+    "uid": "bd8e1f1dfdd5cf76feb4c07ff095584500bc2ee5c63db5a649ac728c56f3acab",
+    "rotate": 0,
+    "regions": {
+      "typography": [
+        5,
+        72,
+        146,
+        92
+      ],
+      "logo": [
+        175,
+        158,
+        220,
+        177
+      ],
+      "information": [
+        5,
+        40,
+        334,
+        73
+      ]
+    },
+    "number": null,
+    "unit": null
+  },
+  "Meftal 250 DT": {
+    "uid": "09cf91db56b5ccdad8b52da95330e6e5601a602797790cb3fb063cf142004330",
+    "rotate": 1,
+    "regions": {
+      "typography": [
+        22,
+        86,
+        244,
+        127
+      ],
+      "information": [
+        16,
+        63,
+        220,
+        92
+      ],
+      "dosage": [
+        132,
+        92,
+        188,
+        115
+      ]
+    },
+    "number": "250",
+    "unit": "mg"
+  },
+  "Melecobalamine": {
+    "uid": "18ac66d58681f187b282649d056020c6da3d793992895f4009bfb8b89efc1149",
+    "rotate": 1,
+    "regions": {
+      "typography": [
+        14,
+        54,
+        196,
+        83
+      ],
+      "logo": [
+        153,
+        157,
+        230,
+        180
+      ],
+      "information": [
+        14,
+        31,
+        218,
+        57
+      ],
+      "dosage": [
+        117,
+        39,
+        169,
+        55
+      ]
+    },
+    "number": "500",
+    "unit": "mcg"
+  },
+  "P-650": {
+    "uid": "51eee34a12fa8d565838aa7772c662e08b066b64ba93e88514a87373a7d17b6a",
+    "rotate": 3,
+    "regions": {
+      "typography": [
+        74,
+        153,
+        207,
+        178
+      ],
+      "logo": [
+        289,
+        54,
+        375,
+        77
+      ],
+      "information": [
+        173,
+        123,
+        389,
+        149
+      ],
+      "dosage": [
+        171,
+        192,
+        206,
+        206
+      ]
+    },
+    "number": "650",
+    "unit": "mg"
+  },
+  "Pacimol650": {
+    "uid": "583841c04e1dbb46e7f7e8367a40a997b1bcba995fecbb2f49764aca027773bb",
+    "rotate": 0,
+    "regions": {
+      "typography": [
+        123,
+        151,
+        211,
+        171
+      ],
+      "logo": [
+        124,
+        69,
+        159,
+        87
+      ],
+      "information": [
+        123,
+        113,
+        216,
+        133
+      ],
+      "dosage": [
+        207,
+        152,
+        242,
+        170
+      ]
+    },
+    "number": "650",
+    "unit": "mg"
+  },
+  "Shelcal 500": {
+    "uid": "08fccb7a47c17472ec0fcb5ec4b542e2ac395a54e36c7118522b798a9c542c68",
+    "rotate": 0,
+    "regions": {
+      "typography": [
+        47,
+        87,
+        245,
+        111
+      ],
+      "logo": [
+        158,
+        145,
+        228,
+        164
+      ],
+      "information": [
+        162,
+        109,
+        265,
+        129
+      ]
+    },
+    "number": null,
+    "unit": null
+  },
+  "Strepsils": {
+    "uid": "154dde56af6b517ce4f6f37da48ed27c297585460a99895fce6379b25454b74c",
+    "rotate": 3,
+    "regions": {
+      "typography": [
+        118,
+        87,
+        388,
+        114
+      ],
+      "information": [
+        9,
+        87,
+        118,
+        99
+      ]
+    },
+    "number": null,
+    "unit": null
+  },
+  "Vitamin E": {
+    "uid": "a7e4ca3125fc1c3a526161b27e01acdddca2a503054313836b821b80e20e8dce",
+    "rotate": 0,
+    "regions": {
+      "typography": [
+        19,
+        85,
+        115,
+        106
+      ],
+      "logo": [
+        170,
+        165,
+        237,
+        194
+      ],
+      "information": [
+        23,
+        214,
+        359,
+        235
+      ],
+      "dosage": [
+        133,
+        120,
+        150,
+        134
+      ]
+    },
+    "number": "400",
+    "unit": "I.U."
+  },
+  "Metronidazole": {
+    "uid": "77144d6d1f42eaa7fecac2741ea8aa8b97b3dda6609aac2923ad072e0b380646",
+    "rotate": 3,
+    "regions": {
+      "typography": [
+        0,
+        116,
+        320,
+        135
+      ],
+      "information": [
+        9,
+        28,
+        177,
+        44
+      ],
+      "dosage": [
+        194,
+        134,
+        265,
+        153
+      ]
+    },
+    "number": "200",
+    "unit": "mg"
+  },
+  "Paracip-650": {
+    "uid": "f6c3c6954c5b1343be391ea023d4b79d6e22ea324e3518c3c60c3f12b4c1d076",
+    "rotate": 0,
+    "regions": {
+      "typography": [
+        203,
+        130,
+        359,
+        159
+      ],
+      "information": [
+        207,
+        80,
+        274,
+        98
+      ],
+      "dosage": [
+        71,
+        1,
+        104,
+        26
+      ]
+    },
+    "number": "650",
+    "unit": "mg"
+  },
+  "Sibelium 10mg": {
+    "uid": "57351bb39eb1d1758bffd10cbe5b53fbff235e02c2aab377375d1a9e4e461b8d",
+    "rotate": 2,
+    "regions": {
+      "typography": [
+        20,
+        116,
+        150,
+        145
+      ],
+      "logo": [
+        262,
+        67,
+        350,
+        90
+      ],
+      "information": [
+        22,
+        93,
+        276,
+        121
+      ],
+      "dosage": [
+        150,
+        120,
+        186,
+        145
+      ]
+    },
+    "number": "10",
+    "unit": "mg"
+  },
+  "Zincovit": {
+    "uid": "0d6e84b9c4f01ccbe9374aab50cf6d9e74678ce31e267e7e999a6b8f58885d6e",
+    "rotate": 0,
+    "regions": {
+      "typography": [
+        148,
+        8,
+        303,
+        35
+      ],
+      "logo": [
+        150,
+        183,
+        203,
+        205
+      ],
+      "information": [
+        287,
+        32,
+        342,
+        45
+      ]
+    },
+    "number": null,
+    "unit": null
+  },
+  "Zofer": {
+    "uid": "f92bf1896e2af1a36035eb4e484ae1de56a7a5a92beeb50948dfd21a07916ee4",
+    "rotate": 0,
+    "regions": {
+      "typography": [
+        76,
+        44,
+        150,
+        67
+      ],
+      "information": [
+        58,
+        18,
+        193,
+        44
+      ],
+      "dosage": [
+        161,
+        90,
+        172,
+        106
+      ]
+    },
+    "number": "4",
+    "unit": "mg"
+  },
+  "Udapa-Trio": {
+    "uid": "e9bd2ef99c6a208082489b49c7251c3e5951e1a089cf5b167e384e5782281c82",
+    "rotate": 0,
+    "regions": {
+      "typography": [
+        6,
+        95,
+        94,
+        116
+      ],
+      "logo": [
+        322,
+        40,
+        356,
+        64
+      ],
+      "information": [
+        130,
+        58,
+        285,
+        78
+      ],
+      "dosage": [
+        251,
+        76,
+        277,
+        96
+      ]
+    },
+    "number": "500",
+    "unit": "mg"
+  },
+  "M-Strong": {
+    "uid": "f1f9d9237b0c22b31471e7e1e179186494f8bc575fb842c24fb62fca62be1a81",
+    "rotate": 0,
+    "regions": {
+      "typography": [
+        1,
+        58,
+        84,
+        78
+      ],
+      "logo": [
+        184,
+        149,
+        242,
+        187
+      ],
+      "information": [
+        7,
+        44,
+        218,
+        62
+      ]
+    },
+    "number": null,
+    "unit": null
+  },
+  "Tayo60k": {
+    "uid": "d21d9948b9f32ca96f84154b02fc85dae629ce8364e41d66af40155ff448a475",
+    "rotate": 1,
+    "regions": {
+      "typography": [
+        21,
+        44,
+        135,
+        65
+      ],
+      "information": [
+        18,
+        21,
+        148,
+        44
+      ]
+    },
+    "number": null,
+    "unit": null
+  },
+  "Dolo-650": {
+    "uid": "083731e8a68b5953a71ca5f7226e02adde8cf30dd5e6596cf78362bf8e9b9e5f",
+    "rotate": 3,
+    "regions": {
+      "typography": [
+        309,
+        133,
+        342,
+        197
+      ],
+      "information": [
+        27,
+        77,
+        144,
+        91
+      ],
+      "dosage": [
+        84,
+        86,
+        116,
+        101
+      ]
+    },
+    "number": "650",
+    "unit": "mg"
+  },
+  "Redotil": {
+    "uid": "81937f1ff58c7d35478965bf31147510f9cab6b3f6959609e11111008567c46b",
+    "rotate": 0,
+    "regions": {
+      "typography": [
+        42,
+        65,
+        115,
+        80
+      ],
+      "logo": [
+        201,
+        28,
+        287,
+        46
+      ],
+      "information": [
+        48,
+        40,
+        216,
+        56
+      ],
+      "dosage": [
+        65,
+        53,
+        94,
+        65
+      ]
+    },
+    "number": "100",
+    "unit": "mg"
+  }
+}

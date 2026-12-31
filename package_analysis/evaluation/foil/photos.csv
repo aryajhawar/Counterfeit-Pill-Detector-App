@@ -1,0 +1,201 @@
+uid,source,product,split,aligned,inliers,result,flags,unavailable,reference_phash_distance
+b79236e8e2007077157d092c9ad103ef42b9eb1878c35c4172e1ee04349bd4b1,pharmassist,Acemiz,external,1,264,No visual discrepancy detected,,,30
+a7a05b5367998727f7dabefd51afea7f3eac5470ed94a6b60463363619a72987,pharmassist,Acemiz,external,1,456,No visual discrepancy detected,,,28
+b6dbc22cb8b9a8caec87b2f1140ca72a90195114b9ba2fa131639304c8c95324,pharmassist,Acemiz,external,1,527,No visual discrepancy detected,,,26
+1b7d4e525c9c52b9178358777b40ca0d76cf95785c33655e4a866093e719534a,pharmassist,Acemiz,external,1,331,Inconclusive,,typography,30
+42f2b17153c6614b6d75cb6b31688405d51c3a0af31ee32f16f265150b8f873e,pharmassist,Acemiz,external,1,334,No visual discrepancy detected,,,30
+55236246f0c564d17b3b14fdec32c942490bf2c5f0581709f0f2e23be42a2162,pharmassist,Allegra,external,0,5,Inconclusive,,"dosage,information,typography",32
+0b261e771385354b6c989b20f30cf01587b75140ad47b1a3dac72c27bb7ea78b,pharmassist,Allegra,external,0,5,Inconclusive,,"dosage,information,typography",34
+45e7b1d456303aa0210ed56c29c7053c4604fe75764a2545ba300f8430de90aa,pharmassist,Allegra,external,1,291,Inconclusive,,,32
+e980eb9a632c3c8280bc641701c531c36e675683465eee2a5e7e2e318f8ac8b3,pharmassist,Allegra,external,1,1082,Inconclusive,,,8
+01f50d44afdc6d125a8d1bb3b3874afa0250468a3042fc14562ade80d34aa486,pharmassist,Allegra,external,1,122,Inconclusive,,,36
+6d67891669a80d69bbf06cf6cf2fd5be249d197afd6a4aab27805afd20ce57cc,pharmassist,Bifilac,external,0,6,Inconclusive,,"information,typography",30
+dcf62775393bb06571750df039eb7953304773f57b336693248c7ec043af7e79,pharmassist,Bifilac,external,0,5,Inconclusive,,"information,typography",32
+f9cab9768f225b824b90497d285ffa7a2dbde57c7c5f06e5d84dd1984539ea84,pharmassist,Bifilac,external,0,7,Inconclusive,,"information,typography",34
+3a38ec7b6c4c116a826207f5e4191f35d36a5db3ef9ca4f6fbee64f750db953d,pharmassist,Bifilac,external,0,8,Inconclusive,,"information,typography",26
+00ba5829b467973d0118500ffee23e7912e80ec38a4309ecb7712830354dbaed,pharmassist,Bifilac,external,1,19,Review,information,,28
+ab3266ea23a39e0df8b53e486cbc0222ededc31839131812ad412d5ceb1ab88b,pharmassist,Cofsils,external,1,86,No visual discrepancy detected,,,26
+95010b4594cb734e4b7265f6bae6a9b961560cd666b435fb3aa0ec129886b40d,pharmassist,Cofsils,external,1,116,No visual discrepancy detected,,,26
+50fd0c91d3dba7c3c5fb4cf698bdf48777e6f89756fafbcde602d9f7c2371b50,pharmassist,Cofsils,external,1,69,Review,information,,36
+a3bf8f3af768e7e49af279836b2db11a967d9b50208813aa0aa1ac2c3446d11d,pharmassist,Cofsils,external,1,157,No visual discrepancy detected,,,32
+5e3e9151ce1ab974bf961d105de052e3f2e6340040cfceaaab74bc63f7ac5d0f,pharmassist,Cofsils,external,1,40,No visual discrepancy detected,,,26
+ace410feadd34b37bfac77dcfc69d35374e5cc11c438b7dc48d443aa1d8bcf01,pharmassist,Gelusil,external,1,44,Review,information,,28
+dccf223b685e97edf5aaf219e5e52bde6c794a72107f8dfdbe90e4940c7a0c1a,pharmassist,Gelusil,external,1,39,Review,information,,30
+6a61329e3d4d965eb37eb0edf067f14b0b0896fcf5a3d9fba8fcc2938d31e25f,pharmassist,Gelusil,external,1,14,No visual discrepancy detected,,,28
+15268324d96141a01f2f53ee10a3344dfa15cfa1258ddf24bce17378a555f781,pharmassist,Gelusil,external,1,115,No visual discrepancy detected,,,26
+0b018dcc0fedab62aa7c7693f6a564827df0d37c583f2de14aa9a4fe7aac29e2,pharmassist,Gelusil,external,0,4,Inconclusive,,"information,typography",36
+3c58661dd55ef519abe59974f50cde527e678183514c02149f5d2d95a49dea15,pharmassist,Gestorab,external,1,85,Review,information,,18
+9e0a23234a85337ce5c25fb04dbd039c5b5977d42e4bb27d349fe56996a46cd7,pharmassist,Gestorab,external,1,34,Inconclusive,,,22
+243e218abe767accd3da94d2c2cf4aca69946c57104199c84f31c5ac960e3eb3,pharmassist,Gestorab,external,1,98,Inconclusive,,,18
+1ed8a5ab3e3429efa618ab81bbd0dafc9f16816366019f1def39849700069329,pharmassist,Gestorab,external,1,376,Inconclusive,,,18
+e21168805b3cdad4c411d64c395f4e32b9a12bb68dce3e0fef80be38f7744b91,pharmassist,Gestorab,external,1,14,Review,"typography,information",,26
+5cddf0855c42f76ba166e50891c132a654ecef622a4d99b5c2583db4124fc1dd,pharmassist,Gluxit10,external,0,6,Inconclusive,,"dosage,information,typography",26
+6c3ee80691ef98b5815997eee09ea5becb99f93403060feb6cdd012388365616,pharmassist,Gluxit10,external,1,11,Review,"information,dosage",,28
+77d36dc3623f8c236040c960c9bf4232cfc4dbae5c212ef4d18809fb4f72653a,pharmassist,Gluxit10,external,1,9,Review,"typography,information",,16
+67a0c5b00ac89aee7b323b9e160f3795168a6c9f70c42bfd04d3db342738d8d9,pharmassist,Gluxit10,external,1,10,Review,information,,30
+dcf25e7ab123e7db66547c009da39dbc04f5a7551a93cc8f21fa1a926a949526,pharmassist,Gluxit10,external,0,7,Inconclusive,,"dosage,information,typography",28
+fe3253981f0a3e666009853090115c2f238b34a01f86aa4679dd928fcf594487,pharmassist,Montair,external,0,5,Inconclusive,,"dosage,information,logo,typography",30
+070c4385cd6bd2c29fe3d16dd4249e3dcd13db02422eba5cfcfdae5367d8b13d,pharmassist,Montair,external,0,4,Inconclusive,,"dosage,information,logo,typography",32
+b770fe2c68a803d2c4118a3438580af2af82d46b1c2ae4c4676a2fb7c7275514,pharmassist,Montair,external,0,5,Inconclusive,,"dosage,information,logo,typography",28
+9d2de05fd8d41bfca40385d9a2afc0f11d3ddf3a64307f0daedeb6a6b187df8c,pharmassist,Montair,external,1,17,Inconclusive,,,34
+d08c5d442585c176177fcb050417c82bf42cdbf7f2ddcdbbb68c6d7c2faac281,pharmassist,Montair,external,0,6,Inconclusive,,"dosage,information,logo,typography",32
+608d4fe2499cd5e4008d0ddb153a31612cf0c0232616aa993ba4b8b1373cbf2c,pharmassist,Dolo-650,holdout,0,7,Inconclusive,,"dosage,information,typography",40
+19de7a1cbdc8c033228caa9be5cf7a225e9017acd57bbd9a0b1066933eec949f,pharmassist,Dolo-650,holdout,0,7,Inconclusive,,"dosage,information,typography",34
+959622b175cde1fcbee50a4b66b8db24fe87ebc3223873d72a239a74a6c0173f,pharmassist,Dolo-650,holdout,0,11,Inconclusive,,"dosage,information,typography",36
+dbd490bb4d480c32795749cd31dd289696b4c0abf0f173daea0a2db82c9dfff3,pharmassist,Dolo-650,holdout,1,10,Inconclusive,,,28
+781591d3c42831ab907ba78d7d3af54d468c3113de59720b3b8b845d7c0cb17c,pharmassist,Dolo-650,holdout,1,533,Inconclusive,,,20
+a9cceebc12f6058537926873f9058664ec8adab5d3602b8c7a613e7e9402645e,pharmassist,M-Strong,holdout,1,173,No visual discrepancy detected,,,26
+87819619ea4a1000e0ecda3d0f5b09a79974d54fb99dad5979936fbeeb40b626,pharmassist,M-Strong,holdout,0,5,Inconclusive,,"information,logo,typography",32
+6315a7e088e3e8dcd2590607485d04ae8f850a9c393fae813731c6a38d7d4332,pharmassist,M-Strong,holdout,1,55,No visual discrepancy detected,,,28
+852ec94f7d9f16fd65ab2dc52b36150fac61930cbe32c950b8eb5e368d401d3e,pharmassist,M-Strong,holdout,0,15,Inconclusive,,"information,logo,typography",30
+5fa90e56e09f5fe06e94f0c8ddb9557aee53764938d745b3844450799a236728,pharmassist,M-Strong,holdout,0,21,Inconclusive,,"information,logo,typography",22
+a48d527acf8d6488b4390db8ed0e7a26849ed45c7d5489af2290df910c649bde,pharmassist,Redotil,holdout,0,0,Inconclusive,,"dosage,information,logo,typography",30
+159045ec6975ff5c48cc3819ac640984a9f09c3ee50814a67b8b4a7672ade9bc,pharmassist,Redotil,holdout,0,5,Inconclusive,,"dosage,information,logo,typography",32
+89c1089df303cdc946a03df362523f529b480b6baa9541432727b702d876b687,pharmassist,Redotil,holdout,1,31,Inconclusive,,,28
+633a7140dca608393fb280776dfc00b54662b386af05d535a4a127b620e8a700,pharmassist,Redotil,holdout,1,50,Inconclusive,,"information,logo",32
+545281e6a73f98cc82f92ef950b4417bc5606bc9c070d0e35eb93266eb9ad126,pharmassist,Redotil,holdout,1,32,Review,typography,,36
+e0d3aa00e94d61a7827bebf6d9f7e2f3b607cbc9ca73fef332e4d6fbd175dc13,pharmassist,Tayo60k,holdout,1,31,No visual discrepancy detected,,,30
+f24e8736439d691d820f64e9ee2d87cd47f440992b85513cdb69114917c165e9,pharmassist,Tayo60k,holdout,0,8,Inconclusive,,"information,typography",28
+7d1cbdb0ba16acf407d75145c268633c7aecf342600b8232b6788cde69e07a16,pharmassist,Tayo60k,holdout,1,37,No visual discrepancy detected,,,30
+8afd6fa0335726f8bfd86cbd5fea1f6f0448d73827f9d9a290522bd22df86237,pharmassist,Tayo60k,holdout,1,241,No visual discrepancy detected,,,42
+8a0769a9e29bc3d6a8bc7b1742749ca3574df508fdc4b18c9266b370a7224625,pharmassist,Tayo60k,holdout,1,95,No visual discrepancy detected,,,32
+853f02c5c95acb9f90696d82a57bf72419074f6172190ef87acb5df2a28676a4,pharmassist,Udapa-Trio,holdout,0,4,Inconclusive,,"dosage,information,logo,typography",32
+fff279695e659d24b494ff63cd5e6c18a46a48c8e29527ddbe73d31f1df58bb4,pharmassist,Udapa-Trio,holdout,1,108,Inconclusive,,,28
+2e6b86c9631f8e51f41e01da45035a46c93c5f7d6afb38e52d0c095727f265a7,pharmassist,Udapa-Trio,holdout,1,242,Inconclusive,,,32
+69559e480175f9e4f458a0f1c0a2a922c5ecd6734862d8e42ee2929b018ca72d,pharmassist,Udapa-Trio,holdout,1,85,Inconclusive,,,28
+23e2354e9a28754cbd84a032311ea63b5eca4ea76831ec975d9680417701d00b,pharmassist,Udapa-Trio,holdout,1,169,Inconclusive,,,30
+f35b8e553cb9e03180725708438cb5a58e82e3f12bab4f2d2a74e660d221e009,extra,Dolo-650,holdout,0,8,Inconclusive,,"dosage,information,typography",26
+abc1973e055048474aa4337aa24cd4e6c1d09590ffc2d9601adc648b88177416,extra,Dolo-650,holdout,0,9,Inconclusive,,"dosage,information,typography",28
+e6cab0679e7f241e0d244aaf7c7eab7fe8e69b6c43a554a2271297598d228a89,extra,Dolo-650,holdout,0,11,Inconclusive,,"dosage,information,typography",38
+98dd6d4ebf09eec5220fefeb12a29d516e5baa4b1a0c710cf49411ed9a75aec8,extra,Dolo-650,holdout,0,4,Inconclusive,,"dosage,information,typography",38
+4694fe7318bea30931b7ed849630958039a0198df1ea1d725cbc991799439568,extra,Dolo-650,holdout,0,8,Inconclusive,,"dosage,information,typography",34
+79b65a550a9f04628d7ea01898a0210d090f514292a203cf3cb3ed9abb80ae37,extra,Dolo-650,holdout,0,4,Inconclusive,,"dosage,information,typography",28
+dcf8ca35d4ae7a9a3a79d5bd594cef0cf179692b91f02d15fb035d7768ac6fe1,extra,Dolo-650,holdout,0,28,Inconclusive,,"dosage,information,typography",40
+1d5fe4f1b3bf88f2ba8cc73eef7bbf88453fef27774ac829e32d9c715e4088ab,extra,Dolo-650,holdout,0,18,Inconclusive,,"dosage,information,typography",38
+3df475c4b3bcfaf2bd3f9097d7f4d820d2d3ce884cfb9f2f498b0384441b2f0c,extra,Dolo-650,holdout,0,11,Inconclusive,,"dosage,information,typography",28
+4d69e0f9ee485ae47c04c66b44b8b15fb1f649188fe31259c17e8dc6eea0c859,extra,Dolo-650,holdout,0,6,Inconclusive,,"dosage,information,typography",24
+e766fe183f3dff2edf96b32cd42bc5f5a8f020dd9addc219b9dd8570f65f71b5,extra,Dolo-650,holdout,1,17,Inconclusive,,,32
+ff83700820d0e6af289087d42a1dad24d89dcc39b14dba9b58e948f01a49abcb,extra,Dolo-650,holdout,0,7,Inconclusive,,"dosage,information,typography",26
+8d20eb3342a824016d8c47345d161fd69694998f1a763bb770724562e4eadcff,extra,Dolo-650,holdout,0,5,Inconclusive,,"dosage,information,typography",26
+1d65d9d5cc92d82a181605410c62cd53ed97ef197079ee151358c8f219e482f1,extra,Dolo-650,holdout,0,4,Inconclusive,,"dosage,information,typography",28
+dc387894bb54e547f1fb8f034300938e0bd3e1ed5f4e143c8ac49452682470fb,extra,Dolo-650,holdout,0,4,Inconclusive,,"dosage,information,typography",32
+901ebcc18bb2b2d9d1c2d7e4aa64b035d31beed0499b83d7ff567961fdb6c091,extra,Dolo-650,holdout,0,4,Inconclusive,,"dosage,information,typography",30
+1a87a5321f5cfb61316d7c9fb65a37c212c12c1441f498f5132cf3e628c4910d,extra,Dolo-650,holdout,1,14,Inconclusive,,"dosage,information",26
+c9c6347ffbb043111d55e554349bcff5a73ef1d3b4ae09ab1f8d2e4f915cbedd,extra,Dolo-650,holdout,0,5,Inconclusive,,"dosage,information,typography",22
+9c836d29103edfc8847ea9139fa706abce07cf6dd03071c6b2fe6f160664ae1e,extra,Dolo-650,holdout,0,6,Inconclusive,,"dosage,information,typography",30
+e523b55f0c4f0d7cf14e43eca73b1cab9336a71c09088d76e0d7a7a41c915057,extra,Dolo-650,holdout,0,6,Inconclusive,,"dosage,information,typography",36
+8d4aa30870698b9e8dbcce58f75b3b8c6d91bb3721eba081a5d2050a563ea5f7,extra,Dolo-650,holdout,0,5,Inconclusive,,"dosage,information,typography",28
+1046b93e541edf251bdd9d9d69b96134a4a0c099574c5e00d721af859855aa2a,extra,Dolo-650,holdout,0,6,Inconclusive,,"dosage,information,typography",32
+55ae9a89edf345bbc27e2a45c710aaad65f1ce026a37aa27c2fbf940265fc500,extra,Dolo-650,holdout,0,6,Inconclusive,,"dosage,information,typography",34
+97a0f037f9bc1f1c5fc5124e74027a9572377193a7306d30a5e07689b5f59abc,extra,Dolo-650,holdout,0,4,Inconclusive,,"dosage,information,typography",28
+45d41b6eebb4ae55c2dcfc1b3b917e7258d7e96cf2652c84799e8557e601ba4e,extra,Dolo-650,holdout,0,6,Inconclusive,,"dosage,information,typography",30
+2059fd042ff5453302c2c1baf4f8c46d16264facbd92d6aa5b598d5a5eea3d8d,extra,Dolo-650,holdout,0,7,Inconclusive,,"dosage,information,typography",34
+88bb4c6c710a5c2d201b36c203aeec8f483329a24e520d5ee4186a15752e19d2,extra,Dolo-650,holdout,1,9,Review,"typography,information",,30
+e9fcc1d31499cc65f091fb5bd1841f5651480735f3e23f9db45b9c5fd6b8cdad,extra,Dolo-650,holdout,1,16,Inconclusive,,,36
+cdaefa4cd33ccb687d62cc924efaacb9571346ccd1599f5447fc0316ec2d2b29,extra,Dolo-650,holdout,1,10,Inconclusive,,,32
+13e65ad6a2b7932667f2deca3e876a1fb2240f35f79257d44db3b4c046d23c16,extra,Dolo-650,holdout,0,11,Inconclusive,,"dosage,information,typography",34
+553b192845062337ddcee4c1c8f197ca459be6f364b01b4e8e697522e840c0bb,extra,Dolo-650,holdout,0,4,Inconclusive,,"dosage,information,typography",28
+0b98f791fdb5f3205173473ae2bbfdd4f54f807578e75d3d0b86b4399ff66606,extra,Dolo-650,holdout,0,5,Inconclusive,,"dosage,information,typography",30
+1e6578514944a983d8d679f17e9b9dbf807c6b206857156596979c6e8464f094,extra,Dolo-650,holdout,1,204,Inconclusive,,,32
+e87209adba59e1d514da13afcba45ee0576468601ec190654bad302155160a91,extra,Dolo-650,holdout,1,254,Inconclusive,,,28
+bddee7a1da0a8473e9afedbcfc215278c7febd0437541783ceaa3e1c28824feb,extra,Dolo-650,holdout,1,51,Inconclusive,,,38
+a1950892b671e5abaf77860b34e12aebff840160dc6aae6bef8037607b2afbd9,extra,Dolo-650,holdout,1,340,Inconclusive,,,26
+c4f1b238ec1da63744b421b4a16074e84788c03063f4bd28b2cb3b330d78b204,extra,M-Strong,holdout,1,29,No visual discrepancy detected,,,22
+824fe5dfeb8b014f0f05fb15f1e20e524e5e52d3f2fa8fb7da97d2ab9b372e27,extra,M-Strong,holdout,1,67,No visual discrepancy detected,,,20
+3e14e57719ed04a1d97c1b0e7830599ddb64598acf4b3370d68b2be7829ec2d6,extra,M-Strong,holdout,1,46,No visual discrepancy detected,,,24
+38a1bd50cb5ec85d3f6e866f94403a77f308a4224e1eaa861d4ee02ebafe9bc4,extra,M-Strong,holdout,1,17,No visual discrepancy detected,,,16
+8b0c494f184260d87cb0c108e2dc6d2bb0780246f51816753ed4e0674a28e786,extra,M-Strong,holdout,1,25,No visual discrepancy detected,,,30
+639431a154469bcbf473fbda1109faf3f0f948c8162fd35dd7c23e447611fb0f,extra,M-Strong,holdout,0,5,Inconclusive,,"information,logo,typography",32
+b5ee746868fcfb7e86d66efebf077cbcd271c6e84c742537046d6e2aea605f82,extra,M-Strong,holdout,0,11,Inconclusive,,"information,logo,typography",40
+ed06bbf7682d04d97fbad5aa7d0f18015770020549509e14ad236d0778e22c9a,extra,M-Strong,holdout,0,9,Inconclusive,,"information,logo,typography",32
+f1a172d95339df4b957dda37104d4f0fe74afb9c27998e57607a9e4d59345e2d,extra,M-Strong,holdout,0,18,Inconclusive,,"information,logo,typography",30
+4d26ff1557c60d4b176cb8719acda77aafde57a64157f64bcc213fe0343ae65e,extra,M-Strong,holdout,0,9,Inconclusive,,"information,logo,typography",24
+fb3e88ec7b19bc585bf0922039e9bac9e68428a822a9935fd59cf4d3806fb33e,extra,M-Strong,holdout,0,8,Inconclusive,,"information,logo,typography",28
+41de1a51000f06bfb985698dd5abb00b42f2e73fbec6904b2c700fce143abcf7,extra,M-Strong,holdout,1,39,No visual discrepancy detected,,,32
+c2a366156165e3656490f2a3d0000d0b6a827634dc4ee0ba7409ca447e7bc8f8,extra,M-Strong,holdout,1,22,No visual discrepancy detected,,,28
+9696023dea1f8cdaee23b9b492c6998f1fb7b8e298f46897229c91246209ca66,extra,Redotil,holdout,0,4,Inconclusive,,"dosage,information,logo,typography",36
+eb849f58c77a7fb4bf57add45b09b600c9dc2b501ebfc4b0e03e273c8fa0ab54,extra,Redotil,holdout,0,8,Inconclusive,,"dosage,information,logo,typography",34
+35d2e34fa86018fdedede9667a4b707229cd99810786f16f6e5b6eb4497ce13a,extra,Redotil,holdout,0,0,Inconclusive,,"dosage,information,logo,typography",32
+4a2a1ca9e453fd18a81304c11d141a92a81bf881f0de798b3374a459ee5a922f,extra,Redotil,holdout,1,22,Review,typography,,26
+08168ccd8a55fb6fbb3d86b74a374807d28ce31f6e5ca2cb6cf605d4e241139d,extra,Redotil,holdout,1,27,Inconclusive,,typography,32
+3921dccb0a498a0465e71d43be7487b593f93952603f7188c49ac012c20292a1,extra,Redotil,holdout,1,13,Inconclusive,,,30
+8008cb612baa8e6ac7b6b65b0132669564000253badcbb88fd4be8e7ffce5460,extra,Redotil,holdout,0,5,Inconclusive,,"dosage,information,logo,typography",24
+ec7919d97560b7ce2ad24346c26ccdce3995601e9f15c4ab209b278167bf85d8,extra,Redotil,holdout,1,13,Inconclusive,,,26
+fa246be397eb65a4f8c86742785dc330ccc6e52b9824943bda9a6eec7bd089d8,extra,Redotil,holdout,0,6,Inconclusive,,"dosage,information,logo,typography",32
+aa852e6c42d28c11bb6fd4f079ac94c69f747ecdeb9266d6b2a3c12b0d32c377,extra,Redotil,holdout,1,9,Inconclusive,,,30
+693fa0512144f8abf2d127a35676104583c1ae3a5bdeaf4bc4eb90c561a7743c,extra,Redotil,holdout,0,5,Inconclusive,,"dosage,information,logo,typography",32
+bb99cf225faec4c4d378cf24722eb58d66f43f462289abb192cbde63112a9416,extra,Redotil,holdout,0,5,Inconclusive,,"dosage,information,logo,typography",30
+74a067633f6f54a7d6d63bb889dc0a2b0c802ef6a8f853328d53626492e30415,extra,Redotil,holdout,0,8,Inconclusive,,"dosage,information,logo,typography",24
+8307c4e47786b96257b25498d5f2d66a7e24ead5a50899b72908d5642cb3757b,extra,Redotil,holdout,1,15,Review,typography,,30
+86160254aabfe897ecbf8764d417b321d94a237b320ed67fbee7e31ff588cae7,extra,Redotil,holdout,0,7,Inconclusive,,"dosage,information,logo,typography",30
+249956b8c4b208fd801cfc6d4d3116dfe1abc70748afaf45f9bec5cca1cbb906,extra,Redotil,holdout,1,15,Review,"typography,information",,36
+df8bdcd681fb4b78dbdc7440bd5b1c274a3b45a438597b2900efbbe584615cac,extra,Redotil,holdout,1,13,Inconclusive,,,24
+7d85baee5888b9296bcdeaecc50b2de956ac33dd943437920dc3a3f746d0acab,extra,Redotil,holdout,0,6,Inconclusive,,"dosage,information,logo,typography",34
+9ad0e55ae87ce46f3a74f5709f78020d00b8a2141c4ccde8c15ff1fe7a0655f3,extra,Redotil,holdout,1,9,Review,"typography,logo",,34
+da29906cfe763c031615136126cb4eff2b54ed0171b36e08898dbac97d800313,extra,Redotil,holdout,1,53,Inconclusive,,,34
+ac6028695355dd10702d16d95eecb60d8e91dd44a4eb66800fe1e35f658dcdb0,extra,Redotil,holdout,1,42,Inconclusive,,,36
+c53e2d374a550dfd0f231f86b4403fc8bcbd1f5cb5c7cd2914ebe4593943b80c,extra,Redotil,holdout,1,51,Inconclusive,,,32
+22d7770c1f1cc024fcf50a0ddb74ebdb9f0553ced354d6e2413790dff63eae41,extra,Redotil,holdout,1,13,Inconclusive,,,30
+1c9cd982e3e9260fbe183c59008505dc97e011110a5e5c91ebc21952b7590d78,extra,Redotil,holdout,0,5,Inconclusive,,"dosage,information,logo,typography",28
+eee1f63d7e893a854a3f5303d88523214e05ccdfa2b8ae8062700b71d4ae6aab,extra,Redotil,holdout,1,63,Inconclusive,,,28
+f876fa51231b230113b5274bfe8f753f5c3c6c563f3ab00f04e9d7b8542825a5,extra,Redotil,holdout,1,23,Inconclusive,,,38
+74e54ac00e1dbc4c18102d8bf01eb135d5a4edaf8274b3f6bb5b65a0132678f7,extra,Redotil,holdout,0,0,Inconclusive,,"dosage,information,logo,typography",38
+b140f533632cc33d4e2eb623c4366170291160224537b0038dec431ab732d921,extra,Redotil,holdout,0,6,Inconclusive,,"dosage,information,logo,typography",30
+27f0401d0f9590b419ca48424879f534f4de5b71624b78e0d78e60130fe1d65b,extra,Redotil,holdout,0,6,Inconclusive,,"dosage,information,logo,typography",36
+f1e5be3d8347f9a6a27593d481788665aa7b684b7eb6c069c3192525f8d280ef,extra,Redotil,holdout,0,5,Inconclusive,,"dosage,information,logo,typography",34
+49722f4c4aa16f088d58a551b22aa1837ab891854519ab91f990c64c90a9bd75,extra,Redotil,holdout,1,51,Inconclusive,,,20
+ff73304241bc5eaf2ad64c476749db4cd0523de608dfbee1a86417412ffc1a56,extra,Redotil,holdout,1,47,Inconclusive,,,22
+c15a940f045b77d2acfabab157b37686fdefabe5e94ae39544deac8b89a35afe,extra,Redotil,holdout,0,5,Inconclusive,,"dosage,information,logo,typography",34
+314330f77638b99d2d850f823664eaa3d869fb2a87873f7fe85dabd8c1befb0e,extra,Redotil,holdout,1,21,Inconclusive,,,32
+6e8ba6178bd3efbab9d32aaa5663971915eff6ef1d14bcc21d7f32a0c77fdca3,extra,Redotil,holdout,1,24,Inconclusive,,,38
+3b03e59a1381684490a316af682e87411dfad3302e13a9b0acc640c50a88a090,extra,Redotil,holdout,1,37,Inconclusive,,,30
+651ff8bed113f093d49afdb1c40acd28aa7161c7579385c83bebccc97520ce6c,extra,Redotil,holdout,1,54,Inconclusive,,,36
+50531ee2e558bd868d690b3405e2c72238c0b3660c5986545538983ef84357a2,extra,Redotil,holdout,1,30,Inconclusive,,,36
+5d49c993311e38b29b57f3a876fbd22c3753f60bb8ed2fac74a6ee1549431058,extra,Redotil,holdout,0,4,Inconclusive,,"dosage,information,logo,typography",30
+32ad53d331b2966f0f62557ea83997c30c8ecbc4f1b6fc9b03858d18f678872a,extra,Redotil,holdout,1,54,Inconclusive,,"information,typography",36
+6e4b0b828c2c8cceb47e949f2f469113e45e5270bd87b732ccb106997fb46c9b,extra,Redotil,holdout,1,22,Inconclusive,,,32
+25a57793d209e02ce1e8ce62d236b2cba3ace05f1dc29cf382e38bacc3b6810d,extra,Redotil,holdout,0,8,Inconclusive,,"dosage,information,logo,typography",28
+83deeeda4cfc00537722a7ddf503361473128474716da8808b521aa49f73e0c5,extra,Redotil,holdout,0,6,Inconclusive,,"dosage,information,logo,typography",30
+b2572047db08856cd925ac293113ba2e00cc86b059758a4c048fe01a462011ea,extra,Tayo60k,holdout,1,66,No visual discrepancy detected,,,32
+232ae7926e5cc608783ffe8d53301f561cc8f832ff15b9c66275f0b0516dbf28,extra,Tayo60k,holdout,1,32,No visual discrepancy detected,,,30
+d88d7d734d5df8f7ee9410d262a7b4191d5f74623f67153abfca9f62a5ce3d60,extra,Tayo60k,holdout,1,46,No visual discrepancy detected,,,28
+dfc8b8658333bfd45541661e69d54d57122428607e3e60676f4070412bafc814,extra,Tayo60k,holdout,1,74,No visual discrepancy detected,,,28
+076b1a49045ad59c0ceec5efcc418d3559ccd855398775b81cb02c970c11614d,extra,Tayo60k,holdout,1,33,No visual discrepancy detected,,,34
+4745c2525222014ca6ffe1b19fbc84b7e87753d5e8bd8601e42352c489557d34,extra,Tayo60k,holdout,1,43,No visual discrepancy detected,,,34
+21d3703ee2165a2c58d0841a7bca93fca42f3e10de845fbbb2630101321cced8,extra,Tayo60k,holdout,1,19,No visual discrepancy detected,,,36
+c91e786b25c506c81628a5e1e01749bd255550cd8cd24901bac1193683d74a43,extra,Tayo60k,holdout,1,45,No visual discrepancy detected,,,30
+65d7777db4018008871fb4f7e659342ea30a5c45ccb83d95d87b914babc2cd58,extra,Tayo60k,holdout,1,38,No visual discrepancy detected,,,28
+868c89fc4c00ad448f55734ebe7b6e4fa323e0d58e92bc788ab2951b623e5f02,extra,Tayo60k,holdout,1,50,No visual discrepancy detected,,,28
+ee88d40f724431045336efd1ae329c905c21fa49437eedb8972b66713a6f6f11,extra,Tayo60k,holdout,1,35,No visual discrepancy detected,,,30
+87353f810ca7317a444196721296b56a8482b40c698af57972827e9e0709b4e5,extra,Tayo60k,holdout,1,90,No visual discrepancy detected,,,32
+c8681bf417a8a116ff0c11bf4610d35d6543560151c771a6b0733ff88b027840,extra,Tayo60k,holdout,1,22,No visual discrepancy detected,,,34
+a4bcf5ea2b2344a5b789e8f3eb7fc07f0286014225ce9a963d76400a6c5b5502,extra,Tayo60k,holdout,1,60,No visual discrepancy detected,,,32
+bb8bd7306b690f118211f2bdfddd50ccef11a37257d0355d3b19a631a7c76ebd,extra,Tayo60k,holdout,1,56,No visual discrepancy detected,,,34
+383153dc9f2d772a4ca98e965322f1b2e59f6bd14d0cba1f85b51acbd8d6155c,extra,Tayo60k,holdout,1,33,No visual discrepancy detected,,,28
+750804e6f78ecc697516b8ce1bb36f50a580156af0d1caaea90a1c0a032a2e9c,extra,Tayo60k,holdout,1,61,No visual discrepancy detected,,,24
+89866ce8bc6befb26f6e96992cf447f8be27aa5b3a0567bd9fc7ebcbb2daec17,extra,Tayo60k,holdout,1,142,No visual discrepancy detected,,,28
+1fd98034ce51b46329e490076502d4219ab6b48701e6d0859e954b481c955fdb,extra,Tayo60k,holdout,1,153,No visual discrepancy detected,,,30
+73dd7d36e44131aa33bf9a7cc4cd0f15cd37c364fe8f725bebe40f188546b94c,extra,Tayo60k,holdout,0,6,Inconclusive,,"information,typography",30
+b52af18c6599c5703d21bf4eb0a6cd80488f437e419e8a6ee655ec7f0dcec989,extra,Tayo60k,holdout,1,258,No visual discrepancy detected,,,30
+f6202fa4aefd34581b9e2bf25235a68558ada6b88cba8ecb6ffb43f41606f2e2,extra,Tayo60k,holdout,1,111,Review,information,,28
+cf5f225adabc9470665305c281b57ed0852114e862016a8224c9107a9957d5e5,extra,Tayo60k,holdout,0,7,Inconclusive,,"information,typography",36
+597c74d6c0fc904c858ded6a3dad2bac79771de2019f03c82daf4c198e64dcf4,extra,Tayo60k,holdout,1,59,No visual discrepancy detected,,,30
+6651cb484c467f4716811d2a2b9f9e265acc4a33f6999aba585678acf9eeac39,extra,Tayo60k,holdout,1,163,No visual discrepancy detected,,,30
+da3b8e3cf1394c31e38a7d4fb1de4090b6454090dbae732f01d2f3fda1c121b0,extra,Tayo60k,holdout,1,266,No visual discrepancy detected,,,34
+db4834b6efae584337c64d965eb6db9bac95b228a9f793740e1e8addf6555f09,extra,Tayo60k,holdout,1,32,No visual discrepancy detected,,,38
+5aa5b85edf27bf845c87aba06d272a67fe244d23ae2e984959bf001e65524d8d,extra,Tayo60k,holdout,1,29,No visual discrepancy detected,,,28
+9fa16034618f61870fd5a1aab34dc6fc14381b6e54a852b6ee0376174160c79b,extra,Tayo60k,holdout,1,45,No visual discrepancy detected,,,24
+752800302b1829a75de81b92533a31fa23304987e23ae653a8db2547c19e386b,extra,Udapa-Trio,holdout,1,122,Inconclusive,,,34
+3100a9fe2094603ddd210da863522537569b53ec09fd56f9773bb888d2aefa4b,extra,Udapa-Trio,holdout,1,191,Inconclusive,,,22
+ea65e977bea795b45d984722de695fe1a16820d90f0bcea4e3e3ca3d11fc4101,extra,Udapa-Trio,holdout,1,223,Inconclusive,,,32
+77f4c0682bec32d2fe04a18f6f5dbf5465882e96d9651e08b700e836b77f5272,extra,Udapa-Trio,holdout,1,104,Inconclusive,,,20
+b55690c02b57ce124354193c65c5082fdf301651935968d3da6ffaffc531165f,extra,Udapa-Trio,holdout,1,73,Inconclusive,,logo,40
+fc1b04fe11017e1a82a1528fb47ed5a068ac4b29bc5b7953c0effe84710138cc,extra,Udapa-Trio,holdout,1,139,Review,information,logo,28
+a27ddfe32997dd83b586dcfe95d55d9b915a681bb5c8ea77083190cb38bec235,extra,Udapa-Trio,holdout,1,92,Review,information,logo,30
+8ba91c1b804d11eb0b4e4c05a5d0706c9675f9583f28298d5fa30f9153f7666b,extra,Udapa-Trio,holdout,1,203,Inconclusive,,,30
+8f3da069cff0c3a1c7bd8595b6292aa11675bf2d4a4fd563fcf317244d072f50,extra,Udapa-Trio,holdout,0,53,Inconclusive,,"dosage,information,logo,typography",30
+4263edcfa0e9b3b7a335be747a8fa691de1881feb9ae0f29c048c586c918420a,extra,Udapa-Trio,holdout,0,73,Inconclusive,,"dosage,information,logo,typography",38
+905b28f7c2a31a54b7dac5c6a3b6955e869507d7527d5b05d407551d9689bb9d,extra,Udapa-Trio,holdout,0,70,Inconclusive,,"dosage,information,logo,typography",28
+3246228c7f4777dea143fa5cea21fda512b95245c491984af20449158707acb7,extra,Udapa-Trio,holdout,0,92,Inconclusive,,"dosage,information,logo,typography",32
+b5990fb3517f7e6d3059f966707055b206fbfcdd1419bd2c82afe736e978707e,extra,Udapa-Trio,holdout,0,5,Inconclusive,,"dosage,information,logo,typography",28
+2e3e10eb22a862be43724bc54bae14e4d9d8e1966d030f3fabe68bd4e9eb0869,extra,Udapa-Trio,holdout,1,67,Review,information,typography,28

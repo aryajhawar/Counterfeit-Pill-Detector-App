@@ -16,7 +16,11 @@ from package_analysis.training.print_audit.annotations import CATALOG, WORK, cat
 
 @lru_cache(None)
 def master(source, key):
-    spec = catalog()[source][key]
+    if source == "foil":
+        spec = json.loads((CATALOG.parent / "foil_regions.json").read_text())[key]
+        source = "pharmassist"
+    else:
+        spec = catalog()[source][key]
     path = CACHE / source / (spec["uid"] + "_crop.jpg")
     return np.rot90(cv2.imread(str(path)), spec["rotate"]).copy()
 
