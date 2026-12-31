@@ -1,0 +1,46 @@
+{
+  "n": 265,
+  "correct": 262,
+  "top1": 0.9886792452830189,
+  "balanced": 0.9415094339622642,
+  "false_accept": 0,
+  "false_reject": 31,
+  "references": 1785,
+  "products": 53,
+  "iteration": 5,
+  "model_sha256": "c6d6be5d5d01167e0e9ce6f16e3e36ee08f6a7e69cb1fb28fe3139be0e441ba9",
+  "neural_top1": 0.9622641509433962,
+  "top5": 0.9924528301886792,
+  "matched": {
+    "Consistent": 229,
+    "Suspicious": 29,
+    "Inconclusive": 7
+  },
+  "mismatched": {
+    "Suspicious": 265
+  },
+  "correct_over_all": 0.9320754716981132,
+  "duplicate_audit": {
+    "min_phash_distance": 0,
+    "within_four": 1,
+    "within_eight": 15,
+    "excluding_within_eight": {
+      "n": 250,
+      "correct": 247,
+      "top1": 0.988,
+      "balanced": 0.94,
+      "false_accept": 0,
+      "false_reject": 30
+    }
+  },
+  "background_replacement": {
+    "n": 265,
+    "correct": 259,
+    "top1": 0.9773584905660377,
+    "balanced": 0.9245283018867925,
+    "false_accept": 0,
+    "false_reject": 40,
+    "same_prediction": 0.969811320754717,
+    "same_claim_decision": 0.9754716981132076
+  }
+}

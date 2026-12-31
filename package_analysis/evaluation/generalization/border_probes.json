@@ -1,0 +1,71 @@
+{
+  "mobile": {
+    "raw": {
+      "threshold": 0.9633195400238037,
+      "balanced": 0.7121212121212122,
+      "accepted_matches": 46,
+      "accepted_wrong": 18,
+      "queries": 66
+    },
+    "after_trim": {
+      "threshold": 0.9614714980125427,
+      "balanced": 0.6818181818181818,
+      "accepted_matches": 45,
+      "accepted_wrong": 21,
+      "queries": 66
+    },
+    "after_alignment": {
+      "threshold": 0.9825955629348755,
+      "balanced": 0.553030303030303,
+      "accepted_matches": 49,
+      "accepted_wrong": 42,
+      "queries": 66
+    }
+  },
+  "pharmassist": {
+    "raw": {
+      "threshold": 0.9633195400238037,
+      "balanced": 0.5811320754716981,
+      "accepted_matches": 124,
+      "accepted_wrong": 81,
+      "queries": 265
+    },
+    "after_trim": {
+      "threshold": 0.9614714980125427,
+      "balanced": 0.6056603773584905,
+      "accepted_matches": 130,
+      "accepted_wrong": 74,
+      "queries": 265
+    },
+    "after_alignment": {
+      "threshold": 0.9825955629348755,
+      "balanced": 0.5075471698113208,
+      "accepted_matches": 130,
+      "accepted_wrong": 126,
+      "queries": 265
+    }
+  },
+  "expanded": {
+    "raw": {
+      "threshold": 0.9633195400238037,
+      "balanced": 0.6943396226415095,
+      "accepted_matches": 231,
+      "accepted_wrong": 128,
+      "queries": 265
+    },
+    "after_trim": {
+      "threshold": 0.9614714980125427,
+      "balanced": 0.6943396226415095,
+      "accepted_matches": 234,
+      "accepted_wrong": 131,
+      "queries": 265
+    },
+    "after_alignment": {
+      "threshold": 0.9825955629348755,
+      "balanced": 0.5264150943396226,
+      "accepted_matches": 230,
+      "accepted_wrong": 216,
+      "queries": 265
+    }
+  }
+}

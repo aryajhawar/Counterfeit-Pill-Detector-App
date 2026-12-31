@@ -1,0 +1,28 @@
+{
+  "pharmassist": {
+    "queries": 265,
+    "products": 53,
+    "fixed": 33,
+    "lost": 2,
+    "both_wrong": 15,
+    "top1_change": 0.1169811320754717,
+    "product_bootstrap_95": [
+      0.07169811320754718,
+      0.1660377358490566
+    ],
+    "classes_with_all_correct": 44
+  },
+  "expanded": {
+    "queries": 265,
+    "products": 53,
+    "fixed": 45,
+    "lost": 0,
+    "both_wrong": 3,
+    "top1_change": 0.16981132075471697,
+    "product_bootstrap_95": [
+      0.1169811320754717,
+      0.23018867924528297
+    ],
+    "classes_with_all_correct": 50
+  }
+}

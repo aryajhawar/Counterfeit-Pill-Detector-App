@@ -9,6 +9,10 @@ The project has two independent image workflows. Run all commands from the repos
 
 V12 identifies pill products. The [counterfeit research pilot](pill_recognition/docs/published_pills.md) is separate. A visual match cannot establish authenticity, contents or safety.
 
+## CNN 2 generalization
+
+The [packaging generalization study](package_analysis/docs/generalization.md) improved top-1 blister identification from 217 to 248 of the original 265 queries. On aligned blister images the border-only diagnostic fell from 58.11% to 50.75%. Mobile claim accuracy fell to 92.42%, so the new model has a separate experimental command. With 1,520 additional reference photos the same model identified 262/265. This larger gallery changes the benchmark.
+
 ## Two-view identification and packaging verification
 
 After 20 trials per model, the [RxImage comparison](pill_recognition/docs/rx_rank.md) tied V12 on 206/225 held-out pill pairs. V12 remains the default. The [packaging verifier](package_analysis/docs/verification.md) identified 66/66 mobile queries and 217/265 independently sourced blister queries. The mobile border-only control reached 71.21% balanced accuracy. Both tasks measure product matching. Neither validates counterfeit detection.
