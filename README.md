@@ -42,6 +42,8 @@ The studies below use different datasets and tasks. Some test sets were reused d
 
 V12 and the imprint screen remain the primary research workflow. Adding [RxImage references](pill_recognition/docs/rx_rank.md) tied V12. The [surface model](pill_recognition/docs/surface.md) flagged 11/16 published counterfeits but also flagged 4/11 comparison controls. The [adaptive ensemble](pill_recognition/docs/adaptive.md) missed more lookalike swaps than the imprint screen.
 
+The [single- and two-photo counterfeit pilot](pill_recognition/docs/mixed_view.md) ran 20 trials. On a held-out Brazilian study it flagged 11 of 12 counterfeits and both genuine controls (45.83% balanced accuracy). It matched 2 of 6 US agency labels. The pilot remains separate from screening and fusion.
+
 For the model history, see the [V5–V12 training guide](pill_recognition/README.md), [direct two-photo classification pilot](pill_recognition/docs/dual_view.md), [pair consistency study](pill_recognition/docs/pair_anomaly.md) and [published sample sources](pill_recognition/docs/published_pills.md).
 
 ## CNN 2. Packaging analysis

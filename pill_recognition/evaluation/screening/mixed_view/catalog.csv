@@ -1,0 +1,37 @@
+platform,query,outcome,hits,identifiers
+zenodo,counterfeit pills,returned,2,15666641|24886684
+zenodo,counterfeit medicine,returned,10,11349913|21707831|23468082|5075677|5652882|10202536|11070045|21738827|20098700|20098599
+zenodo,fake medicine,returned,10,11070045|16482034|16482024|16482026|16482030|16481705|16482038|16482042|11349913|18346121
+zenodo,falsified medicines,returned,10,18364949|25396156|20686863|20687124|4764245|5017646|25461166|21552637|5652882|24735189
+zenodo,counterfeit tablets,returned,1,13995725
+zenodo,fake pills,returned,2,10836822|10893073
+kaggle,counterfeit pills,returned,1,trumedicines/pharmaceutical-tablets-dataset
+kaggle,counterfeit medicine,returned,9,trumedicines/pharmaceutical-tablets-dataset|vencerlanz09/pharmaceutical-drugs-and-vitamins-dataset-v2|surajkumarjha1/fake-vs-real-medicine-datasets-images|chaitanya205/medicine-quality-assessment-dataset|bidyutmalasaha/blockchain-based-medicine-supply-chain-management|biometaresearch/advanced-bionutritionals-reviews-and-complaints|biometaresearch/advanced-amino-formula-reviews-and-study-2026|devsadeeq/project-100-anti-counterfeit-drug|biometaresearch/advanced-mitochondrial-formula-reviews
+kaggle,fake medicine,returned,8,surajkumarjha1/fake-vs-real-medicine-datasets-images|trumedicines/1k-pharmaceutical-pill-image-dataset|baberraheem/fake-vs-real-medicine-datasets-images|ibombonato/xray-body-images-in-png-unifesp-competion|freddiegraboski/btd-mri-and-ct-deepfake-test-sets|gomathiprabu304/medicine-package-images|gomathiprabu304/medicine-dissolution-vedio-dataset|jcblearning/perio-bench-notes
+kaggle,falsified medicines,returned,1,bidyutmalasaha/blockchain-based-medicine-supply-chain-management
+kaggle,counterfeit tablets,returned,2,trumedicines/pharmaceutical-tablets-dataset|biometaresearch/advanced-amino-formula-reviews-and-study-2026
+kaggle,fake pills,returned,1,trumedicines/1k-pharmaceutical-pill-image-dataset
+huggingface,counterfeit pills,returned,0,
+huggingface,counterfeit medicine,returned,1,electricsheepafrica/counterfeit-arv-hiv-medicines
+huggingface,fake medicine,returned,0,
+huggingface,falsified medicines,returned,0,
+huggingface,counterfeit tablets,returned,0,
+huggingface,fake pills,returned,0,
+dataverse,counterfeit pills,HTTP Error 403: Forbidden,,
+dataverse,counterfeit medicine,HTTP Error 403: Forbidden,,
+dataverse,fake medicine,HTTP Error 403: Forbidden,,
+dataverse,falsified medicines,HTTP Error 403: Forbidden,,
+dataverse,counterfeit tablets,HTTP Error 403: Forbidden,,
+dataverse,fake pills,HTTP Error 403: Forbidden,,
+datacite,counterfeit pills,returned,0,
+datacite,counterfeit medicine,The read operation timed out,,
+datacite,fake medicine,returned,0,
+datacite,falsified medicines,returned,12,10.6084/m9.figshare.35339361|10.6084/m9.figshare.35339361.v1|10.7910/dvn/selj0z|10.7910/dvn/pcl81y|10.7910/dvn/0ggi9d|10.5061/dryad.jv3d2|10.24382/2b8aa947-7ee0-42e6-b75d-fc893188a148|10.6084/m9.figshare.c.3623126_d1.v1|10.6084/m9.figshare.c.3623126_d1|10.6084/m9.figshare.21646560.v1|10.6084/m9.figshare.21646560|10.7910/dvn/zsclqa
+datacite,counterfeit tablets,returned,0,
+datacite,fake pills,returned,0,
+github,counterfeit pills,returned,3,Bhanuprasad45/Counterfeit_medicines_sales_Prediction|tumelo777-creator/Fake_Medication_Detector|Tumelo777-S/Fake_Medication_Detector
+github,counterfeit medicine,returned,8,abhinavvt9/counterfeit-packaging-cnn|Bhanuprasad45/Counterfeit_medicines_sales_Prediction|Yerald11/DIGEMID-Counterfeit-Drug-Alerts-Scraper|aayrm5/Counterfeit_Drugs_Sales_Prediction|PearlAngeline/Fake-Drug-Detection|tumelo777-creator/Fake_Medication_Detector|swayam21-ai/VitalisClinical|Tumelo777-S/Fake_Medication_Detector
+github,fake medicine,returned,10,praaachii4596/fake-medicine-identifier|SUFIPNF/Python-Query-to-generate-datasets-.|Aizachaudary/AIHealthDetector|PearlAngeline/Fake-Drug-Detection|tumelo777-creator/Fake_Medication_Detector|Tumelo777-S/Fake_Medication_Detector|utkarshapatil0906-ui/medical-aunthentication-app|Bhanuprasad45/Counterfeit_medicines_sales_Prediction|owen-aldrich/Med-Verify|Ezego-Capo/Diabetes_prevalence
+github,falsified medicines,returned,0,
+github,counterfeit tablets,returned,0,
+github,fake pills,returned,3,Tumelo777-S/Fake_Medication_Detector|tumelo777-creator/Fake_Medication_Detector|Bhanuprasad45/Counterfeit_medicines_sales_Prediction

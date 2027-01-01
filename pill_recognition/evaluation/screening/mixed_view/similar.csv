@@ -1,0 +1,4 @@
+first,second,distance,cross_source
+example_01_a,alfarsi_4A_left_a,4,True
+example_08_a,example_18_b,2,True
+example_09_a,example_09_b,2,False

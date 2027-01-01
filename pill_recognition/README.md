@@ -36,6 +36,8 @@ The [front and back anomaly screen](docs/pair_anomaly.md) compares the photos wi
 
 ## Dual-view ResNet-18 pilot
 
+The [mixed-view pilot](docs/mixed_view.md) consolidated 66 published examples, including single faces. After 20 trials the selected model flagged both genuine controls in the Brazilian study and all three US agency controls. See the [source inventory](evaluation/screening/mixed_view/combined.csv) and [validation trials](evaluation/screening/mixed_view/trials.csv).
+
 The [two-photo research classifier](docs/dual_view.md) reused the trained V5 encoder and fit a new head on 18 published pairs. It agreed with 2 of 6 agency labels. Verified phone-photo accuracy remains unknown.
 
 ## Two-sided pill screening experiment
