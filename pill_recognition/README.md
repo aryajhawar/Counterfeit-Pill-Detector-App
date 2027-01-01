@@ -20,6 +20,8 @@ The [RxImage experiment](docs/rx_rank.md) covers the new datasets, 20 ranking tr
 
 ## Adaptive ensemble experiment
 
+The [product-specific detector](docs/product_profile.md) compares one or two photos with a supplied product, or checks V12’s predicted product using two photos. Automatic screening flagged 9/16 published counterfeits and 2/11 controls. In the separate external-reference audit it missed all 17 single-sided counterfeits. See [all 20 trials](evaluation/screening/product/trials.json).
+
 The [adaptive ensemble](docs/adaptive.md) learns separate weights for pair, imprint and surface evidence on each photo pair. It caught 154 of 225 lookalike swaps and flagged 21 matched pairs. The imprint screen remains the primary research decision.
 
 ## Experimental surface comparison

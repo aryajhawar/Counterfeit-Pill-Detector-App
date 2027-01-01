@@ -1,0 +1,88 @@
+{
+  "inventory": 66,
+  "scored": 33,
+  "external": {
+    "counterfeits": 27,
+    "detected": 6,
+    "controls": 6,
+    "false_flags": 2,
+    "presumed": 1
+  },
+  "by_source": {
+    "cantest": {
+      "counterfeits": 3,
+      "detected": 1,
+      "controls": 0,
+      "false_flags": 0,
+      "presumed": 0
+    },
+    "fda": {
+      "counterfeits": 1,
+      "detected": 1,
+      "controls": 1,
+      "false_flags": 0,
+      "presumed": 0
+    },
+    "green": {
+      "counterfeits": 5,
+      "detected": 0,
+      "controls": 2,
+      "false_flags": 1,
+      "presumed": 0
+    },
+    "ortiz": {
+      "counterfeits": 12,
+      "detected": 0,
+      "controls": 2,
+      "false_flags": 0,
+      "presumed": 0
+    },
+    "queensland": {
+      "counterfeits": 1,
+      "detected": 1,
+      "controls": 0,
+      "false_flags": 0,
+      "presumed": 0
+    },
+    "study": {
+      "counterfeits": 3,
+      "detected": 2,
+      "controls": 1,
+      "false_flags": 1,
+      "presumed": 1
+    },
+    "victoria": {
+      "counterfeits": 2,
+      "detected": 1,
+      "controls": 0,
+      "false_flags": 0,
+      "presumed": 0
+    }
+  },
+  "matched_false_flag_change_vs_imprint": {
+    "automatic": {
+      "products": 145,
+      "change": -0.017777777777777778,
+      "percentile_95": [
+        -0.05357142857142857,
+        0.01746916417681756
+      ]
+    },
+    "supplied": {
+      "products": 145,
+      "change": -0.04888888888888889,
+      "percentile_95": [
+        -0.08849557522123894,
+        -0.00909090909090909
+      ]
+    },
+    "single": {
+      "products": 145,
+      "change": -0.044444444444444446,
+      "percentile_95": [
+        -0.08676295413936866,
+        -0.004219409282700422
+      ]
+    }
+  }
+}
