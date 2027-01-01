@@ -12,6 +12,8 @@ Veralytix compares pill photos, packaging and light measurements with known exam
 
 [Run a saved experiment](#quick-start) · [Find the code and data](#repository-guide) · [Run tests](#tests) · [What's next](#next-steps)
 
+The [packaging-guided experiment](screening/guidance/README.md) uses a printed product code or barcode and CNN 2 artwork to choose a CNN 1 pill reference. On a simulated wrong-package test, the optional accurate reader flagged 21 of 32 cases and left 11 inconclusive. Physical package and tablet pairs are still needed to measure counterfeit detection.
+
 ## Multimodal fusion
 
 The [decision engine](screening/fusion.py) combines the V12 imprint screen, V2 package verifier and 18-band sensor workflow. A reliable conflict triggers **review**. Missing or ambiguous evidence without an alert leaves the result **inconclusive**. Only three supporting inputs can give **consistent**. The illustrative weighted index cannot cancel an alert.

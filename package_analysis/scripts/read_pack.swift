@@ -4,7 +4,7 @@ import Vision
 // The long axis of a box may be perpendicular to the text.
 func recognize(_ path: String, _ orientation: CGImagePropertyOrientation) throws -> ([String], Double, [String]) {
     let text = VNRecognizeTextRequest()
-    text.recognitionLevel = .fast
+    text.recognitionLevel = CommandLine.arguments.contains("--accurate") ? .accurate : .fast
     text.usesLanguageCorrection = false
     let codes = VNDetectBarcodesRequest()
     let handler = VNImageRequestHandler(url: URL(fileURLWithPath: path), orientation: orientation)

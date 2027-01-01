@@ -4,6 +4,8 @@ This is the first late fusion prototype from section 6 of the technical plan. Fo
 
 **Research use only.** These outputs describe consistency with the enrolled references. Authenticity stays `undetermined` for every outcome. A consistent result cannot establish the contents, dose or safety of a medicine.
 
+[Packaging-guided pill verification](guidance/README.md) is a separate two-input research command. It obtains a claim from a label photo and compares the pill with that product. It does not alter the three-input policy below.
+
 ## Try the policy with the data in Git
 
 From the repository root, run the following command. It uses saved image predictions and writes separate reports for the real datasets and simulated decisions. It needs no model downloads.

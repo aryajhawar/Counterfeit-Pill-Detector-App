@@ -1,0 +1,47 @@
+{
+  "trial": 18,
+  "policy": "either",
+  "weight": 0.6,
+  "cuts": {
+    "automatic": 0.4475878909560116,
+    "supplied": 0.5338255872642048,
+    "single": 0.5247126813753902
+  },
+  "threshold": 0.11387020163974403,
+  "utility": 70,
+  "validation": {
+    "matched": {
+      "total": 41,
+      "resolved": 13,
+      "flags": 0,
+      "automatic": 1,
+      "imprint": 1
+    },
+    "lookalike": {
+      "total": 41,
+      "resolved": 13,
+      "flags": 7,
+      "automatic": 8,
+      "imprint": 10
+    },
+    "random": {
+      "total": 41,
+      "resolved": 13,
+      "flags": 12,
+      "automatic": 13,
+      "imprint": 13
+    },
+    "wrong_package": {
+      "total": 41,
+      "resolved": 12,
+      "flags": 12,
+      "automatic": 2,
+      "imprint": 1
+    }
+  },
+  "dependencies": {
+    "labels": "dfc441d9c1ecde69ad203f3e7518d177107b506d3d109e480ca0c0f57743baa2",
+    "package": "883d2de2ea11c25e83ed17b41baffd7724dfc0b6284c7e18b8d3ea6e70f27bd2",
+    "pill": "f6cc8282cc7bf7478bc84d2c73b0167f2097b308cb2b6edfa8fd574edf100263"
+  }
+}

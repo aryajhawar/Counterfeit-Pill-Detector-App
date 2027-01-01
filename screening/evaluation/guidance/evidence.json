@@ -1,0 +1,639 @@
+{
+  "00009-7663-04": {
+    "top": "00009-7663-04",
+    "score": 0.94489723443985,
+    "gap": 0.047338482737541265,
+    "ndc": [],
+    "barcode": [
+      "00009-7663-04"
+    ],
+    "name": true,
+    "labeler": false,
+    "dose": "unknown",
+    "split": "val"
+  },
+  "00074-5182-19": {
+    "top": "00074-5182-19",
+    "score": 0.9645263254642488,
+    "gap": 0.12279294431209575,
+    "ndc": [],
+    "barcode": [
+      "00074-5182-19"
+    ],
+    "name": false,
+    "labeler": false,
+    "dose": "unknown",
+    "split": "val"
+  },
+  "00093-0983-01": {
+    "top": "00093-0983-01",
+    "score": 0.9606067776679994,
+    "gap": 0.03180757164955139,
+    "ndc": [],
+    "barcode": [],
+    "name": true,
+    "labeler": false,
+    "dose": "unknown",
+    "split": "val"
+  },
+  "00093-1118-01": {
+    "top": "00093-1118-01",
+    "score": 0.945179632306099,
+    "gap": 0.04837307035923011,
+    "ndc": [],
+    "barcode": [],
+    "name": false,
+    "labeler": false,
+    "dose": "unknown",
+    "split": "val"
+  },
+  "00093-5061-01": {
+    "top": "00093-5061-01",
+    "score": 0.9588902324438096,
+    "gap": 0.005097764730453536,
+    "ndc": [],
+    "barcode": [],
+    "name": false,
+    "labeler": false,
+    "dose": "unknown",
+    "split": "val"
+  },
+  "00093-7386-56": {
+    "top": "00093-7386-56",
+    "score": 0.9617864966392518,
+    "gap": 0.028966030478477567,
+    "ndc": [],
+    "barcode": [],
+    "name": false,
+    "labeler": false,
+    "dose": "unknown",
+    "split": "val"
+  },
+  "00093-7443-56": {
+    "top": "00093-7443-56",
+    "score": 0.9444314509630203,
+    "gap": 0.0036758452653884444,
+    "ndc": [],
+    "barcode": [
+      "00093-7443-56"
+    ],
+    "name": false,
+    "labeler": false,
+    "dose": "agree",
+    "split": "val"
+  },
+  "00093-8035-01": {
+    "top": "00093-8035-01",
+    "score": 0.9521905094385148,
+    "gap": 0.007914525270461992,
+    "ndc": [],
+    "barcode": [
+      "00093-8035-01"
+    ],
+    "name": true,
+    "labeler": false,
+    "dose": "agree",
+    "split": "val"
+  },
+  "00143-1241-01": {
+    "top": "00143-1241-01",
+    "score": 0.9475943624973298,
+    "gap": 0.06663817763328539,
+    "ndc": [],
+    "barcode": [],
+    "name": false,
+    "labeler": false,
+    "dose": "unknown",
+    "split": "val"
+  },
+  "00173-0565-04": {
+    "top": "00173-0565-04",
+    "score": 0.9315712869167327,
+    "gap": 0.10744918584823604,
+    "ndc": [],
+    "barcode": [
+      "00173-0565-04"
+    ],
+    "name": false,
+    "labeler": false,
+    "dose": "unknown",
+    "split": "val"
+  },
+  "00228-2127-10": {
+    "top": "00093-7386-56",
+    "score": 0.9343700528144838,
+    "gap": 0.0015205889940264061,
+    "ndc": [],
+    "barcode": [
+      "00228-2127-10"
+    ],
+    "name": false,
+    "labeler": false,
+    "dose": "unknown",
+    "split": "val"
+  },
+  "00378-0501-01": {
+    "top": "00378-0501-01",
+    "score": 0.9025963991880417,
+    "gap": 0.039169737696647555,
+    "ndc": [
+      "00378-0501-01"
+    ],
+    "barcode": [
+      "00378-0501-01"
+    ],
+    "name": true,
+    "labeler": false,
+    "dose": "conflict",
+    "split": "val"
+  },
+  "00378-6232-01": {
+    "top": "00378-6232-01",
+    "score": 0.9570253014564516,
+    "gap": 0.021809750795364513,
+    "ndc": [
+      "00378-6232-01"
+    ],
+    "barcode": [
+      "00378-6232-01"
+    ],
+    "name": true,
+    "labeler": false,
+    "dose": "agree",
+    "split": "val"
+  },
+  "00456-1550-60": {
+    "top": "00456-1550-60",
+    "score": 0.907261011004448,
+    "gap": 0.031113976240158103,
+    "ndc": [],
+    "barcode": [],
+    "name": false,
+    "labeler": false,
+    "dose": "unknown",
+    "split": "val"
+  },
+  "00555-0066-02": {
+    "top": "00555-0066-02",
+    "score": 0.9400647640228272,
+    "gap": 0.011622557044029258,
+    "ndc": [],
+    "barcode": [
+      "00555-0066-02"
+    ],
+    "name": true,
+    "labeler": false,
+    "dose": "agree",
+    "split": "val"
+  },
+  "00555-0483-02": {
+    "top": "00555-0483-02",
+    "score": 0.9621599197387696,
+    "gap": 0.0556876599788666,
+    "ndc": [],
+    "barcode": [],
+    "name": false,
+    "labeler": false,
+    "dose": "conflict",
+    "split": "val"
+  },
+  "00555-0572-35": {
+    "top": "00555-0572-35",
+    "score": 0.9092474997043611,
+    "gap": 0.03259519338607797,
+    "ndc": [],
+    "barcode": [
+      "00555-0572-35"
+    ],
+    "name": false,
+    "labeler": false,
+    "dose": "conflict",
+    "split": "val"
+  },
+  "00555-0887-02": {
+    "top": "00555-0887-02",
+    "score": 0.965526095032692,
+    "gap": 0.04562160670757298,
+    "ndc": [],
+    "barcode": [],
+    "name": true,
+    "labeler": false,
+    "dose": "unknown",
+    "split": "val"
+  },
+  "00555-9009-42": {
+    "top": "00555-9009-42",
+    "score": 0.9325485944747925,
+    "gap": 0.3585981056094171,
+    "ndc": [],
+    "barcode": [],
+    "name": true,
+    "labeler": false,
+    "dose": "unknown",
+    "split": "val"
+  },
+  "00591-0406-01": {
+    "top": "00591-0406-01",
+    "score": 0.9359576791524888,
+    "gap": 0.03195984363555915,
+    "ndc": [],
+    "barcode": [],
+    "name": true,
+    "labeler": false,
+    "dose": "unknown",
+    "split": "val"
+  },
+  "16714-0663-01": {
+    "top": "16714-0663-01",
+    "score": 0.9422449827194215,
+    "gap": 0.046778890490531966,
+    "ndc": [],
+    "barcode": [],
+    "name": false,
+    "labeler": false,
+    "dose": "unknown",
+    "split": "val"
+  },
+  "47335-0894-81": {
+    "top": "47335-0894-81",
+    "score": 0.9273748457431794,
+    "gap": 0.04750752747058873,
+    "ndc": [],
+    "barcode": [
+      "47335-0894-81"
+    ],
+    "name": true,
+    "labeler": false,
+    "dose": "agree",
+    "split": "val"
+  },
+  "51672-4033-01": {
+    "top": "51672-4033-01",
+    "score": 0.9670442670583725,
+    "gap": 0.13137420415878287,
+    "ndc": [],
+    "barcode": [
+      "51672-4033-01"
+    ],
+    "name": true,
+    "labeler": false,
+    "dose": "agree",
+    "split": "val"
+  },
+  "54092-0517-02": {
+    "top": "54092-0517-02",
+    "score": 0.9596673965454102,
+    "gap": 0.08402794301509864,
+    "ndc": [],
+    "barcode": [
+      "54092-0517-02"
+    ],
+    "name": true,
+    "labeler": false,
+    "dose": "agree",
+    "split": "val"
+  },
+  "58468-0130-01": {
+    "top": "58468-0130-01",
+    "score": 0.9200385570526124,
+    "gap": 0.12882055938243875,
+    "ndc": [],
+    "barcode": [],
+    "name": true,
+    "labeler": false,
+    "dose": "agree",
+    "split": "val"
+  },
+  "68012-0104-30": {
+    "top": "68012-0104-30",
+    "score": 0.9321358799934388,
+    "gap": 0.054112622141838096,
+    "ndc": [],
+    "barcode": [],
+    "name": false,
+    "labeler": false,
+    "dose": "unknown",
+    "split": "val"
+  },
+  "00002-4463-30": {
+    "top": "00002-4463-30",
+    "score": 0.9427028894424438,
+    "gap": 0.0704002201557159,
+    "ndc": [],
+    "barcode": [
+      "00002-4463-30"
+    ],
+    "name": true,
+    "labeler": false,
+    "dose": "unknown",
+    "split": "test"
+  },
+  "00054-0109-25": {
+    "top": "00054-0109-25",
+    "score": 0.947038334608078,
+    "gap": 0.06787362098693839,
+    "ndc": [],
+    "barcode": [
+      "00054-0109-25"
+    ],
+    "name": true,
+    "labeler": false,
+    "dose": "unknown",
+    "split": "test"
+  },
+  "00093-1026-06": {
+    "top": "00093-7369-56",
+    "score": 0.9436314672231676,
+    "gap": 0.00300861597061175,
+    "ndc": [],
+    "barcode": [
+      "00093-1026-06"
+    ],
+    "name": false,
+    "labeler": false,
+    "dose": "conflict",
+    "split": "test"
+  },
+  "00093-1077-01": {
+    "top": "00093-1077-01",
+    "score": 0.9272894144058228,
+    "gap": 0.13707682192325588,
+    "ndc": [],
+    "barcode": [],
+    "name": true,
+    "labeler": false,
+    "dose": "agree",
+    "split": "test"
+  },
+  "00093-1177-01": {
+    "top": "00093-1177-01",
+    "score": 0.8784892857074738,
+    "gap": 0.00176943838596344,
+    "ndc": [],
+    "barcode": [
+      "00093-1177-01"
+    ],
+    "name": false,
+    "labeler": true,
+    "dose": "agree",
+    "split": "test"
+  },
+  "00093-2210-98": {
+    "top": "00093-1077-01",
+    "score": 0.8613748848438263,
+    "gap": 0.0028896003961562666,
+    "ndc": [],
+    "barcode": [
+      "00093-2210-98"
+    ],
+    "name": false,
+    "labeler": false,
+    "dose": "unknown",
+    "split": "test"
+  },
+  "00093-2263-01": {
+    "top": "00093-2263-01",
+    "score": 0.9469781816005707,
+    "gap": 0.02712246477603908,
+    "ndc": [],
+    "barcode": [
+      "00093-2263-01"
+    ],
+    "name": false,
+    "labeler": false,
+    "dose": "agree",
+    "split": "test"
+  },
+  "00093-2275-34": {
+    "top": "00093-2275-34",
+    "score": 0.9054104626178743,
+    "gap": 0.009821191430091969,
+    "ndc": [],
+    "barcode": [
+      "00093-2275-34"
+    ],
+    "name": true,
+    "labeler": false,
+    "dose": "conflict",
+    "split": "test"
+  },
+  "00093-3129-01": {
+    "top": "00093-7443-56",
+    "score": 0.9363478273153305,
+    "gap": 0.004685941338539057,
+    "ndc": [],
+    "barcode": [
+      "00093-3129-01"
+    ],
+    "name": false,
+    "labeler": false,
+    "dose": "conflict",
+    "split": "test"
+  },
+  "00093-5246-65": {
+    "top": "00093-5246-65",
+    "score": 0.9336804807186128,
+    "gap": 0.15438948571681976,
+    "ndc": [],
+    "barcode": [],
+    "name": false,
+    "labeler": false,
+    "dose": "unknown",
+    "split": "test"
+  },
+  "00093-7369-56": {
+    "top": "00093-7369-56",
+    "score": 0.9458736598491669,
+    "gap": 0.015203240513801619,
+    "ndc": [],
+    "barcode": [],
+    "name": false,
+    "labeler": false,
+    "dose": "conflict",
+    "split": "test"
+  },
+  "00093-7442-56": {
+    "top": "00093-7442-56",
+    "score": 0.9544727563858033,
+    "gap": 0.02039934396743781,
+    "ndc": [],
+    "barcode": [
+      "00093-7442-56"
+    ],
+    "name": true,
+    "labeler": false,
+    "dose": "agree",
+    "split": "test"
+  },
+  "00172-5729-60": {
+    "top": "00172-5729-60",
+    "score": 0.9269034266471863,
+    "gap": 0.01966322958469391,
+    "ndc": [],
+    "barcode": [],
+    "name": true,
+    "labeler": false,
+    "dose": "agree",
+    "split": "test"
+  },
+  "00378-3205-01": {
+    "top": "00378-3205-01",
+    "score": 0.9495399743318558,
+    "gap": 0.16052716672420497,
+    "ndc": [],
+    "barcode": [],
+    "name": true,
+    "labeler": true,
+    "dose": "unknown",
+    "split": "test"
+  },
+  "00378-6231-01": {
+    "top": "00378-6231-01",
+    "score": 0.9556586503982545,
+    "gap": 0.00918077528476724,
+    "ndc": [],
+    "barcode": [
+      "00378-6231-01"
+    ],
+    "name": true,
+    "labeler": false,
+    "dose": "agree",
+    "split": "test"
+  },
+  "00378-7003-93": {
+    "top": "00378-7003-93",
+    "score": 0.9512785166501999,
+    "gap": 0.11136105954647058,
+    "ndc": [],
+    "barcode": [],
+    "name": true,
+    "labeler": false,
+    "dose": "agree",
+    "split": "test"
+  },
+  "00555-0635-09": {
+    "top": "00555-0887-02",
+    "score": 0.8860041111707688,
+    "gap": 0.006145280599594072,
+    "ndc": [],
+    "barcode": [],
+    "name": false,
+    "labeler": false,
+    "dose": "unknown",
+    "split": "test"
+  },
+  "50419-0488-58": {
+    "top": "50419-0488-58",
+    "score": 0.9683233112096787,
+    "gap": 0.2520869731903077,
+    "ndc": [],
+    "barcode": [],
+    "name": false,
+    "labeler": false,
+    "dose": "agree",
+    "split": "test"
+  },
+  "63010-0027-70": {
+    "top": "63010-0027-70",
+    "score": 0.9240676194429398,
+    "gap": 0.07103639841079712,
+    "ndc": [],
+    "barcode": [],
+    "name": true,
+    "labeler": false,
+    "dose": "agree",
+    "split": "test"
+  },
+  "65862-0050-30": {
+    "top": "65862-0050-30",
+    "score": 0.9525921165943145,
+    "gap": 0.08996297121047969,
+    "ndc": [],
+    "barcode": [
+      "65862-0050-30"
+    ],
+    "name": true,
+    "labeler": false,
+    "dose": "agree",
+    "split": "test"
+  },
+  "65862-0537-50": {
+    "top": "65862-0050-30",
+    "score": 0.9614962339401245,
+    "gap": 0.07524159252643581,
+    "ndc": [],
+    "barcode": [],
+    "name": false,
+    "labeler": false,
+    "dose": "conflict",
+    "split": "test"
+  },
+  "00069-4200-30": {
+    "top": "00069-4200-30",
+    "score": 0.9285081237554551,
+    "gap": 0.02464350163936624,
+    "ndc": [],
+    "barcode": [],
+    "name": true,
+    "labeler": false,
+    "dose": "unknown",
+    "split": "external"
+  },
+  "00069-4210-30": {
+    "top": "00069-4210-30",
+    "score": 0.9408936679363251,
+    "gap": 0.020201414823532104,
+    "ndc": [],
+    "barcode": [],
+    "name": true,
+    "labeler": false,
+    "dose": "unknown",
+    "split": "external"
+  },
+  "00069-4220-30": {
+    "top": "00069-4210-30",
+    "score": 0.9213884383440019,
+    "gap": 0.011352446675300554,
+    "ndc": [],
+    "barcode": [],
+    "name": true,
+    "labeler": false,
+    "dose": "conflict",
+    "split": "external"
+  },
+  "00002-4462-30": {
+    "top": "00002-4462-30",
+    "score": 0.9668557435274125,
+    "gap": 0.020407137274742193,
+    "ndc": [],
+    "barcode": [
+      "00002-4462-30"
+    ],
+    "name": false,
+    "labeler": false,
+    "dose": "unknown",
+    "split": "external"
+  },
+  "00002-4464-30": {
+    "top": "00002-4464-30",
+    "score": 0.92188518345356,
+    "gap": 0.04560808241367342,
+    "ndc": [],
+    "barcode": [],
+    "name": true,
+    "labeler": false,
+    "dose": "unknown",
+    "split": "external"
+  },
+  "00078-0568-45": {
+    "top": "00078-0568-45",
+    "score": 0.9052153050899506,
+    "gap": 0.06428667008876798,
+    "ndc": [],
+    "barcode": [],
+    "name": false,
+    "labeler": false,
+    "dose": "unknown",
+    "split": "external"
+  }
+}
