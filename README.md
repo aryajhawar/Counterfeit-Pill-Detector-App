@@ -1,6 +1,6 @@
-# Veralityx · Medication screening research
+# Veralytix · Medication screening research
 
-Veralityx compares pill photos, packaging and light measurements with known examples. The three workflows run separately. Each answers a different question about a sample.
+Veralytix compares pill photos, packaging and light measurements with known examples. The three workflows run separately. Each answers a different question about a sample.
 
 | Workflow | What you provide | What you learn |
 |---|---|---|
@@ -8,7 +8,7 @@ Veralityx compares pill photos, packaging and light measurements with known exam
 | [CNN 2 · Packaging analysis](#cnn-2-packaging-analysis) | A package photo and a claimed product | Does the photo match a known package, and which printed details need review? |
 | [CNN 3 · Spectral analysis](#cnn-3-spectral-analysis) | Laboratory spectra or AS7265x sensor readings | Can we distinguish controlled formulations or check a product's optical signature? |
 
-**Research use only.** Veralityx has not been clinically validated. A close match cannot establish authenticity, ingredients, dose or safety. The project has no validated overall counterfeit detection rate. Do not use these results to decide whether to take a medication.
+**Research use only.** Veralytix has not been clinically validated. A close match cannot establish authenticity, ingredients, dose or safety. The project has no validated overall counterfeit detection rate. Do not use these results to decide whether to take a medication.
 
 [Run a saved experiment](#quick-start) · [Find the code and data](#repository-guide) · [Run tests](#tests) · [What's next](#next-steps)
 
